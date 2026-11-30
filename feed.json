@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T06:00:57.333Z",
+  "generatedAt": "2026-11-30T06:41:41.388Z",
   "lookbackHours": 24,
   "maxItemsPerSource": 5,
   "categories": [
@@ -13,134 +13,102 @@
   ],
   "news": [
     {
-      "title": "What working with AI is doing to us",
-      "summary": "",
-      "url": "https://uxdesign.cc/what-working-with-ai-is-doing-to-us-c0df05190b66?source=rss----138adf9c44c---4",
-      "source": "UX Collective",
-      "category": "设计",
-      "publishedAt": "2026-11-28T11:48:55.000Z"
-    },
-    {
-      "title": "How I cut the code Claude writes by up to 16× and 97% per coded section",
-      "summary": "My story of building human-led process in design.Continue reading on UX Collective »",
-      "url": "https://uxdesign.cc/how-i-cut-claude-tokens-by-up-to-95-in-product-design-and-improved-design-quality-d9dc7cec148f?source=rss----138adf9c44c---4",
-      "source": "UX Collective",
-      "category": "设计",
-      "publishedAt": "2026-11-28T10:08:00.000Z"
-    },
-    {
-      "title": "The day after a holiday Japan doesn’t have",
-      "summary": "Japan has over 2,600 registered anniversaries and keeps importing more.Continue reading on UX Collective »",
-      "url": "https://uxdesign.cc/the-day-after-a-holiday-japan-doesnt-have-2060c9e6b093?source=rss----138adf9c44c---4",
-      "source": "UX Collective",
-      "category": "设计",
-      "publishedAt": "2026-11-28T10:06:49.000Z"
-    },
-    {
-      "title": "The end of the interface is the beginning of design",
-      "summary": "",
-      "url": "https://uxdesign.cc/the-end-of-the-interface-is-the-beginning-of-design-69752781d066?source=rss----138adf9c44c---4",
-      "source": "UX Collective",
-      "category": "设计",
-      "publishedAt": "2026-11-28T10:05:49.000Z"
-    },
-    {
-      "title": "🧠 Community Wisdom: Getting hired for a lower-level role, building product sense as an engineer, finding traction when a lower price isn’t enough, learning from agent traces, and more",
-      "summary": "Community Wisdom 307",
-      "url": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
+      "title": "Coding is solved—now what do we do? | Simon Willison",
+      "summary": "Listen now (74 mins) | Simon Willison on what it feels like to be a working engineer at the end of 2026",
+      "url": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
       "source": "Lenny's Newsletter",
       "category": "产品与商业策略",
-      "publishedAt": "2026-11-28T21:00:32.000Z"
+      "publishedAt": "2026-11-29T13:31:32.000Z"
     },
     {
-      "title": "机器人也有“三折叠”了！明年量产进家庭",
+      "title": "刚刚，黎曼猜想「升级版」也被AI攻破！00后华人女生创业公司成果",
+      "summary": "AI在数学领域开无双了……",
+      "url": "https://www.qbitai.com/2026/11/513824.html",
+      "source": "量子位",
+      "category": "科技媒体",
+      "publishedAt": "2026-11-30T03:49:14.000Z"
+    },
+    {
+      "title": "范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope",
+      "summary": "11 月 25 日，范式智能（前第四范式）宣布首批自研基础模型 Phai-A1、Phai-M1 正式开源",
+      "url": "https://www.qbitai.com/2026/11/513820.html",
+      "source": "量子位",
+      "category": "科技媒体",
+      "publishedAt": "2026-11-30T03:41:09.000Z"
+    },
+    {
+      "title": "3年20倍，自动驾驶卡车开始收「复利」",
+      "summary": "原生货运物理AI",
+      "url": "https://www.qbitai.com/2026/11/513789.html",
+      "source": "量子位",
+      "category": "科技媒体",
+      "publishedAt": "2026-11-30T00:41:41.000Z"
+    },
+    {
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "source": "TechCrunch AI",
+      "category": "科技媒体",
+      "publishedAt": "2026-11-29T21:54:57.000Z"
+    },
+    {
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "source": "TechCrunch AI",
+      "category": "科技媒体",
+      "publishedAt": "2026-11-29T21:29:31.000Z"
+    },
+    {
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "source": "TechCrunch AI",
+      "category": "科技媒体",
+      "publishedAt": "2026-11-29T15:36:00.000Z"
+    },
+    {
+      "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
+      "summary": "辍学并加入AI实验室",
+      "url": "https://www.qbitai.com/2026/11/513767.html",
+      "source": "量子位",
+      "category": "科技媒体",
+      "publishedAt": "2026-11-29T14:27:27.000Z"
+    },
+    {
+      "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
       "summary": "",
-      "url": "https://www.qbitai.com/2026/11/513654.html",
+      "url": "https://www.qbitai.com/2026/11/513753.html",
       "source": "量子位",
       "category": "科技媒体",
-      "publishedAt": "2026-11-29T04:53:48.000Z"
-    },
-    {
-      "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
-      "summary": "让安全训练持续获得新的挑战与反馈",
-      "url": "https://www.qbitai.com/2026/11/513642.html",
-      "source": "量子位",
-      "category": "科技媒体",
-      "publishedAt": "2026-11-29T04:23:23.000Z"
-    },
-    {
-      "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
-      "summary": "怕是要被Claude给搅黄了",
-      "url": "https://www.qbitai.com/2026/11/513627.html",
-      "source": "量子位",
-      "category": "科技媒体",
-      "publishedAt": "2026-11-29T04:20:03.000Z"
-    },
-    {
-      "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
-      "summary": "马斯克：亟需反内鬼机制",
-      "url": "https://www.qbitai.com/2026/11/513611.html",
-      "source": "量子位",
-      "category": "科技媒体",
-      "publishedAt": "2026-11-29T03:30:12.000Z"
-    },
-    {
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "source": "TechCrunch AI",
-      "category": "科技媒体",
-      "publishedAt": "2026-11-28T20:45:00.000Z"
-    },
-    {
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "source": "TechCrunch AI",
-      "category": "科技媒体",
-      "publishedAt": "2026-11-28T17:46:47.000Z"
-    },
-    {
-      "title": "200亿美元…史上最贵AI自媒体",
-      "summary": "这可能是有史以来，ROI（投资回报率）最高的个人博客。",
-      "url": "https://www.qbitai.com/2026/11/513577.html",
-      "source": "量子位",
-      "category": "科技媒体",
-      "publishedAt": "2026-11-28T14:38:56.000Z"
-    },
-    {
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "source": "TechCrunch AI",
-      "category": "科技媒体",
-      "publishedAt": "2026-11-28T14:00:00.000Z"
+      "publishedAt": "2026-11-29T14:27:14.000Z"
     }
   ],
   "products": [
     {
-      "name": "overads.io",
-      "tagline": "Marketing and GTM that run while you sleep",
-      "url": "https://www.producthunt.com/posts/overads-io"
+      "name": "Voice Cursor",
+      "tagline": "Speak to your computer. It handles the rest",
+      "url": "https://www.producthunt.com/posts/voice-cursor"
     },
     {
-      "name": "RetainIQ",
-      "tagline": "Know which customers need attention, why & what to do next",
-      "url": "https://www.producthunt.com/posts/retainiq-3"
+      "name": "Skillland",
+      "tagline": "Agent skills, scored before you install them",
+      "url": "https://www.producthunt.com/posts/skillland"
     },
     {
-      "name": "GrayPass",
-      "tagline": "Verify who’s in control before agents make sensitive actions",
-      "url": "https://www.producthunt.com/posts/graypass"
+      "name": "Nashra",
+      "tagline": "A Hub to productize your expertise",
+      "url": "https://www.producthunt.com/posts/nashra-3"
     }
   ],
   "stats": {
-    "total": 13,
+    "total": 9,
     "byCategory": {
       "模型厂商官方": 0,
       "AI 开发工具与变更日志": 0,
       "B 端协作与效率产品": 0,
-      "设计": 4,
+      "设计": 0,
       "产品与商业策略": 1,
       "科技媒体": 8,
       "视频": 0
