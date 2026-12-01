@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T06:41:41.388Z",
+  "generatedAt": "2026-12-01T14:45:27.889Z",
   "lookbackHours": 24,
   "maxItemsPerSource": 5,
   "categories": [
@@ -13,105 +13,249 @@
   ],
   "news": [
     {
-      "title": "Coding is solved—now what do we do? | Simon Willison",
-      "summary": "Listen now (74 mins) | Simon Willison on what it feels like to be a working engineer at the end of 2026",
-      "url": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
+      "title": "DeepSeek 开源生产级昇腾推理代码：国产算力换挡提速",
+      "summary": "兼顾服务质量与商业回报，加速推进国产算力部署优化",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzk0OTYwNzc3NQ==&amp;mid=2247485923&amp;idx=1&amp;sn=f40cec241cef77420101c605af8e202b",
+      "source": "DeepSeek",
+      "category": "模型厂商官方",
+      "publishedAt": "2026-12-01T12:22:00.000Z"
+    },
+    {
+      "title": "HyBioBench 发布：面向真实生命科学研究的智能体评测基准",
+      "summary": "智能体像科学家一样直接面对带有真实实验噪声的原始数据，自主分析、建模，在不确定中探索。",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkwODU2OTQyNQ==&amp;mid=2247499173&amp;idx=1&amp;sn=e5da207dace717f1419b34eb7eea7e0d",
+      "source": "腾讯混元",
+      "category": "模型厂商官方",
+      "publishedAt": "2026-12-01T09:34:00.000Z"
+    },
+    {
+      "title": "阶跃旗舰模型 Step 5 正式发布！让前沿智能成为日常生产力",
+      "summary": "更高智能、更优效率",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNTYxNzg5Mg==&amp;mid=2247488272&amp;idx=1&amp;sn=27de23c3c060cc36840dc0833e9e7d1c",
+      "source": "阶跃",
+      "category": "模型厂商官方",
+      "publishedAt": "2026-12-01T02:04:00.000Z"
+    },
+    {
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "summary": "",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "source": "Hugging Face",
+      "category": "模型厂商官方",
+      "publishedAt": "2026-11-30T22:15:02.000Z"
+    },
+    {
+      "title": "Bringing climate risk into focus with GenFocal",
+      "summary": "Climate & Sustainability",
+      "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
+      "source": "Google Research",
+      "category": "模型厂商官方",
+      "publishedAt": "2026-11-30T19:25:53.000Z"
+    },
+    {
+      "title": "How agents are reshaping software engineering",
+      "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "source": "Google AI Blog",
+      "category": "模型厂商官方",
+      "publishedAt": "2026-11-30T17:00:00.000Z"
+    },
+    {
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "summary": "",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "source": "Hugging Face",
+      "category": "模型厂商官方",
+      "publishedAt": "2026-11-30T16:17:39.000Z"
+    },
+    {
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "summary": "",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "source": "Hugging Face",
+      "category": "模型厂商官方",
+      "publishedAt": "2026-11-30T15:10:01.000Z"
+    },
+    {
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "source": "Google AI Blog",
+      "category": "模型厂商官方",
+      "publishedAt": "2026-11-30T15:00:00.000Z"
+    },
+    {
+      "title": "Bring your own backend for Vercel Board",
+      "summary": "The Vercel Board SDK and the vercel board command can now plug into a backend you bring. A board on your own backend serves the same API as your team's board in Vercel's API. Postgres is the first bac",
+      "url": "https://vercel.com/changelog/bring-your-own-backend-for-vercel-board",
+      "source": "Vercel",
+      "category": "AI 开发工具与变更日志",
+      "publishedAt": "2026-11-30T21:03:00.000Z"
+    },
+    {
+      "title": "Charting media literacy: on color, contrast & how few are “few-barriers”",
+      "summary": "",
+      "url": "https://uxdesign.cc/charting-media-literacy-on-color-contrast-how-few-are-few-barriers-d2b04d2ac8c9?source=rss----138adf9c44c---4",
+      "source": "UX Collective",
+      "category": "设计",
+      "publishedAt": "2026-12-01T11:50:45.000Z"
+    },
+    {
+      "title": "Do AI models design apps that look native?",
+      "summary": "",
+      "url": "https://uxdesign.cc/do-ai-models-design-apps-that-look-native-321a88574a6a?source=rss----138adf9c44c---4",
+      "source": "UX Collective",
+      "category": "设计",
+      "publishedAt": "2026-12-01T11:49:27.000Z"
+    },
+    {
+      "title": "When GenAIs color brew for color deficiency",
+      "summary": "In this writing, I show how Generative AI systems lean on the long standing ColorBrewer suggestion system as their primary mechanism for…Continue reading on UX Collective »",
+      "url": "https://uxdesign.cc/when-genais-color-brew-for-color-deficiency-726146d4dbb6?source=rss----138adf9c44c---4",
+      "source": "UX Collective",
+      "category": "设计",
+      "publishedAt": "2026-12-01T11:49:00.000Z"
+    },
+    {
+      "title": "We’ve designed away the disagreement",
+      "summary": "What happens when algorithms and AI assistants stop challenging the way we think?Continue reading on UX Collective »",
+      "url": "https://uxdesign.cc/weve-designed-away-the-disagreement-df7602d58434?source=rss----138adf9c44c---4",
+      "source": "UX Collective",
+      "category": "设计",
+      "publishedAt": "2026-11-30T22:28:09.000Z"
+    },
+    {
+      "title": "Be brief. Be brilliant. Be gone.",
+      "summary": "How to communicate effectively to executives in high-stakes situations",
+      "url": "https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone",
       "source": "Lenny's Newsletter",
       "category": "产品与商业策略",
-      "publishedAt": "2026-11-29T13:31:32.000Z"
+      "publishedAt": "2026-12-01T14:03:50.000Z"
     },
     {
-      "title": "刚刚，黎曼猜想「升级版」也被AI攻破！00后华人女生创业公司成果",
-      "summary": "AI在数学领域开无双了……",
-      "url": "https://www.qbitai.com/2026/11/513824.html",
-      "source": "量子位",
-      "category": "科技媒体",
-      "publishedAt": "2026-11-30T03:49:14.000Z"
+      "title": "🎙️ How I AI: My late-2026 model bench + 5 AI video workflows I actually use",
+      "summary": "Your weekly listens from How I AI, part of the Lenny's Podcast Network",
+      "url": "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench",
+      "source": "Lenny's Newsletter",
+      "category": "产品与商业策略",
+      "publishedAt": "2026-11-30T16:02:00.000Z"
     },
     {
-      "title": "范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope",
-      "summary": "11 月 25 日，范式智能（前第四范式）宣布首批自研基础模型 Phai-A1、Phai-M1 正式开源",
-      "url": "https://www.qbitai.com/2026/11/513820.html",
-      "source": "量子位",
-      "category": "科技媒体",
-      "publishedAt": "2026-11-30T03:41:09.000Z"
-    },
-    {
-      "title": "3年20倍，自动驾驶卡车开始收「复利」",
-      "summary": "原生货运物理AI",
-      "url": "https://www.qbitai.com/2026/11/513789.html",
-      "source": "量子位",
-      "category": "科技媒体",
-      "publishedAt": "2026-11-30T00:41:41.000Z"
-    },
-    {
-      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
-      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
+      "url": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
       "source": "TechCrunch AI",
       "category": "科技媒体",
-      "publishedAt": "2026-11-29T21:54:57.000Z"
+      "publishedAt": "2026-12-01T14:00:00.000Z"
     },
     {
-      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
-      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
-      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+      "summary": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals",
+      "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
       "source": "TechCrunch AI",
       "category": "科技媒体",
-      "publishedAt": "2026-11-29T21:29:31.000Z"
+      "publishedAt": "2026-12-01T14:00:00.000Z"
     },
     {
-      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-      "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
-      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "title": "让怪兽在游戏中跳“闪身步”，总共分几步？",
+      "summary": "技术红利正在向建模之外的制作链条扩散。",
+      "url": "https://www.qbitai.com/2026/12/514272.html",
+      "source": "量子位",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-01T13:33:08.000Z"
+    },
+    {
+      "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
+      "summary": "车上做决定和车下改模型，可以沿着同一条记录往回查",
+      "url": "https://www.qbitai.com/2026/12/514239.html",
+      "source": "量子位",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-01T10:30:08.000Z"
+    },
+    {
+      "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
+      "summary": "用更少的Token，兑现更强的智能。",
+      "url": "https://www.qbitai.com/2026/12/514193.html",
+      "source": "量子位",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-01T09:39:13.000Z"
+    },
+    {
+      "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+      "summary": "梗图、论文、CAD工程图全能重绘，还能拆开改",
+      "url": "https://www.qbitai.com/2026/12/514133.html",
+      "source": "量子位",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-01T09:25:58.000Z"
+    },
+    {
+      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+      "summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
       "source": "TechCrunch AI",
       "category": "科技媒体",
-      "publishedAt": "2026-11-29T15:36:00.000Z"
+      "publishedAt": "2026-12-01T08:30:00.000Z"
     },
     {
-      "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
-      "summary": "辍学并加入AI实验室",
-      "url": "https://www.qbitai.com/2026/11/513767.html",
-      "source": "量子位",
+      "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+      "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
+      "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "source": "TechCrunch AI",
       "category": "科技媒体",
-      "publishedAt": "2026-11-29T14:27:27.000Z"
+      "publishedAt": "2026-12-01T08:00:00.000Z"
     },
     {
-      "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
-      "summary": "",
-      "url": "https://www.qbitai.com/2026/11/513753.html",
+      "title": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
+      "summary": "12 月 1 日，哔哩哔哩宣布推出AI开源先锋计划",
+      "url": "https://www.qbitai.com/2026/12/514127.html",
       "source": "量子位",
       "category": "科技媒体",
-      "publishedAt": "2026-11-29T14:27:14.000Z"
+      "publishedAt": "2026-12-01T05:02:59.000Z"
+    },
+    {
+      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+      "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "source": "TechCrunch AI",
+      "category": "科技媒体",
+      "publishedAt": "2026-11-30T21:17:40.000Z"
+    },
+    {
+      "title": "Can AI Predict The Future and Beat The Prediction Markets? - Week 3",
+      "summary": "Can AI Predict The Future and Beat The Prediction Markets? - Week 3\n\nGet early access:\nhttps://www.siktintelligence.com/\n\n🐦‍⬛ Tomorrow’s headlines, before they happen.\nSikt Intelligence is building a",
+      "url": "https://www.youtube.com/watch?v=q_iBoUM_6gw",
+      "source": "All About AI",
+      "category": "视频",
+      "publishedAt": "2026-12-01T14:00:10.000Z"
     }
   ],
   "products": [
     {
-      "name": "Voice Cursor",
-      "tagline": "Speak to your computer. It handles the rest",
-      "url": "https://www.producthunt.com/posts/voice-cursor"
+      "name": "One",
+      "tagline": "The trust layer for AI agents",
+      "url": "https://www.producthunt.com/posts/one-11"
     },
     {
-      "name": "Skillland",
-      "tagline": "Agent skills, scored before you install them",
-      "url": "https://www.producthunt.com/posts/skillland"
+      "name": "Obvious",
+      "tagline": "Build your dream software factory",
+      "url": "https://www.producthunt.com/posts/obvious"
     },
     {
-      "name": "Nashra",
-      "tagline": "A Hub to productize your expertise",
-      "url": "https://www.producthunt.com/posts/nashra-3"
+      "name": "Mistral Clipstral",
+      "tagline": "Mistral's 1.2B open model for multimodal retrieval",
+      "url": "https://www.producthunt.com/posts/mistral-clipstral"
     }
   ],
   "stats": {
-    "total": 9,
+    "total": 27,
     "byCategory": {
-      "模型厂商官方": 0,
-      "AI 开发工具与变更日志": 0,
+      "模型厂商官方": 9,
+      "AI 开发工具与变更日志": 1,
       "B 端协作与效率产品": 0,
-      "设计": 0,
-      "产品与商业策略": 1,
-      "科技媒体": 8,
-      "视频": 0
+      "设计": 4,
+      "产品与商业策略": 2,
+      "科技媒体": 10,
+      "视频": 1
     },
     "sourcesTotal": 33,
     "sourcesFailed": 0,
