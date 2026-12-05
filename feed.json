@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T00:04:30.444Z",
+  "generatedAt": "2026-12-05T06:27:41.921Z",
   "lookbackHours": 24,
   "maxItemsPerSource": 5,
   "categories": [
@@ -13,265 +13,201 @@
   ],
   "news": [
     {
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "source": "Google AI Blog",
-      "category": "模型厂商官方",
-      "publishedAt": "2026-12-03T18:00:00.000Z"
-    },
-    {
-      "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
-      "summary": "Generative AI",
-      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+      "title": "Commitment tuning: Training reasoning models without annotated rationales",
+      "summary": "General Science",
+      "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
       "source": "Google Research",
       "category": "模型厂商官方",
-      "publishedAt": "2026-12-03T17:11:00.000Z"
+      "publishedAt": "2026-12-04T16:05:12.000Z"
     },
     {
-      "title": "The latest AI news we announced in November 2026",
-      "summary": "Here are Google’s latest AI updates from November 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-      "source": "Google AI Blog",
+      "title": "Expanding AI access for California’s public servants",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "source": "OpenAI News",
       "category": "模型厂商官方",
-      "publishedAt": "2026-12-03T17:00:00.000Z"
+      "publishedAt": "2026-12-04T16:00:00.000Z"
     },
     {
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "title": "Ash: a leading Physical AI model built for the edge",
       "summary": "",
-      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
       "source": "Hugging Face",
       "category": "模型厂商官方",
-      "publishedAt": "2026-12-03T15:55:32.000Z"
+      "publishedAt": "2026-12-04T15:30:06.000Z"
     },
     {
-      "title": "Z.ai的全球伙伴已接入GLM-5.4",
-      "summary": "",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkyMzI3NzQ0Mg==&amp;mid=2247494363&amp;idx=1&amp;sn=5302ba90a3490cc6c3fc7fc76b248ce1",
-      "source": "智谱",
-      "category": "模型厂商官方",
-      "publishedAt": "2026-12-03T14:22:00.000Z"
+      "title": "Encryption just had its Y2K moment. And Replit is ready.",
+      "summary": "You probably remember Y2K. The world worried computers would fail when the clock hit 2000. Then midnight came, and almost nothing happened, because engineers did the work ahead of time.\n\nEncryption ha",
+      "url": "https://replit.com/blog/encryption-y2k-moment",
+      "source": "Replit Blog",
+      "category": "AI 开发工具与变更日志",
+      "publishedAt": "2026-12-05T00:00:00.000Z"
     },
     {
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "source": "OpenAI News",
-      "category": "模型厂商官方",
-      "publishedAt": "2026-12-03T14:00:00.000Z"
-    },
-    {
-      "title": "3 Gemini holiday trends — and prompts to try",
-      "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-      "source": "Google AI Blog",
-      "category": "模型厂商官方",
-      "publishedAt": "2026-12-03T14:00:00.000Z"
-    },
-    {
-      "title": "How we measure alignment",
-      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-      "url": "https://openai.com/index/how-we-measure-alignment",
-      "source": "OpenAI News",
-      "category": "模型厂商官方",
-      "publishedAt": "2026-12-03T12:00:00.000Z"
-    },
-    {
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-      "url": "https://openai.com/business/customer-stories/pillsbury",
-      "source": "OpenAI News",
-      "category": "模型厂商官方",
-      "publishedAt": "2026-12-03T08:00:00.000Z"
-    },
-    {
-      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "summary": "",
-      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-      "source": "Hugging Face",
-      "category": "模型厂商官方",
-      "publishedAt": "2026-12-03T05:01:31.000Z"
-    },
-    {
-      "title": "Vercel CDN adds cache bypass rules for frameworks",
-      "summary": "Frameworks can now add afterCacheBypass rules that serve or bypass a cached page based on headers from the request, the cached response, or both. Bypass rules are set through the Build Output API, whi",
-      "url": "https://vercel.com/changelog/vercel-cdn-adds-cache-bypass-rules-for-frameworks",
+      "title": "Amazon Ergo 1.0 is now available in Token Pass",
+      "summary": "Amazon Ergo 1.0 is a featured model in Vercel Token Pass. Use Amazon’s open-weight model for agentic coding with a 1M-token context window and tool calling, with Zero Data Retention.Token Pass is an E",
+      "url": "https://vercel.com/changelog/amazon-ergo-1-0-is-now-available-in-token-pass",
       "source": "Vercel",
       "category": "AI 开发工具与变更日志",
-      "publishedAt": "2026-12-03T18:08:00.000Z"
+      "publishedAt": "2026-12-04T21:22:00.000Z"
     },
     {
-      "title": "Builds now initialize up to 14s faster",
-      "summary": "The slowest build cache restores dropped from seconds to milliseconds.The gain carries into build initialization, the stretch between build start and the build command running. Across all plans that p",
-      "url": "https://vercel.com/changelog/builds-now-initialize-up-to-14s-faster",
+      "title": "Vercel Drives now supports named snapshots",
+      "summary": "You can now create named snapshots of a Vercel Drive. Each one is a read-only copy of the drive's contents at the moment you create it. Later writes to the drive don't change it. You can mount the sna",
+      "url": "https://vercel.com/changelog/vercel-drives-now-supports-named-snapshots",
       "source": "Vercel",
       "category": "AI 开发工具与变更日志",
-      "publishedAt": "2026-12-03T11:52:44.606Z"
+      "publishedAt": "2026-12-04T20:00:00.000Z"
     },
     {
-      "title": "Vercel’s response to the NSA guidance on post-quantum cryptography",
-      "summary": "On December 2, the NSA issued guidance to accelerate industry-wide movement to post-quantum cryptography.The notice was published in response to recent advances in AI’s mathematical and cryptographic ",
-      "url": "https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography",
+      "title": "Elastic build machines can now select a 14 vCPU machine",
+      "summary": "Elastic build machines are no longer limited to the fixed Standard, Enhanced, and Turbo machine types.Previously, Elastic selected from those three sizes (4, 8, or 30 vCPUs). Elastic can now also sele",
+      "url": "https://vercel.com/changelog/elastic-build-machines-can-now-select-a-14-vcpu-machine",
       "source": "Vercel",
       "category": "AI 开发工具与变更日志",
-      "publishedAt": "2026-12-03T05:00:00.000Z"
+      "publishedAt": "2026-12-04T18:00:00.000Z"
     },
     {
-      "title": "Linear Documents",
-      "summary": "",
-      "url": "https://linear.app/changelog/2026-12-03-linear-documents",
-      "source": "Linear Changelog",
-      "category": "B 端协作与效率产品",
-      "publishedAt": "2026-12-03T18:30:32.000Z"
+      "title": "Vercel CLI supports OIDC token exchange",
+      "summary": "You can now exchange OIDC tokens from trusted workloads, including GitHub workflows, for short-lived Vercel CLI access tokens. This is known as Workload Identity Federation (WIF), and it's a more secu",
+      "url": "https://vercel.com/changelog/vercel-cli-supports-oidc-token-exchange",
+      "source": "Vercel",
+      "category": "AI 开发工具与变更日志",
+      "publishedAt": "2026-12-04T14:50:00.000Z"
     },
     {
-      "title": "AI workspace selection: how to choose the right one, and a practical checklist for 2027",
-      "summary": "The post AI workspace selection: how to choose the right one, and a practical checklist for 2027 appeared first on monday.com Blog.",
-      "url": "https://monday.com/blog/ai-agents/ai-workspace-selection/",
+      "title": "AI workspace value: how to measure, prove, and grow ROI (and how to know it’s time to switch)",
+      "summary": "The post AI workspace value: how to measure, prove, and grow ROI (and how to know it’s time to switch) appeared first on monday.com Blog.",
+      "url": "https://monday.com/blog/ai-agents/ai-workspace-value/",
       "source": "Monday.com Blog",
       "category": "B 端协作与效率产品",
-      "publishedAt": "2026-12-03T06:37:44.000Z"
+      "publishedAt": "2026-12-05T04:16:29.000Z"
     },
     {
-      "title": "Hope lies where autocracies fail",
-      "summary": "",
-      "url": "https://uxdesign.cc/hope-lies-where-autocracies-fail-13e7c0fd370b?source=rss----138adf9c44c---4",
+      "title": "To write better, break the rules",
+      "summary": "What we thought of writing before no longer works and won’t get you hired. So what’s the point of following the rules?Continue reading on UX Collective »",
+      "url": "https://uxdesign.cc/to-write-better-break-the-rules-324f1d589c9e?source=rss----138adf9c44c---4",
       "source": "UX Collective",
       "category": "设计",
-      "publishedAt": "2026-12-03T22:02:20.000Z"
+      "publishedAt": "2026-12-04T22:22:45.000Z"
     },
     {
-      "title": "How to prevent drift in your design system",
-      "summary": "Generated code can look right while losing the connections that make a design system maintainable. Here’s how to make sure your agent is using your components the way it should.",
-      "url": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
-      "source": "Figma Blog",
+      "title": "UX Research Cheat Sheet",
+      "summary": "Use this cheat sheet to choose UX research methods and activities for each stage of product development: Discover, Explore, Test, and Listen.",
+      "url": "https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication",
+      "source": "NN/g",
       "category": "设计",
-      "publishedAt": "2026-12-03T15:46:47.936Z"
+      "publishedAt": "2026-12-04T18:00:00.000Z"
     },
     {
-      "title": "We trust AI now. We just want someone to blame when it’s wrong.",
-      "summary": "",
-      "url": "https://uxdesign.cc/we-trust-ai-now-we-just-want-someone-to-blame-when-its-wrong-862ee52597a8?source=rss----138adf9c44c---4",
+      "title": "Design Systems 101",
+      "summary": "A design system is a set of standards for managing design at scale, reducing redundancy and creating a shared language and visual consistency across channels.",
+      "url": "https://www.nngroup.com/articles/design-systems-101/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication",
+      "source": "NN/g",
+      "category": "设计",
+      "publishedAt": "2026-12-04T18:00:00.000Z"
+    },
+    {
+      "title": "The people who hold design systems together",
+      "summary": "A discussion of the role of “glue people” in design systemsContinue reading on UX Collective »",
+      "url": "https://uxdesign.cc/the-people-who-hold-design-systems-together-5cca9f694111?source=rss----138adf9c44c---4",
       "source": "UX Collective",
       "category": "设计",
-      "publishedAt": "2026-12-03T11:49:19.000Z"
+      "publishedAt": "2026-12-04T12:18:47.000Z"
     },
     {
-      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-      "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
-      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
       "source": "TechCrunch AI",
       "category": "科技媒体",
-      "publishedAt": "2026-12-03T22:22:38.000Z"
+      "publishedAt": "2026-12-05T01:29:08.000Z"
     },
     {
-      "title": "The most important indicator in AI hasn’t turned red yet",
-      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
-      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
       "source": "TechCrunch AI",
       "category": "科技媒体",
-      "publishedAt": "2026-12-03T19:59:55.000Z"
+      "publishedAt": "2026-12-05T00:14:47.000Z"
     },
     {
-      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "summary": "You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory.",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
       "source": "TechCrunch AI",
       "category": "科技媒体",
-      "publishedAt": "2026-12-03T19:52:11.000Z"
+      "publishedAt": "2026-12-04T22:07:35.000Z"
     },
     {
-      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
-      "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
-      "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
       "source": "TechCrunch AI",
       "category": "科技媒体",
-      "publishedAt": "2026-12-03T17:36:34.000Z"
+      "publishedAt": "2026-12-04T21:02:42.000Z"
     },
     {
-      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-      "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nv",
-      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
       "source": "TechCrunch AI",
       "category": "科技媒体",
-      "publishedAt": "2026-12-03T16:40:08.000Z"
+      "publishedAt": "2026-12-04T18:52:15.000Z"
     },
     {
-      "title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
-      "summary": "AI数据行业的游戏规则变了",
-      "url": "https://www.qbitai.com/2026/12/514545.html",
+      "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
+      "summary": "",
+      "url": "https://www.qbitai.com/2026/12/515018.html",
       "source": "量子位",
       "category": "科技媒体",
-      "publishedAt": "2026-12-03T06:41:33.000Z"
+      "publishedAt": "2026-12-04T06:37:47.000Z"
     },
     {
-      "title": "魏牌三车齐发！首款纯电旗舰开启预订，混合固液电池5分钟补能260km",
-      "summary": "魏牌迈向全动力布局",
-      "url": "https://www.qbitai.com/2026/12/514540.html",
+      "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
+      "summary": "全组共用一个AI同事，超丝滑！",
+      "url": "https://www.qbitai.com/2026/12/514978.html",
       "source": "量子位",
       "category": "科技媒体",
-      "publishedAt": "2026-12-03T06:05:26.000Z"
+      "publishedAt": "2026-12-04T06:30:35.000Z"
     },
     {
-      "title": "上海创智学院：一群学生，从零训出千亿级开源基模",
-      "summary": "跻身300B量级第一梯队",
-      "url": "https://www.qbitai.com/2026/12/514531.html",
+      "title": "SuperLink 2026|千位一线投资人齐聚北京，链接创投生态新机遇",
+      "summary": "12月2-3日，由清科控股（01945.HK）、投资界主办的SuperLink 2026在北京举行",
+      "url": "https://www.qbitai.com/2026/12/514970.html",
       "source": "量子位",
       "category": "科技媒体",
-      "publishedAt": "2026-12-03T04:59:37.000Z"
-    },
-    {
-      "title": "太初元碁与北航杭研院共建异构智能计算联合实验室",
-      "summary": "异构智能计算联合实验室在浙江杭州正式揭牌",
-      "url": "https://www.qbitai.com/2026/12/514527.html",
-      "source": "量子位",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-03T02:25:05.000Z"
-    },
-    {
-      "title": "The Figma canvas is now in ChatGPT | Figma",
-      "summary": "The Figma canvas is now directly in ChatGPT\n\n→ Collaborate with your team live on the canvas while in ChatGPT\n→ Select any element and build with context\n→ Make your own edits right in Figma\n_________",
-      "url": "https://www.youtube.com/watch?v=nN06-Rq774Y",
-      "source": "Figma YouTube",
-      "category": "视频",
-      "publishedAt": "2026-12-03T20:17:10.000Z"
-    },
-    {
-      "title": "Leopold Aschenbrenner’s CRAZY 2027 AI Predictions Tested",
-      "summary": "Leopold Aschenbrenner’s CRAZY 2027 AI Predictions Tested\n\nGet early access:\nhttps://www.siktintelligence.com/\n\nMachine Gods: https://www.youtube.com/@UCgx8lqX3QsHgH0bQq7-EHVg \n\nJoseph Carlson Show: ht",
-      "url": "https://www.youtube.com/watch?v=ZVJw5jqi8pQ",
-      "source": "All About AI",
-      "category": "视频",
-      "publishedAt": "2026-12-03T16:27:54.000Z"
+      "publishedAt": "2026-12-04T06:29:50.000Z"
     }
   ],
   "products": [
     {
-      "name": "hiCreator",
-      "tagline": "Turn a product link into a signed influencer campaign",
-      "url": "https://www.producthunt.com/posts/hicreator"
+      "name": "SoduWork",
+      "tagline": "AI that works for every role",
+      "url": "https://www.producthunt.com/posts/soduwork"
     },
     {
-      "name": "Rook for Agent Assurance",
-      "tagline": "Test your AI agents across workflows, tools and actions",
-      "url": "https://www.producthunt.com/posts/rook-for-agent-assurance"
+      "name": "finerd split",
+      "tagline": "An AI agent for splitting expenses in your group chat",
+      "url": "https://www.producthunt.com/posts/finerd-split-2"
     },
     {
-      "name": "CreateOS Sandbox OSS",
-      "tagline": "Open-source sandboxes for AI agents. Fast and secure.",
-      "url": "https://www.producthunt.com/posts/createos-sandbox-oss"
+      "name": "Otari by Mozilla AI",
+      "tagline": "Every model and tool your agents need",
+      "url": "https://www.producthunt.com/posts/otari-by-mozilla-ai"
     }
   ],
   "stats": {
-    "total": 29,
+    "total": 21,
     "byCategory": {
-      "模型厂商官方": 10,
-      "AI 开发工具与变更日志": 3,
-      "B 端协作与效率产品": 2,
-      "设计": 3,
+      "模型厂商官方": 3,
+      "AI 开发工具与变更日志": 5,
+      "B 端协作与效率产品": 1,
+      "设计": 4,
       "产品与商业策略": 0,
-      "科技媒体": 9,
-      "视频": 2
+      "科技媒体": 8,
+      "视频": 0
     },
     "sourcesTotal": 33,
     "sourcesFailed": 0,
