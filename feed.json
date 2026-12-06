@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T06:27:41.921Z",
+  "generatedAt": "2026-12-06T06:13:22.951Z",
   "lookbackHours": 24,
   "maxItemsPerSource": 5,
   "categories": [
@@ -13,201 +13,129 @@
   ],
   "news": [
     {
-      "title": "Commitment tuning: Training reasoning models without annotated rationales",
-      "summary": "General Science",
-      "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
-      "source": "Google Research",
-      "category": "模型厂商官方",
-      "publishedAt": "2026-12-04T16:05:12.000Z"
-    },
-    {
-      "title": "Expanding AI access for California’s public servants",
-      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
       "source": "OpenAI News",
       "category": "模型厂商官方",
-      "publishedAt": "2026-12-04T16:00:00.000Z"
+      "publishedAt": "2026-12-05T09:00:00.000Z"
     },
     {
-      "title": "Ash: a leading Physical AI model built for the edge",
-      "summary": "",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "source": "Hugging Face",
-      "category": "模型厂商官方",
-      "publishedAt": "2026-12-04T15:30:06.000Z"
+      "title": "🧠 Community Wisdom: Missing the joy of building, career growth vs. financial stability, making AI cartoons for your kids, partnering with PMs as a finance specialist, and more",
+      "summary": "Community Wisdom 308",
+      "url": "https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy",
+      "source": "Lenny's Newsletter",
+      "category": "产品与商业策略",
+      "publishedAt": "2026-12-05T17:02:08.000Z"
     },
     {
-      "title": "Encryption just had its Y2K moment. And Replit is ready.",
-      "summary": "You probably remember Y2K. The world worried computers would fail when the clock hit 2000. Then midnight came, and almost nothing happened, because engineers did the work ahead of time.\n\nEncryption ha",
-      "url": "https://replit.com/blog/encryption-y2k-moment",
-      "source": "Replit Blog",
-      "category": "AI 开发工具与变更日志",
-      "publishedAt": "2026-12-05T00:00:00.000Z"
-    },
-    {
-      "title": "Amazon Ergo 1.0 is now available in Token Pass",
-      "summary": "Amazon Ergo 1.0 is a featured model in Vercel Token Pass. Use Amazon’s open-weight model for agentic coding with a 1M-token context window and tool calling, with Zero Data Retention.Token Pass is an E",
-      "url": "https://vercel.com/changelog/amazon-ergo-1-0-is-now-available-in-token-pass",
-      "source": "Vercel",
-      "category": "AI 开发工具与变更日志",
-      "publishedAt": "2026-12-04T21:22:00.000Z"
-    },
-    {
-      "title": "Vercel Drives now supports named snapshots",
-      "summary": "You can now create named snapshots of a Vercel Drive. Each one is a read-only copy of the drive's contents at the moment you create it. Later writes to the drive don't change it. You can mount the sna",
-      "url": "https://vercel.com/changelog/vercel-drives-now-supports-named-snapshots",
-      "source": "Vercel",
-      "category": "AI 开发工具与变更日志",
-      "publishedAt": "2026-12-04T20:00:00.000Z"
-    },
-    {
-      "title": "Elastic build machines can now select a 14 vCPU machine",
-      "summary": "Elastic build machines are no longer limited to the fixed Standard, Enhanced, and Turbo machine types.Previously, Elastic selected from those three sizes (4, 8, or 30 vCPUs). Elastic can now also sele",
-      "url": "https://vercel.com/changelog/elastic-build-machines-can-now-select-a-14-vcpu-machine",
-      "source": "Vercel",
-      "category": "AI 开发工具与变更日志",
-      "publishedAt": "2026-12-04T18:00:00.000Z"
-    },
-    {
-      "title": "Vercel CLI supports OIDC token exchange",
-      "summary": "You can now exchange OIDC tokens from trusted workloads, including GitHub workflows, for short-lived Vercel CLI access tokens. This is known as Workload Identity Federation (WIF), and it's a more secu",
-      "url": "https://vercel.com/changelog/vercel-cli-supports-oidc-token-exchange",
-      "source": "Vercel",
-      "category": "AI 开发工具与变更日志",
-      "publishedAt": "2026-12-04T14:50:00.000Z"
-    },
-    {
-      "title": "AI workspace value: how to measure, prove, and grow ROI (and how to know it’s time to switch)",
-      "summary": "The post AI workspace value: how to measure, prove, and grow ROI (and how to know it’s time to switch) appeared first on monday.com Blog.",
-      "url": "https://monday.com/blog/ai-agents/ai-workspace-value/",
-      "source": "Monday.com Blog",
-      "category": "B 端协作与效率产品",
-      "publishedAt": "2026-12-05T04:16:29.000Z"
-    },
-    {
-      "title": "To write better, break the rules",
-      "summary": "What we thought of writing before no longer works and won’t get you hired. So what’s the point of following the rules?Continue reading on UX Collective »",
-      "url": "https://uxdesign.cc/to-write-better-break-the-rules-324f1d589c9e?source=rss----138adf9c44c---4",
-      "source": "UX Collective",
-      "category": "设计",
-      "publishedAt": "2026-12-04T22:22:45.000Z"
-    },
-    {
-      "title": "UX Research Cheat Sheet",
-      "summary": "Use this cheat sheet to choose UX research methods and activities for each stage of product development: Discover, Explore, Test, and Listen.",
-      "url": "https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication",
-      "source": "NN/g",
-      "category": "设计",
-      "publishedAt": "2026-12-04T18:00:00.000Z"
-    },
-    {
-      "title": "Design Systems 101",
-      "summary": "A design system is a set of standards for managing design at scale, reducing redundancy and creating a shared language and visual consistency across channels.",
-      "url": "https://www.nngroup.com/articles/design-systems-101/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication",
-      "source": "NN/g",
-      "category": "设计",
-      "publishedAt": "2026-12-04T18:00:00.000Z"
-    },
-    {
-      "title": "The people who hold design systems together",
-      "summary": "A discussion of the role of “glue people” in design systemsContinue reading on UX Collective »",
-      "url": "https://uxdesign.cc/the-people-who-hold-design-systems-together-5cca9f694111?source=rss----138adf9c44c---4",
-      "source": "UX Collective",
-      "category": "设计",
-      "publishedAt": "2026-12-04T12:18:47.000Z"
-    },
-    {
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "source": "TechCrunch AI",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-05T01:29:08.000Z"
-    },
-    {
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "source": "TechCrunch AI",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-05T00:14:47.000Z"
-    },
-    {
-      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "summary": "You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory.",
-      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-      "source": "TechCrunch AI",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-04T22:07:35.000Z"
-    },
-    {
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "source": "TechCrunch AI",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-04T21:02:42.000Z"
-    },
-    {
-      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
-      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-      "source": "TechCrunch AI",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-04T18:52:15.000Z"
-    },
-    {
-      "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
-      "summary": "",
-      "url": "https://www.qbitai.com/2026/12/515018.html",
+      "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+      "summary": "Agent框架也有苦涩的教训",
+      "url": "https://www.qbitai.com/2026/12/515599.html",
       "source": "量子位",
       "category": "科技媒体",
-      "publishedAt": "2026-12-04T06:37:47.000Z"
+      "publishedAt": "2026-12-06T04:13:24.000Z"
     },
     {
-      "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
-      "summary": "全组共用一个AI同事，超丝滑！",
-      "url": "https://www.qbitai.com/2026/12/514978.html",
+      "title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
+      "summary": "皮衣换成了夹克，没变的是面临的危机。",
+      "url": "https://www.qbitai.com/2026/12/515585.html",
       "source": "量子位",
       "category": "科技媒体",
-      "publishedAt": "2026-12-04T06:30:35.000Z"
+      "publishedAt": "2026-12-06T04:01:42.000Z"
     },
     {
-      "title": "SuperLink 2026|千位一线投资人齐聚北京，链接创投生态新机遇",
-      "summary": "12月2-3日，由清科控股（01945.HK）、投资界主办的SuperLink 2026在北京举行",
-      "url": "https://www.qbitai.com/2026/12/514970.html",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "source": "TechCrunch AI",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-05T20:22:40.000Z"
+    },
+    {
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "source": "TechCrunch AI",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-05T18:51:03.000Z"
+    },
+    {
+      "title": "Jensen Huang does not recall",
+      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "source": "TechCrunch AI",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-05T16:45:11.000Z"
+    },
+    {
+      "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+      "summary": "循环放进编码器，真的更有用吗？",
+      "url": "https://www.qbitai.com/2026/12/515552.html",
       "source": "量子位",
       "category": "科技媒体",
-      "publishedAt": "2026-12-04T06:29:50.000Z"
+      "publishedAt": "2026-12-05T09:22:59.000Z"
+    },
+    {
+      "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+      "summary": "Anthropic公开历代Claude训练底牌",
+      "url": "https://www.qbitai.com/2026/12/515539.html",
+      "source": "量子位",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-05T09:19:34.000Z"
+    },
+    {
+      "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
+      "summary": "1999年，Agent就得有记忆了",
+      "url": "https://www.qbitai.com/2026/12/515519.html",
+      "source": "量子位",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-05T09:13:19.000Z"
+    },
+    {
+      "title": "Sony Music & VH1 Designer Breaks Down The Psychology Behind Album Covers",
+      "summary": "Figma tracked the eyes of 40 people on some of the most famous album covers ever created to see how they were designed to capture our attention. Album cover designer, Amaya Segura (whose worked with S",
+      "url": "https://www.youtube.com/watch?v=W-rpbTb05vE",
+      "source": "Figma YouTube",
+      "category": "视频",
+      "publishedAt": "2026-12-05T19:06:38.000Z"
+    },
+    {
+      "title": "Local AI Memory (build with me)",
+      "summary": "Start building with Codex 👉 https://chatgpt.com/download/\n\nIn this video I show you how to build a local AI memory system using a raspberry pi.\n\nFree video companion resource (contains the runbook)  ",
+      "url": "https://www.youtube.com/watch?v=nPeqb7so9L4",
+      "source": "Tina Huang",
+      "category": "视频",
+      "publishedAt": "2026-12-05T11:15:12.000Z"
     }
   ],
   "products": [
     {
-      "name": "SoduWork",
-      "tagline": "AI that works for every role",
-      "url": "https://www.producthunt.com/posts/soduwork"
+      "name": "Clipjack",
+      "tagline": "Turn GTA VI streams into clips people replay",
+      "url": "https://www.producthunt.com/posts/clipjack"
     },
     {
-      "name": "finerd split",
-      "tagline": "An AI agent for splitting expenses in your group chat",
-      "url": "https://www.producthunt.com/posts/finerd-split-2"
+      "name": "Wispr Flow Canto-2",
+      "tagline": "Wispr Flow's new speech model, 10x bigger than Canto-1",
+      "url": "https://www.producthunt.com/posts/wispr-flow-canto-2"
     },
     {
-      "name": "Otari by Mozilla AI",
-      "tagline": "Every model and tool your agents need",
-      "url": "https://www.producthunt.com/posts/otari-by-mozilla-ai"
+      "name": "Notion Notetaker",
+      "tagline": "Meeting memory for you, your team and your AI agents",
+      "url": "https://www.producthunt.com/posts/notion-notetaker"
     }
   ],
   "stats": {
-    "total": 21,
+    "total": 12,
     "byCategory": {
-      "模型厂商官方": 3,
-      "AI 开发工具与变更日志": 5,
-      "B 端协作与效率产品": 1,
-      "设计": 4,
-      "产品与商业策略": 0,
+      "模型厂商官方": 1,
+      "AI 开发工具与变更日志": 0,
+      "B 端协作与效率产品": 0,
+      "设计": 0,
+      "产品与商业策略": 1,
       "科技媒体": 8,
-      "视频": 0
+      "视频": 2
     },
     "sourcesTotal": 33,
     "sourcesFailed": 0,
