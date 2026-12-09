@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T10:05:23.412Z",
+  "generatedAt": "2026-12-09T10:03:47.089Z",
   "lookbackHours": 24,
   "maxItemsPerSource": 5,
   "categories": [
@@ -13,217 +13,233 @@
   ],
   "news": [
     {
-      "title": "Post-quantum SSH on the Hub",
+      "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
+      "summary": "Climate & Sustainability",
+      "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+      "source": "Google Research",
+      "category": "模型厂商官方",
+      "publishedAt": "2026-12-08T22:34:04.000Z"
+    },
+    {
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
       "summary": "",
-      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "url": "https://huggingface.co/blog/allenai/specter3",
       "source": "Hugging Face",
       "category": "模型厂商官方",
-      "publishedAt": "2026-12-08T00:00:00.000Z"
+      "publishedAt": "2026-12-08T20:06:21.000Z"
     },
     {
-      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "source": "OpenAI News",
+      "category": "模型厂商官方",
+      "publishedAt": "2026-12-08T18:00:00.000Z"
+    },
+    {
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
       "source": "Google AI Blog",
       "category": "模型厂商官方",
-      "publishedAt": "2026-12-07T18:00:00.000Z"
+      "publishedAt": "2026-12-08T17:00:00.000Z"
     },
     {
-      "title": "Why businesses should hire a Lovable partner to build custom software",
-      "summary": "Lovable puts fully custom software within reach, and you don&apos;t have to build it alone. Learn how the Lovable Partner Program works and how to hire a certified partner.",
-      "url": "https://lovable.dev/blog/why-businesses-should-hire-a-lovable-partner",
-      "source": "Lovable Blog",
-      "category": "AI 开发工具与变更日志",
-      "publishedAt": "2026-12-08T08:00:00.000Z"
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "source": "Google AI Blog",
+      "category": "模型厂商官方",
+      "publishedAt": "2026-12-08T17:00:00.000Z"
     },
     {
-      "title": "Workflow SDK adds durable rate limits",
-      "summary": "The Workflow SDK now has experimental_rateLimit(), which lets you control how often your workflows call an API, a model provider, or anything else you put behind a key. Every run in a project and envi",
-      "url": "https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "summary": "",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "source": "Google DeepMind",
+      "category": "模型厂商官方",
+      "publishedAt": "2026-12-08T14:20:38.000Z"
+    },
+    {
+      "title": "Giving new grads tokens to build the future",
+      "summary": "The people who will build the future with AI are still in the classroom.News headlines are telling them to be pessimistic about the future because the job market is changing fast and AI is automating ",
+      "url": "https://vercel.com/blog/giving-new-grads-tokens-to-build-the-future",
       "source": "Vercel",
       "category": "AI 开发工具与变更日志",
-      "publishedAt": "2026-12-08T01:00:00.000Z"
+      "publishedAt": "2026-12-08T21:34:00.000Z"
     },
     {
-      "title": "AI no-code shifts: 5 changes reshaping how teams build software",
-      "summary": "The post AI no-code shifts: 5 changes reshaping how teams build software appeared first on monday.com Blog.",
-      "url": "https://monday.com/blog/vibe-coding/ai-no-code-shifts/",
-      "source": "Monday.com Blog",
-      "category": "B 端协作与效率产品",
-      "publishedAt": "2026-12-07T14:09:31.000Z"
+      "title": "Vercel Toolbar now supports custom commands",
+      "summary": "You can now add custom commands to the Vercel Toolbar.Custom commands are links and actions that you define in code and run from the Toolbar Menu. They are for tasks specific to your team, like jumpin",
+      "url": "https://vercel.com/changelog/vercel-toolbar-now-supports-custom-commands",
+      "source": "Vercel",
+      "category": "AI 开发工具与变更日志",
+      "publishedAt": "2026-12-08T16:25:00.000Z"
     },
     {
-      "title": "UX Conference March Announced (Mar 15 - Mar 26)",
-      "summary": "Take up to 5 in-depth training courses, teaching user experience best practices for successful design. Training focused on long-lasting skills for UX professionals. March 15 - March 26, 2026.",
-      "url": "https://www.nngroup.com/training/march/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication",
-      "source": "NN/g",
+      "title": "A redesigned Security view for your Lovable projects",
+      "summary": "The Security view has a new design. See what Lovable has checked, start with the critical findings, and test each fix before you publish.",
+      "url": "https://lovable.dev/blog/redesigned-security-view",
+      "source": "Lovable Blog",
+      "category": "AI 开发工具与变更日志",
+      "publishedAt": "2026-12-08T14:00:00.000Z"
+    },
+    {
+      "title": "Inside a Figma PM’s AI toolkit",
+      "summary": "Figma Product Manager Ezra Mechaber shares how he uses AI to keep up with everyday work, and how his experiments became a shared toolkit for other PMs.",
+      "url": "https://www.figma.com/blog/inside-a-figma-pms-ai-toolkit/",
+      "source": "Figma Blog",
       "category": "设计",
-      "publishedAt": "2026-12-08T06:58:29.000Z"
+      "publishedAt": "2026-12-09T00:04:00.000Z"
     },
     {
-      "title": "Designing disagreement, embracing AI, 2026 design awards",
+      "title": "Care as a feature",
       "summary": "",
-      "url": "https://uxdesign.cc/designing-disagreement-embracing-ai-2026-design-awards-7baedcac8cff?source=rss----138adf9c44c---4",
+      "url": "https://uxdesign.cc/care-as-a-feature-6755b2e6c29a?source=rss----138adf9c44c---4",
       "source": "UX Collective",
       "category": "设计",
-      "publishedAt": "2026-12-08T05:27:49.000Z"
+      "publishedAt": "2026-12-08T23:28:03.000Z"
     },
     {
-      "title": "The human-centered approach designers bring to AI evals",
-      "summary": "",
-      "url": "https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265?source=rss----138adf9c44c---4",
+      "title": "Why your design conversations with leadership need to be brilliant and short",
+      "summary": "The most important communication skill for designers: when to stop talkingContinue reading on UX Collective »",
+      "url": "https://uxdesign.cc/why-your-design-conversations-with-leadership-need-to-be-brilliant-and-short-ecd0bb8f7cde?source=rss----138adf9c44c---4",
       "source": "UX Collective",
       "category": "设计",
-      "publishedAt": "2026-12-08T05:16:33.000Z"
+      "publishedAt": "2026-12-08T12:13:28.000Z"
     },
     {
-      "title": "Why do we hate greed but love getting rich?",
-      "summary": "",
-      "url": "https://uxdesign.cc/why-do-we-hate-greed-but-love-getting-rich-ef5f6ca6202b?source=rss----138adf9c44c---4",
+      "title": "Is the way organisations think the next frontier of design?",
+      "summary": "As AI becomes a participant in how we think, perhaps some of the most exciting design opportunities lie beyond the products, services and…Continue reading on UX Collective »",
+      "url": "https://uxdesign.cc/is-the-way-organisations-think-the-next-frontier-of-design-2da1d84be6d7?source=rss----138adf9c44c---4",
       "source": "UX Collective",
       "category": "设计",
-      "publishedAt": "2026-12-07T20:12:34.000Z"
+      "publishedAt": "2026-12-08T12:13:18.000Z"
     },
     {
-      "title": "🎙️ How I AI: How two basketball coaches use AI to decide who plays and how to practice",
-      "summary": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
-      "url": "https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches",
+      "title": "Why people ignore emergency alerts: writing for the exhausted",
+      "summary": "Writing for fear, uncertainty, and the end of the world.Continue reading on UX Collective »",
+      "url": "https://uxdesign.cc/why-people-ignore-emergency-alerts-writing-for-the-exhausted-870264a09017?source=rss----138adf9c44c---4",
+      "source": "UX Collective",
+      "category": "设计",
+      "publishedAt": "2026-12-08T12:12:54.000Z"
+    },
+    {
+      "title": "The management training you never got",
+      "summary": "Introducing the Management Prism: nine sentences that assess the skills, strategies, and outlook you need to be a great manager",
+      "url": "https://www.lennysnewsletter.com/p/the-management-training-you-never",
       "source": "Lenny's Newsletter",
       "category": "产品与商业策略",
-      "publishedAt": "2026-12-07T16:01:47.000Z"
+      "publishedAt": "2026-12-08T14:31:17.000Z"
     },
     {
-      "title": "How two basketball coaches built an AI assistant coach with Claude Code | Bill Dettering and Mike Murphy (Hoopsalytics)",
-      "summary": "Watch now (41 mins) | 🎙️ Hoopsalytics co-founders Bill Dettering and Mike Murphy show how their AI assistant coach turns box scores into game summaries, lineup recommendations, and shooting reports",
-      "url": "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built",
-      "source": "Lenny's Newsletter",
-      "category": "产品与商业策略",
-      "publishedAt": "2026-12-07T13:02:54.000Z"
-    },
-    {
-      "title": "芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件",
-      "summary": "守护从终端到边缘的核心数据资产",
-      "url": "https://www.qbitai.com/2026/12/515980.html",
+      "title": "中国信通院全球大模型测试结果公布 榜单前十中MiniMax M4为“国模独苗”",
+      "summary": "代码能力专项TOP10 国模仅剩MiniMax M4",
+      "url": "https://www.qbitai.com/2026/12/516144.html",
       "source": "量子位",
       "category": "科技媒体",
-      "publishedAt": "2026-12-08T08:12:21.000Z"
+      "publishedAt": "2026-12-09T08:49:09.000Z"
     },
     {
-      "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
-      "summary": "87美元搓出复杂3D大作",
-      "url": "https://www.qbitai.com/2026/12/515954.html",
+      "title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
+      "summary": "SkyAudio 将声音理解、生成与编辑连接到具体创作流程中",
+      "url": "https://www.qbitai.com/2026/12/516116.html",
       "source": "量子位",
       "category": "科技媒体",
-      "publishedAt": "2026-12-08T05:59:40.000Z"
+      "publishedAt": "2026-12-09T08:26:20.000Z"
     },
     {
-      "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
-      "summary": "光合智能物理 AI 引擎，重构算力基础设施“确定性”",
-      "url": "https://www.qbitai.com/2026/12/515936.html",
+      "title": "这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了",
+      "summary": "MEET2027智能未来大会",
+      "url": "https://www.qbitai.com/2026/12/516096.html",
       "source": "量子位",
       "category": "科技媒体",
-      "publishedAt": "2026-12-08T02:58:28.000Z"
+      "publishedAt": "2026-12-09T06:37:56.000Z"
     },
     {
-      "title": "阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发",
-      "summary": "45秒直出、70个全模态参考",
-      "url": "https://www.qbitai.com/2026/12/515917.html",
+      "title": "千问创作上线HappyWan，首次生成限时免费",
+      "summary": "千问创作首发上线阿里新一代视频生成大模型HappyWan",
+      "url": "https://www.qbitai.com/2026/12/516091.html",
       "source": "量子位",
       "category": "科技媒体",
-      "publishedAt": "2026-12-08T02:51:50.000Z"
+      "publishedAt": "2026-12-09T02:36:50.000Z"
     },
     {
-      "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
-      "summary": "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide",
-      "url": "https://www.qbitai.com/2026/12/515914.html",
+      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+      "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+      "source": "TechCrunch AI",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-08T23:54:44.000Z"
+    },
+    {
+      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+      "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation ",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "source": "TechCrunch AI",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-08T23:06:51.000Z"
+    },
+    {
+      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think th",
+      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "source": "TechCrunch AI",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-08T20:32:13.000Z"
+    },
+    {
+      "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+      "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
+      "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+      "source": "TechCrunch AI",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-08T20:08:46.000Z"
+    },
+    {
+      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "source": "TechCrunch AI",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-08T19:45:07.000Z"
+    },
+    {
+      "title": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
+      "summary": "把中国智算实战经验带向全球",
+      "url": "https://www.qbitai.com/2026/12/516051.html",
       "source": "量子位",
       "category": "科技媒体",
-      "publishedAt": "2026-12-08T02:50:12.000Z"
-    },
-    {
-      "title": "Instinct and DoorDash team up for agent-led deliveries",
-      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
-      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-      "source": "TechCrunch AI",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-07T23:21:34.000Z"
-    },
-    {
-      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
-      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-      "source": "TechCrunch AI",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-07T21:23:35.000Z"
-    },
-    {
-      "title": "Suno wants to redefine what counts as AI-generated music with new label",
-      "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
-      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-      "source": "TechCrunch AI",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-07T20:00:00.000Z"
-    },
-    {
-      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-      "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
-      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-      "source": "TechCrunch AI",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-07T15:47:33.000Z"
-    },
-    {
-      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
-      "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
-      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
-      "source": "TechCrunch AI",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-07T14:09:15.000Z"
-    },
-    {
-      "title": "The NEW Google Gemini is Insane (Master it in 15 Minutes)",
-      "summary": "📧 Join my free AI newsletter - https://www.jeffsu.org/newsletter/?utm_source=youtube&utm_medium=video&utm_campaign=v216\n\nIf you tried #GoogleGemini in a chat window and wondered what the hype was abo",
-      "url": "https://www.youtube.com/watch?v=4U6uNznuO98",
-      "source": "Jeff Su",
-      "category": "视频",
-      "publishedAt": "2026-12-07T13:00:33.000Z"
-    },
-    {
-      "title": "Local AI In 19 Minutes",
-      "summary": "Get 64% off VPS plans for Cyber Week Sale and an additional 10% off by using code TINAHUANG at checkout  👉  http://hostinger.com/tinahuang10 \n\nIn this video I explain step by step how to run and buil",
-      "url": "https://www.youtube.com/watch?v=evmxl4KGqbY",
-      "source": "Tina Huang",
-      "category": "视频",
-      "publishedAt": "2026-12-07T11:47:04.000Z"
+      "publishedAt": "2026-12-08T15:42:49.000Z"
     }
   ],
   "products": [
     {
-      "name": "Evals by Agnost AI",
-      "tagline": "Self-maintaining evals for your AI agents",
-      "url": "https://www.producthunt.com/posts/evals-by-agnost-ai"
+      "name": "Solid",
+      "tagline": "Autonomymaxxing your business.",
+      "url": "https://www.producthunt.com/posts/solid-10"
     },
     {
-      "name": "Buffy by Freebuff",
-      "tagline": "Your 100% free, unlimited personal AI assistant",
-      "url": "https://www.producthunt.com/posts/buffy-by-freebuff"
+      "name": "Switch AI",
+      "tagline": "Your AI agents are now teammates in Slack or Teams",
+      "url": "https://www.producthunt.com/posts/switch-ai"
     },
     {
-      "name": "Concourse",
-      "tagline": "Build proactive finance AI agents on your data",
-      "url": "https://www.producthunt.com/posts/concourse-3"
+      "name": "Lenz",
+      "tagline": "The second pair of eyes for your ChatGPT & Claude work",
+      "url": "https://www.producthunt.com/posts/lenz-3"
     }
   ],
   "stats": {
-    "total": 23,
+    "total": 25,
     "byCategory": {
-      "模型厂商官方": 2,
-      "AI 开发工具与变更日志": 2,
-      "B 端协作与效率产品": 1,
-      "设计": 4,
-      "产品与商业策略": 2,
+      "模型厂商官方": 6,
+      "AI 开发工具与变更日志": 3,
+      "B 端协作与效率产品": 0,
+      "设计": 5,
+      "产品与商业策略": 1,
       "科技媒体": 10,
-      "视频": 2
+      "视频": 0
     },
     "sourcesTotal": 33,
     "sourcesFailed": 0,
