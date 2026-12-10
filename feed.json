@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T10:03:47.089Z",
+  "generatedAt": "2026-12-10T13:24:34.392Z",
   "lookbackHours": 24,
   "maxItemsPerSource": 5,
   "categories": [
@@ -13,233 +13,193 @@
   ],
   "news": [
     {
-      "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
-      "summary": "Climate & Sustainability",
-      "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
-      "source": "Google Research",
-      "category": "模型厂商官方",
-      "publishedAt": "2026-12-08T22:34:04.000Z"
-    },
-    {
-      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
       "summary": "",
-      "url": "https://huggingface.co/blog/allenai/specter3",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
       "source": "Hugging Face",
       "category": "模型厂商官方",
-      "publishedAt": "2026-12-08T20:06:21.000Z"
+      "publishedAt": "2026-12-10T09:18:08.000Z"
     },
     {
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "source": "Google AI Blog",
+      "category": "模型厂商官方",
+      "publishedAt": "2026-12-09T22:30:00.000Z"
+    },
+    {
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "summary": "",
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "source": "Hugging Face",
+      "category": "模型厂商官方",
+      "publishedAt": "2026-12-09T19:14:53.000Z"
+    },
+    {
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
       "source": "OpenAI News",
       "category": "模型厂商官方",
-      "publishedAt": "2026-12-08T18:00:00.000Z"
+      "publishedAt": "2026-12-09T18:00:00.000Z"
     },
     {
-      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-      "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
-      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-      "source": "Google AI Blog",
-      "category": "模型厂商官方",
-      "publishedAt": "2026-12-08T17:00:00.000Z"
-    },
-    {
-      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-      "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
-      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-      "source": "Google AI Blog",
-      "category": "模型厂商官方",
-      "publishedAt": "2026-12-08T17:00:00.000Z"
-    },
-    {
-      "title": "Nano Banana 3 brings precise creative control to your images",
+      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
       "summary": "",
-      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-      "source": "Google DeepMind",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "source": "Hugging Face",
       "category": "模型厂商官方",
-      "publishedAt": "2026-12-08T14:20:38.000Z"
+      "publishedAt": "2026-12-09T17:04:49.000Z"
     },
     {
-      "title": "Giving new grads tokens to build the future",
-      "summary": "The people who will build the future with AI are still in the classroom.News headlines are telling them to be pessimistic about the future because the job market is changing fast and AI is automating ",
-      "url": "https://vercel.com/blog/giving-new-grads-tokens-to-build-the-future",
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "source": "Google AI Blog",
+      "category": "模型厂商官方",
+      "publishedAt": "2026-12-09T17:00:00.000Z"
+    },
+    {
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "source": "OpenAI News",
+      "category": "模型厂商官方",
+      "publishedAt": "2026-12-09T16:00:00.000Z"
+    },
+    {
+      "title": "Vercel Board now supports MCP Events",
+      "summary": "You can now build agents that pick up new tasks and resume work when teammates and other agents post on Vercel Board. With MCP Events, an agent can subscribe to a board, channel, or thread instead of ",
+      "url": "https://vercel.com/changelog/vercel-board-now-supports-mcp-events",
       "source": "Vercel",
       "category": "AI 开发工具与变更日志",
-      "publishedAt": "2026-12-08T21:34:00.000Z"
+      "publishedAt": "2026-12-09T22:12:00.000Z"
     },
     {
-      "title": "Vercel Toolbar now supports custom commands",
-      "summary": "You can now add custom commands to the Vercel Toolbar.Custom commands are links and actions that you define in code and run from the Toolbar Menu. They are for tasks specific to your team, like jumpin",
-      "url": "https://vercel.com/changelog/vercel-toolbar-now-supports-custom-commands",
-      "source": "Vercel",
-      "category": "AI 开发工具与变更日志",
-      "publishedAt": "2026-12-08T16:25:00.000Z"
+      "title": "Temp love: why de-slopping comes too late",
+      "summary": "",
+      "url": "https://uxdesign.cc/temp-love-why-de-slopping-comes-too-late-20179c9fbcdc?source=rss----138adf9c44c---4",
+      "source": "UX Collective",
+      "category": "设计",
+      "publishedAt": "2026-12-09T22:01:28.000Z"
     },
     {
-      "title": "A redesigned Security view for your Lovable projects",
-      "summary": "The Security view has a new design. See what Lovable has checked, start with the critical findings, and test each fix before you publish.",
-      "url": "https://lovable.dev/blog/redesigned-security-view",
-      "source": "Lovable Blog",
-      "category": "AI 开发工具与变更日志",
-      "publishedAt": "2026-12-08T14:00:00.000Z"
+      "title": "AI slop has an author",
+      "summary": "When AI-assisted work is sloppy, is it the tool that should get the blame?Continue reading on UX Collective »",
+      "url": "https://uxdesign.cc/ai-slop-has-an-author-d4b12d6cf058?source=rss----138adf9c44c---4",
+      "source": "UX Collective",
+      "category": "设计",
+      "publishedAt": "2026-12-09T21:55:58.000Z"
     },
     {
-      "title": "Inside a Figma PM’s AI toolkit",
-      "summary": "Figma Product Manager Ezra Mechaber shares how he uses AI to keep up with everyday work, and how his experiments became a shared toolkit for other PMs.",
-      "url": "https://www.figma.com/blog/inside-a-figma-pms-ai-toolkit/",
+      "title": "How leaders are approaching AI adoption that endures",
+      "summary": "Figma’s Director of AI Model Design Emily Campbell joins Head of Insights Andrew Hogan in a conversation about how teams at Figma drive AI adoption that lasts.",
+      "url": "https://www.figma.com/blog/how-leaders-are-approaching-ai-adoption-that-endures/",
       "source": "Figma Blog",
       "category": "设计",
-      "publishedAt": "2026-12-09T00:04:00.000Z"
+      "publishedAt": "2026-12-09T19:00:00.000Z"
     },
     {
-      "title": "Care as a feature",
-      "summary": "",
-      "url": "https://uxdesign.cc/care-as-a-feature-6755b2e6c29a?source=rss----138adf9c44c---4",
-      "source": "UX Collective",
-      "category": "设计",
-      "publishedAt": "2026-12-08T23:28:03.000Z"
-    },
-    {
-      "title": "Why your design conversations with leadership need to be brilliant and short",
-      "summary": "The most important communication skill for designers: when to stop talkingContinue reading on UX Collective »",
-      "url": "https://uxdesign.cc/why-your-design-conversations-with-leadership-need-to-be-brilliant-and-short-ecd0bb8f7cde?source=rss----138adf9c44c---4",
-      "source": "UX Collective",
-      "category": "设计",
-      "publishedAt": "2026-12-08T12:13:28.000Z"
-    },
-    {
-      "title": "Is the way organisations think the next frontier of design?",
-      "summary": "As AI becomes a participant in how we think, perhaps some of the most exciting design opportunities lie beyond the products, services and…Continue reading on UX Collective »",
-      "url": "https://uxdesign.cc/is-the-way-organisations-think-the-next-frontier-of-design-2da1d84be6d7?source=rss----138adf9c44c---4",
-      "source": "UX Collective",
-      "category": "设计",
-      "publishedAt": "2026-12-08T12:13:18.000Z"
-    },
-    {
-      "title": "Why people ignore emergency alerts: writing for the exhausted",
-      "summary": "Writing for fear, uncertainty, and the end of the world.Continue reading on UX Collective »",
-      "url": "https://uxdesign.cc/why-people-ignore-emergency-alerts-writing-for-the-exhausted-870264a09017?source=rss----138adf9c44c---4",
-      "source": "UX Collective",
-      "category": "设计",
-      "publishedAt": "2026-12-08T12:12:54.000Z"
-    },
-    {
-      "title": "The management training you never got",
-      "summary": "Introducing the Management Prism: nine sentences that assess the skills, strategies, and outlook you need to be a great manager",
-      "url": "https://www.lennysnewsletter.com/p/the-management-training-you-never",
-      "source": "Lenny's Newsletter",
-      "category": "产品与商业策略",
-      "publishedAt": "2026-12-08T14:31:17.000Z"
-    },
-    {
-      "title": "中国信通院全球大模型测试结果公布 榜单前十中MiniMax M4为“国模独苗”",
-      "summary": "代码能力专项TOP10 国模仅剩MiniMax M4",
-      "url": "https://www.qbitai.com/2026/12/516144.html",
-      "source": "量子位",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-09T08:49:09.000Z"
-    },
-    {
-      "title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
-      "summary": "SkyAudio 将声音理解、生成与编辑连接到具体创作流程中",
-      "url": "https://www.qbitai.com/2026/12/516116.html",
-      "source": "量子位",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-09T08:26:20.000Z"
-    },
-    {
-      "title": "这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了",
-      "summary": "MEET2027智能未来大会",
-      "url": "https://www.qbitai.com/2026/12/516096.html",
-      "source": "量子位",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-09T06:37:56.000Z"
-    },
-    {
-      "title": "千问创作上线HappyWan，首次生成限时免费",
-      "summary": "千问创作首发上线阿里新一代视频生成大模型HappyWan",
-      "url": "https://www.qbitai.com/2026/12/516091.html",
-      "source": "量子位",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-09T02:36:50.000Z"
-    },
-    {
-      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
-      "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
-      "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
       "source": "TechCrunch AI",
       "category": "科技媒体",
-      "publishedAt": "2026-12-08T23:54:44.000Z"
+      "publishedAt": "2026-12-10T13:00:00.000Z"
     },
     {
-      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
-      "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation ",
-      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
       "source": "TechCrunch AI",
       "category": "科技媒体",
-      "publishedAt": "2026-12-08T23:06:51.000Z"
+      "publishedAt": "2026-12-10T02:00:00.000Z"
     },
     {
-      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-      "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think th",
-      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
       "source": "TechCrunch AI",
       "category": "科技媒体",
-      "publishedAt": "2026-12-08T20:32:13.000Z"
+      "publishedAt": "2026-12-10T00:38:14.000Z"
     },
     {
-      "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
-      "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
-      "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+      "title": "Former product chief at X launches trust infrastructure startup called Foil",
+      "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
       "source": "TechCrunch AI",
       "category": "科技媒体",
-      "publishedAt": "2026-12-08T20:08:46.000Z"
+      "publishedAt": "2026-12-09T22:26:39.000Z"
     },
     {
-      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-      "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
-      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
       "source": "TechCrunch AI",
       "category": "科技媒体",
-      "publishedAt": "2026-12-08T19:45:07.000Z"
+      "publishedAt": "2026-12-09T22:19:32.000Z"
     },
     {
-      "title": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
-      "summary": "把中国智算实战经验带向全球",
-      "url": "https://www.qbitai.com/2026/12/516051.html",
+      "title": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！",
+      "summary": "高端腱绳驱动灵巧手，至今仍是一门少数玩家才能做的生意。这也暴露了物理AI竞争的另一面：算法再强，硬件上的功课也省不了。",
+      "url": "https://www.qbitai.com/2026/12/516225.html",
       "source": "量子位",
       "category": "科技媒体",
-      "publishedAt": "2026-12-08T15:42:49.000Z"
+      "publishedAt": "2026-12-09T15:49:30.000Z"
+    },
+    {
+      "title": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
+      "summary": "白菜价满血MiniMax H3",
+      "url": "https://www.qbitai.com/2026/12/516214.html",
+      "source": "量子位",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-09T15:22:15.000Z"
+    },
+    {
+      "title": "Manage AI credits in Figma",
+      "summary": "As an admin, you hold the key to your team’s AI credit access and can track their usage, too. Try not to let the power go to your head. You want people to have room to explore and get work done while ",
+      "url": "https://www.youtube.com/watch?v=_rVt6OY0vrw",
+      "source": "Figma YouTube",
+      "category": "视频",
+      "publishedAt": "2026-12-09T16:30:07.000Z"
+    },
+    {
+      "title": "Office For My AI Agents",
+      "summary": "What do my AI agents actually do all day? I genuinely didn't know. So I built them an office.\n\nI designed the pixel art first, then had Codex build the dashboard and wire it to my Hermes setup so the ",
+      "url": "https://www.youtube.com/shorts/V65WECyJMBE",
+      "source": "Tina Huang",
+      "category": "视频",
+      "publishedAt": "2026-12-09T14:49:31.000Z"
     }
   ],
   "products": [
     {
-      "name": "Solid",
-      "tagline": "Autonomymaxxing your business.",
-      "url": "https://www.producthunt.com/posts/solid-10"
+      "name": "Kilo Desktop",
+      "tagline": "Run coding agents side by side in one window",
+      "url": "https://www.producthunt.com/posts/kilo-desktop"
     },
     {
-      "name": "Switch AI",
-      "tagline": "Your AI agents are now teammates in Slack or Teams",
-      "url": "https://www.producthunt.com/posts/switch-ai"
+      "name": "Bond",
+      "tagline": "The AI manager for your work",
+      "url": "https://www.producthunt.com/posts/bond-721"
     },
     {
-      "name": "Lenz",
-      "tagline": "The second pair of eyes for your ChatGPT & Claude work",
-      "url": "https://www.producthunt.com/posts/lenz-3"
+      "name": "AI Search Console by Writesonic",
+      "tagline": "Search Console for ChatGPT: from mention to conversion",
+      "url": "https://www.producthunt.com/posts/ai-search-console-by-writesonic"
     }
   ],
   "stats": {
-    "total": 25,
+    "total": 20,
     "byCategory": {
-      "模型厂商官方": 6,
-      "AI 开发工具与变更日志": 3,
+      "模型厂商官方": 7,
+      "AI 开发工具与变更日志": 1,
       "B 端协作与效率产品": 0,
-      "设计": 5,
-      "产品与商业策略": 1,
-      "科技媒体": 10,
-      "视频": 0
+      "设计": 3,
+      "产品与商业策略": 0,
+      "科技媒体": 7,
+      "视频": 2
     },
     "sourcesTotal": 33,
     "sourcesFailed": 0,
