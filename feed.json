@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T13:58:34.024Z",
+  "generatedAt": "2026-12-12T13:55:58.332Z",
   "lookbackHours": 24,
   "maxItemsPerSource": 5,
   "categories": [
@@ -13,241 +13,153 @@
   ],
   "news": [
     {
-      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-      "summary": "",
-      "url": "https://huggingface.co/blog/training-swarms-part-2",
-      "source": "Hugging Face",
-      "category": "模型厂商官方",
-      "publishedAt": "2026-12-11T00:00:00.000Z"
-    },
-    {
-      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-      "summary": "",
-      "url": "https://huggingface.co/blog/hf-s3ream",
-      "source": "Hugging Face",
-      "category": "模型厂商官方",
-      "publishedAt": "2026-12-11T00:00:00.000Z"
-    },
-    {
-      "title": "The Open Data Behind Nemotron Models",
-      "summary": "",
-      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-      "source": "Hugging Face",
-      "category": "模型厂商官方",
-      "publishedAt": "2026-12-10T19:15:09.000Z"
-    },
-    {
-      "title": "Accurate, robust transcription for real-world audio",
-      "summary": "",
-      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-      "source": "Google DeepMind",
-      "category": "模型厂商官方",
-      "publishedAt": "2026-12-10T17:06:40.000Z"
-    },
-    {
-      "title": "New updates to SynthID Detector",
-      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-      "source": "Google AI Blog",
-      "category": "模型厂商官方",
-      "publishedAt": "2026-12-10T17:00:00.000Z"
-    },
-    {
-      "title": "Playground is expanding to more countries and languages around the world.",
-      "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-      "source": "Google AI Blog",
-      "category": "模型厂商官方",
-      "publishedAt": "2026-12-10T17:00:00.000Z"
-    },
-    {
-      "title": "Search Live adds new visual responses for your voice conversations.",
-      "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
-      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-      "source": "Google AI Blog",
-      "category": "模型厂商官方",
-      "publishedAt": "2026-12-10T17:00:00.000Z"
-    },
-    {
-      "title": "Our work with the Farm Bureau to support U.S. farmers",
-      "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
-      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-      "source": "Google AI Blog",
-      "category": "模型厂商官方",
-      "publishedAt": "2026-12-10T16:00:00.000Z"
-    },
-    {
-      "title": "Training the next Olmo with Google Cloud TPUs",
-      "summary": "",
-      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-      "source": "Hugging Face",
-      "category": "模型厂商官方",
-      "publishedAt": "2026-12-10T15:05:52.000Z"
-    },
-    {
-      "title": "Investing in San Francisco",
-      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "title": "Introducing GPT‑6.3 Astra",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
       "source": "OpenAI News",
       "category": "模型厂商官方",
-      "publishedAt": "2026-12-10T15:00:00.000Z"
+      "publishedAt": "2026-12-11T19:00:00.000Z"
     },
     {
-      "title": "Honoring human rights defenders",
-      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-      "url": "https://openai.com/index/honoring-human-rights-defenders",
-      "source": "OpenAI News",
+      "title": "10 years: From a landmark paper to one million AI eye screenings",
+      "summary": "Health & Bioscience",
+      "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+      "source": "Google Research",
       "category": "模型厂商官方",
-      "publishedAt": "2026-12-10T14:00:00.000Z"
+      "publishedAt": "2026-12-11T17:00:02.000Z"
     },
     {
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "title": "Easing power grid congestion",
+      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
       "source": "Google DeepMind",
       "category": "模型厂商官方",
-      "publishedAt": "2026-12-10T13:59:25.000Z"
+      "publishedAt": "2026-12-11T14:59:34.000Z"
     },
     {
-      "title": "The app is the benchmark",
-      "summary": "How Lovable uses LovaBench to build apps, test them in a browser, and compare model scores with real user feedback.",
-      "url": "https://lovable.dev/blog/the-app-is-the-benchmark",
-      "source": "Lovable Blog",
-      "category": "AI 开发工具与变更日志",
-      "publishedAt": "2026-12-11T12:00:00.000Z"
-    },
-    {
-      "title": "Vercel Passport Python SDK is now available",
-      "summary": "The Python SDK for Vercel Passport is now available.Reading and verifying visitor identities no longer means decoding and checking the token yourself. The SDK mirrors the helpers in @vercel/passport, ",
-      "url": "https://vercel.com/changelog/vercel-passport-python",
-      "source": "Vercel",
-      "category": "AI 开发工具与变更日志",
-      "publishedAt": "2026-12-11T00:00:00.000Z"
-    },
-    {
-      "title": "Everybody is a sh*t designer: why design is being overlooked",
-      "summary": "",
-      "url": "https://uxdesign.cc/everybody-is-a-sh-t-designer-why-design-is-being-overlooked-f3cdee2e279b?source=rss----138adf9c44c---4",
+      "title": "Your plane is built to withstand the worst. Why isn’t your product?",
+      "summary": "Lessons from aviation on how to fail in the best way.Continue reading on UX Collective »",
+      "url": "https://uxdesign.cc/your-plane-is-built-to-withstand-the-worst-why-isnt-your-product-07f4eb291abc?source=rss----138adf9c44c---4",
       "source": "UX Collective",
       "category": "设计",
-      "publishedAt": "2026-12-10T20:37:14.000Z"
+      "publishedAt": "2026-12-11T18:51:45.000Z"
     },
     {
-      "title": "I’ve seen this movie before: what past technology waves tell us about AI",
-      "summary": "",
-      "url": "https://uxdesign.cc/ive-seen-this-movie-before-what-past-technology-waves-tell-us-about-ai-044d9e1d90e8?source=rss----138adf9c44c---4",
-      "source": "UX Collective",
+      "title": "AI for UX: Getting Started with 6 Core Proficiencies",
+      "summary": "Frequent AI use doesn’t guarantee skilled use. Building these 6 proficiencies will help you get real value from AI in your UX work.",
+      "url": "https://www.nngroup.com/articles/ai-ux-getting-started/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication",
+      "source": "NN/g",
       "category": "设计",
-      "publishedAt": "2026-12-10T20:36:39.000Z"
+      "publishedAt": "2026-12-11T18:00:00.000Z"
     },
     {
-      "title": "Design, meet the lawyers",
-      "summary": "",
-      "url": "https://uxdesign.cc/design-meet-the-lawyers-e4884ae1619b?source=rss----138adf9c44c---4",
-      "source": "UX Collective",
+      "title": "Top 10 UX Study Guides and Glossaries: 2026 Edition",
+      "summary": "The study guides and glossaries that were most popular in 2026",
+      "url": "https://www.nngroup.com/articles/top-guides-2026/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication",
+      "source": "NN/g",
       "category": "设计",
-      "publishedAt": "2026-12-10T20:35:42.000Z"
+      "publishedAt": "2026-12-11T18:00:00.000Z"
     },
     {
-      "title": "Form follows prompt",
-      "summary": "",
-      "url": "https://uxdesign.cc/form-follows-prompt-3e8ddeb42f2e?source=rss----138adf9c44c---4",
-      "source": "UX Collective",
-      "category": "设计",
-      "publishedAt": "2026-12-10T20:35:13.000Z"
+      "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
+      "summary": "Watch now (34 mins) | 🎙️ My hands-on GPT-6.3 Astra review: Codex Persistent Mode, 70 subagents deleting nearly 250,000 lines of code overnight, Blender animations made entirely with code, and why Ope",
+      "url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
+      "source": "Lenny's Newsletter",
+      "category": "产品与商业策略",
+      "publishedAt": "2026-12-11T19:15:38.000Z"
     },
     {
-      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
       "source": "TechCrunch AI",
       "category": "科技媒体",
-      "publishedAt": "2026-12-11T07:41:20.000Z"
+      "publishedAt": "2026-12-12T00:11:21.000Z"
     },
     {
-      "title": "Nvidia’s stock gives back its Huang bump entirely",
-      "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
-      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
       "source": "TechCrunch AI",
       "category": "科技媒体",
-      "publishedAt": "2026-12-11T00:55:42.000Z"
+      "publishedAt": "2026-12-11T20:57:05.000Z"
     },
     {
-      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-      "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
-      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
       "source": "TechCrunch AI",
       "category": "科技媒体",
-      "publishedAt": "2026-12-10T21:20:03.000Z"
+      "publishedAt": "2026-12-11T16:10:27.000Z"
     },
     {
-      "title": "Google engineer resigns over ‘reckless pace of AI development’",
-      "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
-      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sough",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
       "source": "TechCrunch AI",
       "category": "科技媒体",
-      "publishedAt": "2026-12-10T21:14:59.000Z"
+      "publishedAt": "2026-12-11T16:05:06.000Z"
     },
     {
-      "title": "Gemini in Chrome can now automatically apply saved AI skills",
-      "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
-      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "title": "Jensen Huang had another bad day in Congress",
+      "summary": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
       "source": "TechCrunch AI",
       "category": "科技媒体",
-      "publishedAt": "2026-12-10T18:49:39.000Z"
+      "publishedAt": "2026-12-11T15:59:27.000Z"
     },
     {
-      "title": "Stop wasting money on Gemini",
-      "summary": "Phase 1: Just use Neon!\n\nPhase 2: Omg I'm going to use subagents and delegate using Carbon, Neon, and Hydrogen!\n\nPhase 3: Just use Neon!",
-      "url": "https://www.youtube.com/shorts/bqKNRIo5QFk",
-      "source": "Jeff Su",
+      "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+      "summary": "两款语音模型，一并放送",
+      "url": "https://www.qbitai.com/2026/12/516661.html",
+      "source": "量子位",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-11T14:12:47.000Z"
+    },
+    {
+      "title": "How to Build an AI-Native Startup in 2027",
+      "summary": "How I'm Building an AI-Native Startup for 2027\n\nTry Scrimba Explain for FREE here (save 20% on Pro plans):\nwww.scrimba.com/explain?via=allabtai\n\nGet early access:\nhttps://www.siktintelligence.com/\n\n🐦",
+      "url": "https://www.youtube.com/watch?v=JDKNy5UnbuU",
+      "source": "All About AI",
       "category": "视频",
-      "publishedAt": "2026-12-11T13:00:02.000Z"
+      "publishedAt": "2026-12-11T18:46:27.000Z"
     },
     {
-      "title": "Build with full context using Code Layers and Specs",
-      "summary": "Specs and code layers keep your research, requirements, designs, and prototypes together on the canvas, so every iteration builds on what came before.\n\n0:00 Intro\n00:43 Gather context in specs\n03:54 P",
-      "url": "https://www.youtube.com/watch?v=ZjnmbxmmfPM",
-      "source": "Figma YouTube",
+      "title": "AI Security",
+      "summary": "🐙 Free 28-Day AI Sprint Roadmap - pick your goal to get a clear, day-by-day path forward 👉 https://www.lonelyoctopus.com/ai-sprint-roadmap\n\n🤖 Want to get ahead in your career using AI? Join the wai",
+      "url": "https://www.youtube.com/shorts/qKBfTQpzPn0",
+      "source": "Tina Huang",
       "category": "视频",
-      "publishedAt": "2026-12-11T01:00:20.000Z"
-    },
-    {
-      "title": "Figma prototyping updates with the agent, motion play options, and transition variables",
-      "summary": "You can now prototype with Figma agent, apply easing and timing variables for prototype transitions, and set autoplay and looping of motion frames and instances. \n\n0:00 Intro\n0:16 Motion frame autopla",
-      "url": "https://www.youtube.com/watch?v=fGh48uaLH3k",
-      "source": "Figma YouTube",
-      "category": "视频",
-      "publishedAt": "2026-12-10T17:00:14.000Z"
+      "publishedAt": "2026-12-11T17:35:07.000Z"
     }
   ],
   "products": [
     {
-      "name": "Altertable.ai",
-      "tagline": "The agentic platform that puts your company data to work",
-      "url": "https://www.producthunt.com/posts/altertable-ai"
+      "name": "Weaver",
+      "tagline": "Your proactive AI agent for email and message",
+      "url": "https://www.producthunt.com/posts/weaver-6"
     },
     {
-      "name": "Nico",
-      "tagline": "AI desktop buddy. Share your screen, talk about anything.",
-      "url": "https://www.producthunt.com/posts/nico-2"
+      "name": "Tabifai",
+      "tagline": "AI builds and repairs your web scrapers",
+      "url": "https://www.producthunt.com/posts/tabifai"
     },
     {
-      "name": "Claude Duet",
-      "tagline": "Your AI coworker that spots what needs attention",
-      "url": "https://www.producthunt.com/posts/claude-duet-4"
+      "name": "GPT-6.3 Astra",
+      "tagline": "OpenAI's new flagship that sees, hears and works for hours",
+      "url": "https://www.producthunt.com/posts/gpt-6-3-astra-2"
     }
   ],
   "stats": {
-    "total": 26,
+    "total": 15,
     "byCategory": {
-      "模型厂商官方": 12,
-      "AI 开发工具与变更日志": 2,
+      "模型厂商官方": 3,
+      "AI 开发工具与变更日志": 0,
       "B 端协作与效率产品": 0,
-      "设计": 4,
-      "产品与商业策略": 0,
-      "科技媒体": 5,
-      "视频": 3
+      "设计": 3,
+      "产品与商业策略": 1,
+      "科技媒体": 6,
+      "视频": 2
     },
     "sourcesTotal": 33,
     "sourcesFailed": 0,
