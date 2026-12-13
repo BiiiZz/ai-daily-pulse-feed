@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T13:55:58.332Z",
+  "generatedAt": "2026-12-13T12:01:12.478Z",
   "lookbackHours": 24,
   "maxItemsPerSource": 5,
   "categories": [
@@ -13,153 +13,105 @@
   ],
   "news": [
     {
-      "title": "Introducing GPT‑6.3 Astra",
-      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "source": "OpenAI News",
-      "category": "模型厂商官方",
-      "publishedAt": "2026-12-11T19:00:00.000Z"
-    },
-    {
-      "title": "10 years: From a landmark paper to one million AI eye screenings",
-      "summary": "Health & Bioscience",
-      "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
-      "source": "Google Research",
-      "category": "模型厂商官方",
-      "publishedAt": "2026-12-11T17:00:02.000Z"
-    },
-    {
-      "title": "Easing power grid congestion",
-      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "source": "Google DeepMind",
-      "category": "模型厂商官方",
-      "publishedAt": "2026-12-11T14:59:34.000Z"
-    },
-    {
-      "title": "Your plane is built to withstand the worst. Why isn’t your product?",
-      "summary": "Lessons from aviation on how to fail in the best way.Continue reading on UX Collective »",
-      "url": "https://uxdesign.cc/your-plane-is-built-to-withstand-the-worst-why-isnt-your-product-07f4eb291abc?source=rss----138adf9c44c---4",
+      "title": "How to lose a streak of loyal users",
+      "summary": "",
+      "url": "https://uxdesign.cc/how-to-lose-a-streak-of-loyal-users-13c01c2a93e9?source=rss----138adf9c44c---4",
       "source": "UX Collective",
       "category": "设计",
-      "publishedAt": "2026-12-11T18:51:45.000Z"
+      "publishedAt": "2026-12-13T11:18:03.000Z"
     },
     {
-      "title": "AI for UX: Getting Started with 6 Core Proficiencies",
-      "summary": "Frequent AI use doesn’t guarantee skilled use. Building these 6 proficiencies will help you get real value from AI in your UX work.",
-      "url": "https://www.nngroup.com/articles/ai-ux-getting-started/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication",
-      "source": "NN/g",
+      "title": "Every blocker is a tool you haven’t built yet",
+      "summary": "",
+      "url": "https://uxdesign.cc/every-blocker-is-a-tool-you-havent-built-yet-b29b12b7e5bb?source=rss----138adf9c44c---4",
+      "source": "UX Collective",
       "category": "设计",
-      "publishedAt": "2026-12-11T18:00:00.000Z"
+      "publishedAt": "2026-12-13T00:33:57.000Z"
     },
     {
-      "title": "Top 10 UX Study Guides and Glossaries: 2026 Edition",
-      "summary": "The study guides and glossaries that were most popular in 2026",
-      "url": "https://www.nngroup.com/articles/top-guides-2026/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication",
-      "source": "NN/g",
+      "title": "How learning about code changed the way I design with AI",
+      "summary": "5 reasons why learning about code as a designer is still worth it.Continue reading on UX Collective »",
+      "url": "https://uxdesign.cc/how-learning-about-code-changed-the-way-i-design-with-ai-30031194c958?source=rss----138adf9c44c---4",
+      "source": "UX Collective",
       "category": "设计",
-      "publishedAt": "2026-12-11T18:00:00.000Z"
+      "publishedAt": "2026-12-13T00:33:37.000Z"
     },
     {
-      "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
-      "summary": "Watch now (34 mins) | 🎙️ My hands-on GPT-6.3 Astra review: Codex Persistent Mode, 70 subagents deleting nearly 250,000 lines of code overnight, Blender animations made entirely with code, and why Ope",
-      "url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
+      "title": "An ever sharper tool",
+      "summary": "",
+      "url": "https://uxdesign.cc/an-ever-sharper-tool-e995d832a72b?source=rss----138adf9c44c---4",
+      "source": "UX Collective",
+      "category": "设计",
+      "publishedAt": "2026-12-13T00:27:02.000Z"
+    },
+    {
+      "title": "AI won’t tell you what you need to hear. Your idea sucks.",
+      "summary": "",
+      "url": "https://uxdesign.cc/ai-wont-tell-you-what-you-need-to-hear-your-idea-sucks-4266997980ca?source=rss----138adf9c44c---4",
+      "source": "UX Collective",
+      "category": "设计",
+      "publishedAt": "2026-12-13T00:26:12.000Z"
+    },
+    {
+      "title": "🧠 Community Wisdom: Feeling underwater after a promotion to director, recruiting B2B research participants, posting about a layoff on LinkedIn, and more",
+      "summary": "Community Wisdom 309",
+      "url": "https://www.lennysnewsletter.com/p/community-wisdom-feeling-underwater",
       "source": "Lenny's Newsletter",
       "category": "产品与商业策略",
-      "publishedAt": "2026-12-11T19:15:38.000Z"
+      "publishedAt": "2026-12-12T16:54:41.000Z"
     },
     {
-      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
-      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
       "source": "TechCrunch AI",
       "category": "科技媒体",
-      "publishedAt": "2026-12-12T00:11:21.000Z"
+      "publishedAt": "2026-12-12T20:50:56.000Z"
     },
     {
-      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-      "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
-      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure A",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
       "source": "TechCrunch AI",
       "category": "科技媒体",
-      "publishedAt": "2026-12-11T20:57:05.000Z"
+      "publishedAt": "2026-12-12T18:00:00.000Z"
     },
     {
-      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-      "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
       "source": "TechCrunch AI",
       "category": "科技媒体",
-      "publishedAt": "2026-12-11T16:10:27.000Z"
-    },
-    {
-      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-      "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sough",
-      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-      "source": "TechCrunch AI",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-11T16:05:06.000Z"
-    },
-    {
-      "title": "Jensen Huang had another bad day in Congress",
-      "summary": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
-      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
-      "source": "TechCrunch AI",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-11T15:59:27.000Z"
-    },
-    {
-      "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
-      "summary": "两款语音模型，一并放送",
-      "url": "https://www.qbitai.com/2026/12/516661.html",
-      "source": "量子位",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-11T14:12:47.000Z"
-    },
-    {
-      "title": "How to Build an AI-Native Startup in 2027",
-      "summary": "How I'm Building an AI-Native Startup for 2027\n\nTry Scrimba Explain for FREE here (save 20% on Pro plans):\nwww.scrimba.com/explain?via=allabtai\n\nGet early access:\nhttps://www.siktintelligence.com/\n\n🐦",
-      "url": "https://www.youtube.com/watch?v=JDKNy5UnbuU",
-      "source": "All About AI",
-      "category": "视频",
-      "publishedAt": "2026-12-11T18:46:27.000Z"
-    },
-    {
-      "title": "AI Security",
-      "summary": "🐙 Free 28-Day AI Sprint Roadmap - pick your goal to get a clear, day-by-day path forward 👉 https://www.lonelyoctopus.com/ai-sprint-roadmap\n\n🤖 Want to get ahead in your career using AI? Join the wai",
-      "url": "https://www.youtube.com/shorts/qKBfTQpzPn0",
-      "source": "Tina Huang",
-      "category": "视频",
-      "publishedAt": "2026-12-11T17:35:07.000Z"
+      "publishedAt": "2026-12-12T17:27:55.000Z"
     }
   ],
   "products": [
     {
-      "name": "Weaver",
-      "tagline": "Your proactive AI agent for email and message",
-      "url": "https://www.producthunt.com/posts/weaver-6"
+      "name": "SoftSync",
+      "tagline": "The all-in-one AI CRM for growth",
+      "url": "https://www.producthunt.com/posts/softsync"
     },
     {
-      "name": "Tabifai",
-      "tagline": "AI builds and repairs your web scrapers",
-      "url": "https://www.producthunt.com/posts/tabifai"
+      "name": "CabinCRM",
+      "tagline": "A simple CRM that lives on your Mac. Pay once",
+      "url": "https://www.producthunt.com/posts/cabincrm"
     },
     {
-      "name": "GPT-6.3 Astra",
-      "tagline": "OpenAI's new flagship that sees, hears and works for hours",
-      "url": "https://www.producthunt.com/posts/gpt-6-3-astra-2"
+      "name": "Matter Mail",
+      "tagline": "Swipe through new mail and keep ongoing emails together",
+      "url": "https://www.producthunt.com/posts/matter-mail"
     }
   ],
   "stats": {
-    "total": 15,
+    "total": 9,
     "byCategory": {
-      "模型厂商官方": 3,
+      "模型厂商官方": 0,
       "AI 开发工具与变更日志": 0,
       "B 端协作与效率产品": 0,
-      "设计": 3,
+      "设计": 5,
       "产品与商业策略": 1,
-      "科技媒体": 6,
-      "视频": 2
+      "科技媒体": 3,
+      "视频": 0
     },
     "sourcesTotal": 33,
     "sourcesFailed": 0,
