@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T12:01:12.478Z",
+  "generatedAt": "2026-12-14T12:51:26.509Z",
   "lookbackHours": 24,
   "maxItemsPerSource": 5,
   "categories": [
@@ -13,105 +13,129 @@
   ],
   "news": [
     {
-      "title": "How to lose a streak of loyal users",
+      "title": "腾讯混元发布 Hy ASR 3.0：听清每一句、听懂话中意",
       "summary": "",
-      "url": "https://uxdesign.cc/how-to-lose-a-streak-of-loyal-users-13c01c2a93e9?source=rss----138adf9c44c---4",
-      "source": "UX Collective",
-      "category": "设计",
-      "publishedAt": "2026-12-13T11:18:03.000Z"
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkwODU2OTQyNQ==&amp;mid=2247499232&amp;idx=1&amp;sn=f3a6d8f9d0fca89b176e6d6e08056e5c",
+      "source": "腾讯混元",
+      "category": "模型厂商官方",
+      "publishedAt": "2026-12-14T11:05:00.000Z"
     },
     {
-      "title": "Every blocker is a tool you haven’t built yet",
+      "title": "Is monday.com slow or down? A quick diagnostic [2027]",
+      "summary": "The post Is monday.com slow or down? A quick diagnostic [2027] appeared first on monday.com Blog.",
+      "url": "https://monday.com/blog/project-management/monday-com-slow/",
+      "source": "Monday.com Blog",
+      "category": "B 端协作与效率产品",
+      "publishedAt": "2026-12-14T11:13:47.000Z"
+    },
+    {
+      "title": "Notetaker accuracy explained: what affects transcript quality in 2027",
+      "summary": "The post Notetaker accuracy explained: what affects transcript quality in 2027 appeared first on monday.com Blog.",
+      "url": "https://monday.com/blog/ai-agents/notetaker-accuracy-explained/",
+      "source": "Monday.com Blog",
+      "category": "B 端协作与效率产品",
+      "publishedAt": "2026-12-14T09:29:52.000Z"
+    },
+    {
+      "title": "A forklift to pick a daisy, form follows prompt, breaking the rules",
       "summary": "",
-      "url": "https://uxdesign.cc/every-blocker-is-a-tool-you-havent-built-yet-b29b12b7e5bb?source=rss----138adf9c44c---4",
+      "url": "https://uxdesign.cc/a-forklift-to-pick-a-daisy-form-follows-prompt-breaking-the-rules-e595bf902aa5?source=rss----138adf9c44c---4",
       "source": "UX Collective",
       "category": "设计",
-      "publishedAt": "2026-12-13T00:33:57.000Z"
+      "publishedAt": "2026-12-14T12:10:16.000Z"
     },
     {
-      "title": "How learning about code changed the way I design with AI",
-      "summary": "5 reasons why learning about code as a designer is still worth it.Continue reading on UX Collective »",
-      "url": "https://uxdesign.cc/how-learning-about-code-changed-the-way-i-design-with-ai-30031194c958?source=rss----138adf9c44c---4",
-      "source": "UX Collective",
-      "category": "设计",
-      "publishedAt": "2026-12-13T00:33:37.000Z"
-    },
-    {
-      "title": "An ever sharper tool",
-      "summary": "",
-      "url": "https://uxdesign.cc/an-ever-sharper-tool-e995d832a72b?source=rss----138adf9c44c---4",
-      "source": "UX Collective",
-      "category": "设计",
-      "publishedAt": "2026-12-13T00:27:02.000Z"
-    },
-    {
-      "title": "AI won’t tell you what you need to hear. Your idea sucks.",
-      "summary": "",
-      "url": "https://uxdesign.cc/ai-wont-tell-you-what-you-need-to-hear-your-idea-sucks-4266997980ca?source=rss----138adf9c44c---4",
-      "source": "UX Collective",
-      "category": "设计",
-      "publishedAt": "2026-12-13T00:26:12.000Z"
-    },
-    {
-      "title": "🧠 Community Wisdom: Feeling underwater after a promotion to director, recruiting B2B research participants, posting about a layoff on LinkedIn, and more",
-      "summary": "Community Wisdom 309",
-      "url": "https://www.lennysnewsletter.com/p/community-wisdom-feeling-underwater",
+      "title": "A grounding conversation on what AI is not changing | Jeff Patton",
+      "summary": "Listen now (77 mins) | Jeff Patton on ditching the user story template, “dancing bearware,” and the two things every great product team does",
+      "url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
       "source": "Lenny's Newsletter",
       "category": "产品与商业策略",
-      "publishedAt": "2026-12-12T16:54:41.000Z"
+      "publishedAt": "2026-12-13T13:31:59.000Z"
     },
     {
-      "title": "Google may have paused its work with data labeling startup Mercor",
-      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
       "source": "TechCrunch AI",
       "category": "科技媒体",
-      "publishedAt": "2026-12-12T20:50:56.000Z"
+      "publishedAt": "2026-12-13T21:51:05.000Z"
     },
     {
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure A",
-      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "title": "Claude users’ biggest request is AI safety",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
       "source": "TechCrunch AI",
       "category": "科技媒体",
-      "publishedAt": "2026-12-12T18:00:00.000Z"
+      "publishedAt": "2026-12-13T19:33:17.000Z"
     },
     {
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
-      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
       "source": "TechCrunch AI",
       "category": "科技媒体",
-      "publishedAt": "2026-12-12T17:27:55.000Z"
+      "publishedAt": "2026-12-13T16:00:00.000Z"
+    },
+    {
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "source": "TechCrunch AI",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-13T15:00:00.000Z"
+    },
+    {
+      "title": "2026年度AI十大趋势发布｜量子位智库",
+      "summary": "如何组织智能成为关键命题",
+      "url": "https://www.qbitai.com/2026/12/516918.html",
+      "source": "量子位",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-13T14:40:54.000Z"
+    },
+    {
+      "title": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027",
+      "summary": "量子计算将以“双指数规律”增长",
+      "url": "https://www.qbitai.com/2026/12/516805.html",
+      "source": "量子位",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-13T14:35:32.000Z"
+    },
+    {
+      "title": "SaaS is officially dead...1 prompt to make your own app stack",
+      "summary": "Get free Vibe Marketing prompts: https://clickhubspot.com/a13e\n\n🔗 Links\n- EveryApp repo: https://github.com/every-app/every-app\n- Treg: http://treg.to/?utm_source=youtube&utm_medium=aijason&utm_campa",
+      "url": "https://www.youtube.com/watch?v=gLwz6-wDPt0",
+      "source": "AI Jason",
+      "category": "视频",
+      "publishedAt": "2026-12-14T11:14:17.000Z"
     }
   ],
   "products": [
     {
-      "name": "SoftSync",
-      "tagline": "The all-in-one AI CRM for growth",
-      "url": "https://www.producthunt.com/posts/softsync"
+      "name": "PixVerse V7",
+      "tagline": "A flagship AI video model for fast, precise production",
+      "url": "https://www.producthunt.com/posts/pixverse-v7"
     },
     {
-      "name": "CabinCRM",
-      "tagline": "A simple CRM that lives on your Mac. Pay once",
-      "url": "https://www.producthunt.com/posts/cabincrm"
+      "name": "own.page 2.0",
+      "tagline": "Paste one link. AI builds your bento link in bio",
+      "url": "https://www.producthunt.com/posts/own-page-2-0"
     },
     {
-      "name": "Matter Mail",
-      "tagline": "Swipe through new mail and keep ongoing emails together",
-      "url": "https://www.producthunt.com/posts/matter-mail"
+      "name": "DFIRST",
+      "tagline": "One shared Claude Code agent for marketing teams",
+      "url": "https://www.producthunt.com/posts/dfirst"
     }
   ],
   "stats": {
-    "total": 9,
+    "total": 12,
     "byCategory": {
-      "模型厂商官方": 0,
+      "模型厂商官方": 1,
       "AI 开发工具与变更日志": 0,
-      "B 端协作与效率产品": 0,
-      "设计": 5,
+      "B 端协作与效率产品": 2,
+      "设计": 1,
       "产品与商业策略": 1,
-      "科技媒体": 3,
-      "视频": 0
+      "科技媒体": 6,
+      "视频": 1
     },
     "sourcesTotal": 33,
     "sourcesFailed": 0,
