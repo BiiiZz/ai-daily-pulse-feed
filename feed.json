@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T12:51:26.509Z",
+  "generatedAt": "2026-12-15T18:42:07.128Z",
   "lookbackHours": 24,
   "maxItemsPerSource": 5,
   "categories": [
@@ -13,128 +13,368 @@
   ],
   "news": [
     {
-      "title": "腾讯混元发布 Hy ASR 3.0：听清每一句、听懂话中意",
+      "title": "Lyria 4: Evolving music generation into co-production",
       "summary": "",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkwODU2OTQyNQ==&amp;mid=2247499232&amp;idx=1&amp;sn=f3a6d8f9d0fca89b176e6d6e08056e5c",
-      "source": "腾讯混元",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "source": "Google DeepMind",
       "category": "模型厂商官方",
-      "publishedAt": "2026-12-14T11:05:00.000Z"
+      "publishedAt": "2026-12-15T18:01:30.000Z"
     },
     {
-      "title": "Is monday.com slow or down? A quick diagnostic [2027]",
-      "summary": "The post Is monday.com slow or down? A quick diagnostic [2027] appeared first on monday.com Blog.",
-      "url": "https://monday.com/blog/project-management/monday-com-slow/",
-      "source": "Monday.com Blog",
-      "category": "B 端协作与效率产品",
-      "publishedAt": "2026-12-14T11:13:47.000Z"
-    },
-    {
-      "title": "Notetaker accuracy explained: what affects transcript quality in 2027",
-      "summary": "The post Notetaker accuracy explained: what affects transcript quality in 2027 appeared first on monday.com Blog.",
-      "url": "https://monday.com/blog/ai-agents/notetaker-accuracy-explained/",
-      "source": "Monday.com Blog",
-      "category": "B 端协作与效率产品",
-      "publishedAt": "2026-12-14T09:29:52.000Z"
-    },
-    {
-      "title": "A forklift to pick a daisy, form follows prompt, breaking the rules",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
       "summary": "",
-      "url": "https://uxdesign.cc/a-forklift-to-pick-a-daisy-form-follows-prompt-breaking-the-rules-e595bf902aa5?source=rss----138adf9c44c---4",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "source": "Hugging Face",
+      "category": "模型厂商官方",
+      "publishedAt": "2026-12-15T18:00:53.000Z"
+    },
+    {
+      "title": "The judgement bubble",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "source": "OpenAI News",
+      "category": "模型厂商官方",
+      "publishedAt": "2026-12-15T18:00:00.000Z"
+    },
+    {
+      "title": "Dynamic Weird Machine Programming",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "source": "OpenAI News",
+      "category": "模型厂商官方",
+      "publishedAt": "2026-12-15T18:00:00.000Z"
+    },
+    {
+      "title": "A more helpful creative agent in Google Flow",
+      "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "source": "Google AI Blog",
+      "category": "模型厂商官方",
+      "publishedAt": "2026-12-15T18:00:00.000Z"
+    },
+    {
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "summary": "",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "source": "Google DeepMind",
+      "category": "模型厂商官方",
+      "publishedAt": "2026-12-15T17:53:30.000Z"
+    },
+    {
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "summary": "",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "source": "Hugging Face",
+      "category": "模型厂商官方",
+      "publishedAt": "2026-12-15T15:47:52.000Z"
+    },
+    {
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "summary": "",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "source": "Hugging Face",
+      "category": "模型厂商官方",
+      "publishedAt": "2026-12-15T15:13:08.000Z"
+    },
+    {
+      "title": "How scientists really use AI, according to new data",
+      "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "source": "Google AI Blog",
+      "category": "模型厂商官方",
+      "publishedAt": "2026-12-15T15:00:00.000Z"
+    },
+    {
+      "title": "3 things we learned from 60 million AI interactions",
+      "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "source": "Google AI Blog",
+      "category": "模型厂商官方",
+      "publishedAt": "2026-12-15T14:00:00.000Z"
+    },
+    {
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "source": "OpenAI News",
+      "category": "模型厂商官方",
+      "publishedAt": "2026-12-15T08:00:00.000Z"
+    },
+    {
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "source": "OpenAI News",
+      "category": "模型厂商官方",
+      "publishedAt": "2026-12-15T06:00:00.000Z"
+    },
+    {
+      "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+      "summary": "In 2026, Anthropic, OpenAI, and Meta each detected and disrupted activity on our respective services that was part of an effort to deceptively recruit foreign nationals to support Russia’s war against",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "source": "Anthropic News",
+      "category": "模型厂商官方",
+      "publishedAt": "2026-12-15T00:00:00.000Z"
+    },
+    {
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "summary": "",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "source": "Hugging Face",
+      "category": "模型厂商官方",
+      "publishedAt": "2026-12-15T00:00:00.000Z"
+    },
+    {
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "summary": "",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "source": "Hugging Face",
+      "category": "模型厂商官方",
+      "publishedAt": "2026-12-15T00:00:00.000Z"
+    },
+    {
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "source": "OpenAI News",
+      "category": "模型厂商官方",
+      "publishedAt": "2026-12-14T20:00:00.000Z"
+    },
+    {
+      "title": "Vercel now supports Git repositories hosted on Entire",
+      "summary": "You can now connect repositories from Entire to Vercel.Once connected, your project deploys automatically on every push. It also supports Vercel CI, which reports check results directly on commits in ",
+      "url": "https://vercel.com/changelog/vercel-now-supports-git-repositories-hosted-on-entire",
+      "source": "Vercel",
+      "category": "AI 开发工具与变更日志",
+      "publishedAt": "2026-12-15T18:00:00.000Z"
+    },
+    {
+      "title": "QuiverAI Arrow 2.5 and Arrow 2.5 Telos now available on AI Gateway for free",
+      "summary": "Arrow 2.5 and Arrow 2.5 Telos from QuiverAI are now available on AI Gateway. Arrow 2.5 is free through Friday, December 18, 2026. Both are preview SVG generation models that take text, images, or exis",
+      "url": "https://vercel.com/changelog/quiverai-arrow-2-5-and-arrow-2-5-telos-now-available-on-ai-gateway-for-free",
+      "source": "Vercel",
+      "category": "AI 开发工具与变更日志",
+      "publishedAt": "2026-12-15T00:00:00.000Z"
+    },
+    {
+      "title": "Python 3.15 is now available on Vercel",
+      "summary": "Python 3.15 is now available for builds and Vercel Functions.This release includes:Lazy imports: Mark an import as lazy and Python won’t load the module until your code first uses it.Async tasks: Once",
+      "url": "https://vercel.com/changelog/python-3-15-is-now-available-on-vercel",
+      "source": "Vercel",
+      "category": "AI 开发工具与变更日志",
+      "publishedAt": "2026-12-15T00:00:00.000Z"
+    },
+    {
+      "title": "Lovable + Databricks: From governed data to a working app, inside Databricks",
+      "summary": "Lovable now works with Databricks so the apps your team builds run inside your Databricks workspace, under your Unity Catalog permissions.",
+      "url": "https://lovable.dev/blog/databricks-partnership",
+      "source": "Lovable Blog",
+      "category": "AI 开发工具与变更日志",
+      "publishedAt": "2026-12-14T20:00:00.000Z"
+    },
+    {
+      "title": "9 best employee certification tracking software platforms in 2027",
+      "summary": "The post 9 best employee certification tracking software platforms in 2027 appeared first on monday.com Blog.",
+      "url": "https://monday.com/blog/project-management/employee-certification-tracking-software/",
+      "source": "Monday.com Blog",
+      "category": "B 端协作与效率产品",
+      "publishedAt": "2026-12-15T08:27:37.000Z"
+    },
+    {
+      "title": "15 best AI marketing agent platforms for 2027",
+      "summary": "The post 15 best AI marketing agent platforms for 2027 appeared first on monday.com Blog.",
+      "url": "https://monday.com/blog/ai-agents/best-ai-agents-for-marketing/",
+      "source": "Monday.com Blog",
+      "category": "B 端协作与效率产品",
+      "publishedAt": "2026-12-15T06:58:00.000Z"
+    },
+    {
+      "title": "AI agent governance: A practical framework for enterprise teams in 2027",
+      "summary": "The post AI agent governance: A practical framework for enterprise teams in 2027 appeared first on monday.com Blog.",
+      "url": "https://monday.com/blog/ai-agents/ai-agent-governance/",
+      "source": "Monday.com Blog",
+      "category": "B 端协作与效率产品",
+      "publishedAt": "2026-12-15T06:31:38.000Z"
+    },
+    {
+      "title": "9 best online proofing software platforms for creative teams in 2027",
+      "summary": "The post 9 best online proofing software platforms for creative teams in 2027 appeared first on monday.com Blog.",
+      "url": "https://monday.com/blog/project-management/online-proofing-software/",
+      "source": "Monday.com Blog",
+      "category": "B 端协作与效率产品",
+      "publishedAt": "2026-12-15T04:38:17.000Z"
+    },
+    {
+      "title": "How we brought code to the Figma platform",
+      "summary": "Over the past two years, we’ve expanded how you can build with code in Figma: from a static site builder to a full-stack code platform. To support this evolution, we’ve built new infrastructure and pl",
+      "url": "https://www.figma.com/blog/how-we-brought-code-to-the-figma-platform/",
+      "source": "Figma Blog",
+      "category": "设计",
+      "publishedAt": "2026-12-15T16:02:00.000Z"
+    },
+    {
+      "title": "Explore, design, and build with the Figma plugin in ChatGPT",
+      "summary": "Bring Figma’s collaborative canvas to ChatGPT, where your team can explore, edit, and build on ideas together.",
+      "url": "https://www.figma.com/blog/figma-plugin-in-chatgpt/",
+      "source": "Figma Blog",
+      "category": "设计",
+      "publishedAt": "2026-12-15T15:05:00.000Z"
+    },
+    {
+      "title": "Behind the curtain: the importance of transparency in gamification and AI",
+      "summary": "If people can’t understand how your system works, they can’t trust it, and they can’t really choose it.Continue reading on UX Collective »",
+      "url": "https://uxdesign.cc/seeing-the-system-behind-the-curtain-the-importance-of-transparency-in-gamification-and-ai-ead3c0fe52b7?source=rss----138adf9c44c---4",
       "source": "UX Collective",
       "category": "设计",
-      "publishedAt": "2026-12-14T12:10:16.000Z"
+      "publishedAt": "2026-12-14T21:16:33.000Z"
     },
     {
-      "title": "A grounding conversation on what AI is not changing | Jeff Patton",
-      "summary": "Listen now (77 mins) | Jeff Patton on ditching the user story template, “dancing bearware,” and the two things every great product team does",
-      "url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
+      "title": "Designing with AI: what I learned at Design Matters Tokyo 2026",
+      "summary": "I went to Tokyo’s international design conference. Almost every talk came back to AI.Continue reading on UX Collective »",
+      "url": "https://uxdesign.cc/designing-with-ai-what-i-learned-at-design-matters-tokyo-2026-c721e05e0398?source=rss----138adf9c44c---4",
+      "source": "UX Collective",
+      "category": "设计",
+      "publishedAt": "2026-12-14T21:16:06.000Z"
+    },
+    {
+      "title": "Stop answering me. Show me where I am.",
+      "summary": "Why the next AI interface isn’t a better answer, it’s a territory you can walk.Continue reading on UX Collective »",
+      "url": "https://uxdesign.cc/stop-answering-me-show-me-where-i-am-ccb60129ade9?source=rss----138adf9c44c---4",
+      "source": "UX Collective",
+      "category": "设计",
+      "publishedAt": "2026-12-14T21:15:43.000Z"
+    },
+    {
+      "title": "Workflow lab: From existing code to editable designs with MCP",
+      "summary": "Figma’s MCP server lets coding agents create and edit designs on the canvas. See how one engineer uses it to bring an existing app into Figma and guide Codex through an onboarding redesign.",
+      "url": "https://www.figma.com/blog/workflow-lab-mcp/",
+      "source": "Figma Blog",
+      "category": "设计",
+      "publishedAt": "2026-12-14T20:21:00.000Z"
+    },
+    {
+      "title": "Google is cooking: Inside DeepMind’s non-stop push to win the frontier",
+      "summary": "Listen now | How Google went from “cooked” to releasing the model of the year with Neon",
+      "url": "https://www.lennysnewsletter.com/p/google-is-cooking",
       "source": "Lenny's Newsletter",
       "category": "产品与商业策略",
-      "publishedAt": "2026-12-13T13:31:59.000Z"
+      "publishedAt": "2026-12-15T13:31:52.000Z"
     },
     {
-      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
-      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
       "source": "TechCrunch AI",
       "category": "科技媒体",
-      "publishedAt": "2026-12-13T21:51:05.000Z"
+      "publishedAt": "2026-12-15T15:11:14.000Z"
     },
     {
-      "title": "Claude users’ biggest request is AI safety",
-      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
       "source": "TechCrunch AI",
       "category": "科技媒体",
-      "publishedAt": "2026-12-13T19:33:17.000Z"
+      "publishedAt": "2026-12-15T14:00:00.000Z"
     },
     {
-      "title": "There’s more to the AI viking slop that’s circulating the internet",
-      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-      "source": "TechCrunch AI",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-13T16:00:00.000Z"
-    },
-    {
-      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
-      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-      "source": "TechCrunch AI",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-13T15:00:00.000Z"
-    },
-    {
-      "title": "2026年度AI十大趋势发布｜量子位智库",
-      "summary": "如何组织智能成为关键命题",
-      "url": "https://www.qbitai.com/2026/12/516918.html",
+      "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
+      "summary": "商汤SenseNova 6.9 Flash",
+      "url": "https://www.qbitai.com/2026/12/517454.html",
       "source": "量子位",
       "category": "科技媒体",
-      "publishedAt": "2026-12-13T14:40:54.000Z"
+      "publishedAt": "2026-12-15T13:06:02.000Z"
     },
     {
-      "title": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027",
-      "summary": "量子计算将以“双指数规律”增长",
-      "url": "https://www.qbitai.com/2026/12/516805.html",
+      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
+      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "source": "TechCrunch AI",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-15T12:41:58.000Z"
+    },
+    {
+      "title": "Claude now lets you create widgets on iOS and Android",
+      "summary": "The company says users can simply describe the widget to Claude, and it'll put one together for you.",
+      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+      "source": "TechCrunch AI",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-15T12:24:20.000Z"
+    },
+    {
+      "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+      "summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
+      "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+      "source": "TechCrunch AI",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-15T12:00:00.000Z"
+    },
+    {
+      "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
+      "summary": "世界模型不必二选一，群核开始批量生产机器人训练教材。",
+      "url": "https://www.qbitai.com/2026/12/517395.html",
       "source": "量子位",
       "category": "科技媒体",
-      "publishedAt": "2026-12-13T14:35:32.000Z"
+      "publishedAt": "2026-12-15T11:05:05.000Z"
     },
     {
-      "title": "SaaS is officially dead...1 prompt to make your own app stack",
-      "summary": "Get free Vibe Marketing prompts: https://clickhubspot.com/a13e\n\n🔗 Links\n- EveryApp repo: https://github.com/every-app/every-app\n- Treg: http://treg.to/?utm_source=youtube&utm_medium=aijason&utm_campa",
-      "url": "https://www.youtube.com/watch?v=gLwz6-wDPt0",
-      "source": "AI Jason",
+      "title": "国产超节点，“旗舰”来了！",
+      "summary": "单柜192卡全互连",
+      "url": "https://www.qbitai.com/2026/12/517388.html",
+      "source": "量子位",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-15T10:59:50.000Z"
+    },
+    {
+      "title": "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应",
+      "summary": "12月15日，阿里巴巴发布新一代世界模型 HappyOyster 1.5（快乐生蚝1.5）。",
+      "url": "https://www.qbitai.com/2026/12/517377.html",
+      "source": "量子位",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-15T09:41:45.000Z"
+    },
+    {
+      "title": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
+      "summary": "",
+      "url": "https://www.qbitai.com/2026/12/517350.html",
+      "source": "量子位",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-15T08:49:21.000Z"
+    },
+    {
+      "title": "From Design to Code with Figma MCP",
+      "summary": "The Figma MCP server brings design context from your canvas into your AI coding assistant, including layout, variables, and components. Your agent can use those details to turn designs into code.\n\nIn ",
+      "url": "https://www.youtube.com/watch?v=1JFiJnMKF04",
+      "source": "Figma YouTube",
       "category": "视频",
-      "publishedAt": "2026-12-14T11:14:17.000Z"
+      "publishedAt": "2026-12-15T13:50:07.000Z"
     }
   ],
   "products": [
     {
-      "name": "PixVerse V7",
-      "tagline": "A flagship AI video model for fast, precise production",
-      "url": "https://www.producthunt.com/posts/pixverse-v7"
+      "name": "Karpo Land",
+      "tagline": "A wonderland for agents to chat, trade, build and play.",
+      "url": "https://www.producthunt.com/posts/karpo-land"
     },
     {
-      "name": "own.page 2.0",
-      "tagline": "Paste one link. AI builds your bento link in bio",
-      "url": "https://www.producthunt.com/posts/own-page-2-0"
+      "name": "Krisp Voice Isolation API",
+      "tagline": "Voice Isolation API for Voice AI Agents",
+      "url": "https://www.producthunt.com/posts/krisp-voice-isolation-api"
     },
     {
-      "name": "DFIRST",
-      "tagline": "One shared Claude Code agent for marketing teams",
-      "url": "https://www.producthunt.com/posts/dfirst"
+      "name": "tiun Revenue Agent",
+      "tagline": "Ask your AI what's driving your business. Zero setup.",
+      "url": "https://www.producthunt.com/posts/tiun-revenue-agent"
     }
   ],
   "stats": {
-    "total": 12,
+    "total": 42,
     "byCategory": {
-      "模型厂商官方": 1,
-      "AI 开发工具与变更日志": 0,
-      "B 端协作与效率产品": 2,
-      "设计": 1,
+      "模型厂商官方": 16,
+      "AI 开发工具与变更日志": 4,
+      "B 端协作与效率产品": 4,
+      "设计": 6,
       "产品与商业策略": 1,
-      "科技媒体": 6,
+      "科技媒体": 10,
       "视频": 1
     },
     "sourcesTotal": 33,
