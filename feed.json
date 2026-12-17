@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T11:13:58.195Z",
+  "generatedAt": "2026-12-17T04:55:38.571Z",
   "lookbackHours": 24,
   "maxItemsPerSource": 5,
   "categories": [
@@ -13,100 +13,60 @@
   ],
   "news": [
     {
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "source": "OpenAI News",
-      "category": "模型厂商官方",
-      "publishedAt": "2026-12-16T00:00:00.000Z"
-    },
-    {
-      "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
-      "summary": "Algorithms & Theory",
-      "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
+      "title": "Building planetary resilience against disease outbreaks",
+      "summary": "Earth AI",
+      "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
       "source": "Google Research",
       "category": "模型厂商官方",
-      "publishedAt": "2026-12-15T20:59:02.000Z"
+      "publishedAt": "2026-12-16T21:50:44.000Z"
     },
     {
-      "title": "Lyria 4: Evolving music generation into co-production",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
       "summary": "",
-      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
       "source": "Google DeepMind",
       "category": "模型厂商官方",
-      "publishedAt": "2026-12-15T18:01:30.000Z"
+      "publishedAt": "2026-12-16T20:03:38.000Z"
     },
     {
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
       "summary": "",
-      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "source": "Hugging Face",
-      "category": "模型厂商官方",
-      "publishedAt": "2026-12-15T18:00:53.000Z"
-    },
-    {
-      "title": "Dynamic Weird Machine Programming",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "source": "OpenAI News",
-      "category": "模型厂商官方",
-      "publishedAt": "2026-12-15T18:00:00.000Z"
-    },
-    {
-      "title": "The judgement bubble",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "source": "OpenAI News",
-      "category": "模型厂商官方",
-      "publishedAt": "2026-12-15T18:00:00.000Z"
-    },
-    {
-      "title": "A more helpful creative agent in Google Flow",
-      "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-      "source": "Google AI Blog",
-      "category": "模型厂商官方",
-      "publishedAt": "2026-12-15T18:00:00.000Z"
-    },
-    {
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "summary": "",
-      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
       "source": "Google DeepMind",
       "category": "模型厂商官方",
-      "publishedAt": "2026-12-15T17:53:30.000Z"
+      "publishedAt": "2026-12-16T16:00:35.000Z"
     },
     {
-      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "title": "Hugging Face Memo Series",
       "summary": "",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
       "source": "Hugging Face",
       "category": "模型厂商官方",
-      "publishedAt": "2026-12-15T15:47:52.000Z"
+      "publishedAt": "2026-12-16T12:20:44.000Z"
     },
     {
-      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "summary": "",
-      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-      "source": "Hugging Face",
-      "category": "模型厂商官方",
-      "publishedAt": "2026-12-15T15:13:08.000Z"
+      "title": "Replit Cloud Agents now keep your apps safe with OpenAI Daybreak Trusted Access",
+      "summary": "In October, critical vulnerabilities surfaced across software that much of the internet depends on. AI is making flaws faster to find and faster to exploit, and every company now faces the same two qu",
+      "url": "https://replit.com/blog/openai-daybreak-early-access",
+      "source": "Replit Blog",
+      "category": "AI 开发工具与变更日志",
+      "publishedAt": "2026-12-17T16:00:00.000Z"
     },
     {
-      "title": "How scientists really use AI, according to new data",
-      "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-      "source": "Google AI Blog",
-      "category": "模型厂商官方",
-      "publishedAt": "2026-12-15T15:00:00.000Z"
+      "title": "Agent Plugins 1.1 brings portable hooks to agents",
+      "summary": "Agent Plugins 1.1 is now available, bringing portable hooks to agents. Plugin authors can package hooks alongside skills and MCP server configurations to run checks, supply context, and automate steps",
+      "url": "https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents",
+      "source": "Vercel",
+      "category": "AI 开发工具与变更日志",
+      "publishedAt": "2026-12-16T21:00:00.000Z"
     },
     {
-      "title": "3 things we learned from 60 million AI interactions",
-      "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-      "source": "Google AI Blog",
-      "category": "模型厂商官方",
-      "publishedAt": "2026-12-15T14:00:00.000Z"
+      "title": "Vercel Flags now shows SDK key usage",
+      "summary": "Vercel Flags now shows recent flag evaluations for each SDK key in the dashboard and Vercel CLI. Check a key’s usage before revoking it to avoid disrupting applications that still rely on it.With Verc",
+      "url": "https://vercel.com/changelog/vercel-flags-now-shows-sdk-key-usage",
+      "source": "Vercel",
+      "category": "AI 开发工具与变更日志",
+      "publishedAt": "2026-12-16T12:33:00.000Z"
     },
     {
       "title": "Lovable’s first tender offer: sharing the value our team has built",
@@ -117,28 +77,20 @@
       "publishedAt": "2026-12-16T10:00:00.000Z"
     },
     {
-      "title": "How we make Vercel Flags fast",
-      "summary": "Over 25 billion flag evaluations run on Vercel Flags every day. Each one happens in your application's memory and resolves in under a millisecond, and flag updates reach every region globally in about",
-      "url": "https://vercel.com/blog/how-we-make-vercel-flags-fast",
+      "title": "Mark Mildenberger joins Vercel as Chief Legal Officer",
+      "summary": "When our customers run agents on Vercel, they're trusting us with software that can write code, call models, and act on their behalf.Legal plays a central role in earning that trust, and today we're w",
+      "url": "https://vercel.com/blog/mark-mildenberger-joins-vercel-as-chief-legal-officer",
       "source": "Vercel",
       "category": "AI 开发工具与变更日志",
-      "publishedAt": "2026-12-15T22:05:00.000Z"
+      "publishedAt": "2026-12-16T08:00:00.000Z"
     },
     {
-      "title": "DeepSeek V4.1 Flash 1214 is now available in Token Pass",
-      "summary": "DeepSeek V4.1 Flash 1214 is now available as a featured model in Vercel Token Pass, with parallel tool calling and a 1M-token context window.If you already use deepseek/deepseek-v4.1-flash, your reque",
-      "url": "https://vercel.com/changelog/deepseek-v4-1-flash-1214-is-now-available-in-token-pass",
+      "title": "HarnessAgent v2 adds durable execution",
+      "summary": "The AI SDK’s HarnessAgent v2 is now available, with native support for durable execution. With a durable backend, runs can recover from crashes and transient errors, and sessions can continue across p",
+      "url": "https://vercel.com/changelog/harnessagent-v2-durable-execution",
       "source": "Vercel",
       "category": "AI 开发工具与变更日志",
-      "publishedAt": "2026-12-15T19:09:00.000Z"
-    },
-    {
-      "title": "Vercel now supports Git repositories hosted on Entire",
-      "summary": "You can now connect repositories from Entire to Vercel.Once connected, your project deploys automatically on every push. It also supports Vercel CI, which reports check results directly on commits in ",
-      "url": "https://vercel.com/changelog/vercel-now-supports-git-repositories-hosted-on-entire",
-      "source": "Vercel",
-      "category": "AI 开发工具与变更日志",
-      "publishedAt": "2026-12-15T18:00:00.000Z"
+      "publishedAt": "2026-12-16T07:00:00.000Z"
     },
     {
       "title": "Notetaker Zoom setup [2026]: Get monday’s AI Notetaker running on Zoom",
@@ -181,6 +133,22 @@
       "publishedAt": "2026-12-16T08:55:37.000Z"
     },
     {
+      "title": "Keeping a conversation honest",
+      "summary": "",
+      "url": "https://uxdesign.cc/keeping-a-conversation-honest-1b4a7708dd29?source=rss----138adf9c44c---4",
+      "source": "UX Collective",
+      "category": "设计",
+      "publishedAt": "2026-12-16T22:42:22.000Z"
+    },
+    {
+      "title": "AI made our prototypes look finished before anyone decided anything",
+      "summary": "Why I stopped a test our rules seemed to win, and what we’re trying instead of a better model.Continue reading on UX Collective »",
+      "url": "https://uxdesign.cc/ai-made-our-prototypes-look-finished-before-anyone-decided-anything-32cb185a1139?source=rss----138adf9c44c---4",
+      "source": "UX Collective",
+      "category": "设计",
+      "publishedAt": "2026-12-16T22:41:46.000Z"
+    },
+    {
       "title": "AI isn’t to blame. The people who own it are.",
       "summary": "",
       "url": "https://uxdesign.cc/ai-isnt-to-blame-the-people-who-own-it-are-919b53be234f?source=rss----138adf9c44c---4",
@@ -189,164 +157,123 @@
       "publishedAt": "2026-12-16T07:34:32.000Z"
     },
     {
-      "title": "How a 40-year-old design solution can help a new AI problem",
-      "summary": "Continue reading on UX Collective »",
-      "url": "https://uxdesign.cc/how-a-40-year-old-design-solution-can-help-a-new-ai-problem-c15fd3f0965f?source=rss----138adf9c44c---4",
-      "source": "UX Collective",
-      "category": "设计",
-      "publishedAt": "2026-12-15T23:08:20.000Z"
-    },
-    {
-      "title": "Human-in-the-loop AI needs more than an “Approve” button",
-      "summary": "",
-      "url": "https://uxdesign.cc/human-in-the-loop-ai-needs-more-than-an-approve-button-682a1b9e45d3?source=rss----138adf9c44c---4",
-      "source": "UX Collective",
-      "category": "设计",
-      "publishedAt": "2026-12-15T23:04:51.000Z"
-    },
-    {
-      "title": "GTA 6 and what AI doesn’t design",
-      "summary": "",
-      "url": "https://uxdesign.cc/gta-6-and-what-ai-doesnt-design-3ef7e2210675?source=rss----138adf9c44c---4",
-      "source": "UX Collective",
-      "category": "设计",
-      "publishedAt": "2026-12-15T23:04:40.000Z"
-    },
-    {
-      "title": "9 updates that change how you work with the Figma agent",
-      "summary": "From remembering your preferences across chats to acting on feedback in comments, our latest updates make the Figma agent a better collaborator on the canvas.",
-      "url": "https://www.figma.com/blog/9-figma-agent-updates/",
-      "source": "Figma Blog",
-      "category": "设计",
-      "publishedAt": "2026-12-15T18:00:00.000Z"
-    },
-    {
-      "title": "How we brought code to the Figma platform",
-      "summary": "Over the past two years, we’ve expanded how you can build with code in Figma: from a static site builder to a full-stack code platform. To support this evolution, we’ve built new infrastructure and pl",
-      "url": "https://www.figma.com/blog/how-we-brought-code-to-the-figma-platform/",
-      "source": "Figma Blog",
-      "category": "设计",
-      "publishedAt": "2026-12-15T16:02:00.000Z"
-    },
-    {
-      "title": "Explore, design, and build with the Figma plugin in ChatGPT",
-      "summary": "Bring Figma’s collaborative canvas to ChatGPT, where your team can explore, edit, and build on ideas together.",
-      "url": "https://www.figma.com/blog/figma-plugin-in-chatgpt/",
-      "source": "Figma Blog",
-      "category": "设计",
-      "publishedAt": "2026-12-15T15:05:00.000Z"
-    },
-    {
-      "title": "I want your feedback",
-      "summary": "Take the 2026 readers’ survey—fabulous prizes await!",
-      "url": "https://www.lennysnewsletter.com/p/we-want-your-feedback",
-      "source": "Lenny's Newsletter",
-      "category": "产品与商业策略",
-      "publishedAt": "2026-12-15T20:02:30.000Z"
-    },
-    {
-      "title": "Google is cooking: Inside DeepMind’s non-stop push to win the frontier",
-      "summary": "Listen now | How Google went from “cooked” to releasing the model of the year with Neon",
-      "url": "https://www.lennysnewsletter.com/p/google-is-cooking",
-      "source": "Lenny's Newsletter",
-      "category": "产品与商业策略",
-      "publishedAt": "2026-12-15T13:31:52.000Z"
-    },
-    {
-      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-      "summary": "Muse app will be available only on iOS in India at launch",
-      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
       "source": "TechCrunch AI",
       "category": "科技媒体",
-      "publishedAt": "2026-12-16T03:42:00.000Z"
+      "publishedAt": "2026-12-17T04:53:24.000Z"
     },
     {
-      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-      "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
-      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
       "source": "TechCrunch AI",
       "category": "科技媒体",
-      "publishedAt": "2026-12-15T23:48:41.000Z"
+      "publishedAt": "2026-12-17T01:09:22.000Z"
     },
     {
-      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-      "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
-      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
       "source": "TechCrunch AI",
       "category": "科技媒体",
-      "publishedAt": "2026-12-15T23:35:00.000Z"
+      "publishedAt": "2026-12-17T00:21:58.000Z"
     },
     {
-      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-      "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
-      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
       "source": "TechCrunch AI",
       "category": "科技媒体",
-      "publishedAt": "2026-12-15T21:34:10.000Z"
+      "publishedAt": "2026-12-16T22:01:11.000Z"
     },
     {
-      "title": "A new kind of cyberattack is targeting coding agents",
-      "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
-      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new",
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
       "source": "TechCrunch AI",
       "category": "科技媒体",
-      "publishedAt": "2026-12-15T20:49:47.000Z"
+      "publishedAt": "2026-12-16T20:48:54.000Z"
     },
     {
-      "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
-      "summary": "商汤SenseNova 6.9 Flash",
-      "url": "https://www.qbitai.com/2026/12/517454.html",
+      "title": "李连杰，已经在用Seedance 2.6了！",
+      "summary": "用上了5年前的芯片",
+      "url": "https://www.qbitai.com/2026/12/517567.html",
       "source": "量子位",
       "category": "科技媒体",
-      "publishedAt": "2026-12-15T13:06:02.000Z"
+      "publishedAt": "2026-12-16T10:43:47.000Z"
     },
     {
-      "title": "Use video reference when animating with the Figma agent",
-      "summary": "You can now use video reference when creating animations with the Figma agent. Drag and drop your video reference on the canvas, and prompt what you want to create with the agent. \n___________________",
-      "url": "https://www.youtube.com/shorts/cl7ZxdG6AUc",
-      "source": "Figma YouTube",
-      "category": "视频",
-      "publishedAt": "2026-12-15T21:44:57.000Z"
+      "title": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打",
+      "summary": "早4个月的RabbitVis：能拆122层，还省一半钱",
+      "url": "https://www.qbitai.com/2026/12/517585.html",
+      "source": "量子位",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-16T10:42:32.000Z"
     },
     {
-      "title": "From Design to Code with Figma MCP",
-      "summary": "The Figma MCP server brings design context from your canvas into your AI coding assistant, including layout, variables, and components. Your agent can use those details to turn designs into code.\n\nIn ",
-      "url": "https://www.youtube.com/watch?v=1JFiJnMKF04",
-      "source": "Figma YouTube",
-      "category": "视频",
-      "publishedAt": "2026-12-15T13:50:07.000Z"
+      "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
+      "summary": "AI虚拟细胞有望成为“Bio-EDA”中的核心仿真和预测引擎之一。",
+      "url": "https://www.qbitai.com/2026/12/517538.html",
+      "source": "量子位",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-16T09:43:28.000Z"
+    },
+    {
+      "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
+      "summary": "模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.1",
+      "url": "https://www.qbitai.com/2026/12/517531.html",
+      "source": "量子位",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-16T07:33:27.000Z"
+    },
+    {
+      "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
+      "summary": "多场景交互AI硬件解决方案发布",
+      "url": "https://www.qbitai.com/2026/12/517527.html",
+      "source": "量子位",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-16T07:17:20.000Z"
     }
   ],
   "products": [
+    {
+      "name": "Kea by Heard Labs",
+      "tagline": "Agents that join your call and do the work while you talk",
+      "url": "https://www.producthunt.com/posts/kea-by-heard-labs"
+    },
     {
       "name": "G-MOS",
       "tagline": "Create self-updating ad creatives from your product feed",
       "url": "https://www.producthunt.com/posts/g-mos-2"
     },
     {
-      "name": "Paradev Cloud",
-      "tagline": "Run your coding agents in cloud workspaces",
-      "url": "https://www.producthunt.com/posts/paradev-cloud"
-    },
-    {
-      "name": "SparrowCRM",
-      "tagline": "Unified context AI CRM to research, reach & retain customers",
-      "url": "https://www.producthunt.com/posts/sparrowcrm-3"
+      "name": "Willow Notetaker",
+      "tagline": "Take meeting notes without inviting a bot",
+      "url": "https://www.producthunt.com/posts/willow-notetaker"
     }
   ],
   "stats": {
-    "total": 38,
+    "total": 28,
     "byCategory": {
-      "模型厂商官方": 12,
-      "AI 开发工具与变更日志": 4,
+      "模型厂商官方": 4,
+      "AI 开发工具与变更日志": 6,
       "B 端协作与效率产品": 5,
-      "设计": 7,
-      "产品与商业策略": 2,
-      "科技媒体": 6,
-      "视频": 2
+      "设计": 3,
+      "产品与商业策略": 0,
+      "科技媒体": 10,
+      "视频": 0
     },
     "sourcesTotal": 33,
-    "sourcesFailed": 0,
+    "sourcesFailed": 5,
     "products": 3
-  }
+  },
+  "errors": [
+    "RSS Figma YouTube: HTTP 503",
+    "RSS All About AI: HTTP 503",
+    "RSS Jeff Su: HTTP 503",
+    "RSS Tina Huang: HTTP 503",
+    "RSS AI Jason: HTTP 503"
+  ]
 }
