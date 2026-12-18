@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T04:55:38.571Z",
+  "generatedAt": "2026-12-18T04:17:50.277Z",
   "lookbackHours": 24,
   "maxItemsPerSource": 5,
   "categories": [
@@ -13,36 +13,84 @@
   ],
   "news": [
     {
-      "title": "Building planetary resilience against disease outbreaks",
-      "summary": "Earth AI",
-      "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
-      "source": "Google Research",
-      "category": "模型厂商官方",
-      "publishedAt": "2026-12-16T21:50:44.000Z"
-    },
-    {
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
       "summary": "",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "source": "Google DeepMind",
-      "category": "模型厂商官方",
-      "publishedAt": "2026-12-16T20:03:38.000Z"
-    },
-    {
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "summary": "",
-      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "source": "Google DeepMind",
-      "category": "模型厂商官方",
-      "publishedAt": "2026-12-16T16:00:35.000Z"
-    },
-    {
-      "title": "Hugging Face Memo Series",
-      "summary": "",
-      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
       "source": "Hugging Face",
       "category": "模型厂商官方",
-      "publishedAt": "2026-12-16T12:20:44.000Z"
+      "publishedAt": "2026-12-17T22:51:03.000Z"
+    },
+    {
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "summary": "",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "source": "Hugging Face",
+      "category": "模型厂商官方",
+      "publishedAt": "2026-12-17T19:24:18.000Z"
+    },
+    {
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "summary": "",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "source": "Hugging Face",
+      "category": "模型厂商官方",
+      "publishedAt": "2026-12-17T17:52:43.000Z"
+    },
+    {
+      "title": "Global post-election report",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "url": "https://openai.com/index/global-post-election-report",
+      "source": "OpenAI News",
+      "category": "模型厂商官方",
+      "publishedAt": "2026-12-17T17:00:00.000Z"
+    },
+    {
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "source": "Google AI Blog",
+      "category": "模型厂商官方",
+      "publishedAt": "2026-12-17T17:00:00.000Z"
+    },
+    {
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "source": "Google AI Blog",
+      "category": "模型厂商官方",
+      "publishedAt": "2026-12-17T17:00:00.000Z"
+    },
+    {
+      "title": "What artists taught us about creative tools in 2026",
+      "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "source": "Google AI Blog",
+      "category": "模型厂商官方",
+      "publishedAt": "2026-12-17T14:00:00.000Z"
+    },
+    {
+      "title": "HappyWan 4K、HDR 发布，来千问AI平台体验",
+      "summary": "HappyWan 全新 4K 与 4K HDR 模式现已上线千问AI平台！",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkxMTYyMTAzNA==&amp;mid=2247501844&amp;idx=1&amp;sn=19c8c28fcc427f4e9c7f91886aeebc41",
+      "source": "通义",
+      "category": "模型厂商官方",
+      "publishedAt": "2026-12-17T04:22:00.000Z"
+    },
+    {
+      "title": "Workflow SDK now supports unlimited events per run",
+      "summary": "Workflow SDK runs can now opt into the QuickJS runtime, which snapshots and restores run state instead of replaying the full event log. With snapshotting enabled, resumes stay fast as the log grows, a",
+      "url": "https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run",
+      "source": "Vercel",
+      "category": "AI 开发工具与变更日志",
+      "publishedAt": "2026-12-17T20:12:00.000Z"
+    },
+    {
+      "title": "Audited ZDR is now live on AI Gateway",
+      "summary": "Audited ZDR is now live on AI Gateway. This new tier adds the option to route and fail over requests only to providers with published, independent zero data retention (ZDR) audits.Enable Audited ZDR f",
+      "url": "https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway",
+      "source": "Vercel",
+      "category": "AI 开发工具与变更日志",
+      "publishedAt": "2026-12-17T17:00:00.000Z"
     },
     {
       "title": "Replit Cloud Agents now keep your apps safe with OpenAI Daybreak Trusted Access",
@@ -53,227 +101,143 @@
       "publishedAt": "2026-12-17T16:00:00.000Z"
     },
     {
-      "title": "Agent Plugins 1.1 brings portable hooks to agents",
-      "summary": "Agent Plugins 1.1 is now available, bringing portable hooks to agents. Plugin authors can package hooks alongside skills and MCP server configurations to run checks, supply context, and automate steps",
-      "url": "https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents",
-      "source": "Vercel",
-      "category": "AI 开发工具与变更日志",
-      "publishedAt": "2026-12-16T21:00:00.000Z"
-    },
-    {
-      "title": "Vercel Flags now shows SDK key usage",
-      "summary": "Vercel Flags now shows recent flag evaluations for each SDK key in the dashboard and Vercel CLI. Check a key’s usage before revoking it to avoid disrupting applications that still rely on it.With Verc",
-      "url": "https://vercel.com/changelog/vercel-flags-now-shows-sdk-key-usage",
-      "source": "Vercel",
-      "category": "AI 开发工具与变更日志",
-      "publishedAt": "2026-12-16T12:33:00.000Z"
-    },
-    {
-      "title": "Lovable’s first tender offer: sharing the value our team has built",
-      "summary": "Lovable has completed its first tender offer. Existing investors increased their stake, and eligible team members, including alumni, could sell part of their vested equity at our Series C share price.",
-      "url": "https://lovable.dev/blog/first-tender-offer",
+      "title": "Create native mobile apps with Lovable",
+      "summary": "Create iOS and Android apps by chatting with Lovable, test them in cloud device previews or on your own phone, and send them to the App Store and Google Play.",
+      "url": "https://lovable.dev/blog/native-mobile-apps-in-lovable",
       "source": "Lovable Blog",
       "category": "AI 开发工具与变更日志",
-      "publishedAt": "2026-12-16T10:00:00.000Z"
+      "publishedAt": "2026-12-17T14:00:00.000Z"
     },
     {
-      "title": "Mark Mildenberger joins Vercel as Chief Legal Officer",
-      "summary": "When our customers run agents on Vercel, they're trusting us with software that can write code, call models, and act on their behalf.Legal plays a central role in earning that trust, and today we're w",
-      "url": "https://vercel.com/blog/mark-mildenberger-joins-vercel-as-chief-legal-officer",
-      "source": "Vercel",
-      "category": "AI 开发工具与变更日志",
-      "publishedAt": "2026-12-16T08:00:00.000Z"
-    },
-    {
-      "title": "HarnessAgent v2 adds durable execution",
-      "summary": "The AI SDK’s HarnessAgent v2 is now available, with native support for durable execution. With a durable backend, runs can recover from crashes and transient errors, and sessions can continue across p",
-      "url": "https://vercel.com/changelog/harnessagent-v2-durable-execution",
-      "source": "Vercel",
-      "category": "AI 开发工具与变更日志",
-      "publishedAt": "2026-12-16T07:00:00.000Z"
-    },
-    {
-      "title": "Notetaker Zoom setup [2026]: Get monday’s AI Notetaker running on Zoom",
-      "summary": "The post Notetaker Zoom setup [2026]: Get monday’s AI Notetaker running on Zoom appeared first on monday.com Blog.",
-      "url": "https://monday.com/blog/ai-agents/notetaker-zoom-setup/",
-      "source": "Monday.com Blog",
-      "category": "B 端协作与效率产品",
-      "publishedAt": "2026-12-16T08:57:38.000Z"
-    },
-    {
-      "title": "Free notetaker evaluation: How to choose the right AI notetaker going into 2027",
-      "summary": "The post Free notetaker evaluation: How to choose the right AI notetaker going into 2027 appeared first on monday.com Blog.",
-      "url": "https://monday.com/blog/ai-agents/free-notetaker-evaluation/",
-      "source": "Monday.com Blog",
-      "category": "B 端协作与效率产品",
-      "publishedAt": "2026-12-16T08:57:08.000Z"
-    },
-    {
-      "title": "No-code for startups: how to build, automate, and scale without a dev team",
-      "summary": "The post No-code for startups: how to build, automate, and scale without a dev team appeared first on monday.com Blog.",
-      "url": "https://monday.com/blog/vibe-coding/no-code-for-startups/",
-      "source": "Monday.com Blog",
-      "category": "B 端协作与效率产品",
-      "publishedAt": "2026-12-16T08:56:37.000Z"
-    },
-    {
-      "title": "Internal tool building for non-developers: a 7-step guide",
-      "summary": "The post Internal tool building for non-developers: a 7-step guide appeared first on monday.com Blog.",
-      "url": "https://monday.com/blog/vibe-coding/internal-tool-building/",
-      "source": "Monday.com Blog",
-      "category": "B 端协作与效率产品",
-      "publishedAt": "2026-12-16T08:56:07.000Z"
-    },
-    {
-      "title": "No-code app launch: 7 steps to go live in 2027",
-      "summary": "The post No-code app launch: 7 steps to go live in 2027 appeared first on monday.com Blog.",
-      "url": "https://monday.com/blog/vibe-coding/no-code-app-launch/",
-      "source": "Monday.com Blog",
-      "category": "B 端协作与效率产品",
-      "publishedAt": "2026-12-16T08:55:37.000Z"
-    },
-    {
-      "title": "Keeping a conversation honest",
+      "title": "The place where your team builds",
       "summary": "",
-      "url": "https://uxdesign.cc/keeping-a-conversation-honest-1b4a7708dd29?source=rss----138adf9c44c---4",
-      "source": "UX Collective",
-      "category": "设计",
-      "publishedAt": "2026-12-16T22:42:22.000Z"
+      "url": "https://linear.app/changelog/2026-12-17-orbit-launches",
+      "source": "Linear Changelog",
+      "category": "B 端协作与效率产品",
+      "publishedAt": "2026-12-17T18:03:58.000Z"
     },
     {
-      "title": "AI made our prototypes look finished before anyone decided anything",
-      "summary": "Why I stopped a test our rules seemed to win, and what we’re trying instead of a better model.Continue reading on UX Collective »",
-      "url": "https://uxdesign.cc/ai-made-our-prototypes-look-finished-before-anyone-decided-anything-32cb185a1139?source=rss----138adf9c44c---4",
-      "source": "UX Collective",
-      "category": "设计",
-      "publishedAt": "2026-12-16T22:41:46.000Z"
+      "title": "monday.com and Claude: new ways to sign in, connect, and work together",
+      "summary": "The post monday.com and Claude: new ways to sign in, connect, and work together appeared first on monday.com Blog.",
+      "url": "https://monday.com/blog/updates/monday-claude-integration/",
+      "source": "Monday.com Blog",
+      "category": "B 端协作与效率产品",
+      "publishedAt": "2026-12-17T12:44:30.000Z"
     },
     {
-      "title": "AI isn’t to blame. The people who own it are.",
+      "title": "9 best intake management software platforms for 2027",
+      "summary": "The post 9 best intake management software platforms for 2027 appeared first on monday.com Blog.",
+      "url": "https://monday.com/blog/project-management/intake-management-software/",
+      "source": "Monday.com Blog",
+      "category": "B 端协作与效率产品",
+      "publishedAt": "2026-12-17T05:55:29.000Z"
+    },
+    {
+      "title": "The “jigglenomics” of GTA VI",
+      "summary": "The unique competencies of Scotland in potted, digital formContinue reading on UX Collective »",
+      "url": "https://uxdesign.cc/the-jigglenomics-of-gta-vi-9a09623f65a4?source=rss----138adf9c44c---4",
+      "source": "UX Collective",
+      "category": "设计",
+      "publishedAt": "2026-12-17T22:06:21.000Z"
+    },
+    {
+      "title": "The safe AI choice means paying a premium to fall behind",
       "summary": "",
-      "url": "https://uxdesign.cc/ai-isnt-to-blame-the-people-who-own-it-are-919b53be234f?source=rss----138adf9c44c---4",
+      "url": "https://uxdesign.cc/the-safe-ai-choice-means-paying-a-premium-to-fall-behind-e933231a3cce?source=rss----138adf9c44c---4",
       "source": "UX Collective",
       "category": "设计",
-      "publishedAt": "2026-12-16T07:34:32.000Z"
+      "publishedAt": "2026-12-17T22:02:57.000Z"
     },
     {
-      "title": "How Higgsfield built a fast-growing business around AI video",
-      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
-      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "title": "How we built a data ecosystem for AI agents",
+      "summary": "Here’s how we surround our agents with context and skills for data science, making them more useful and trustworthy for our team.",
+      "url": "https://www.figma.com/blog/how-we-built-a-data-ecosystem-for-ai-agents/",
+      "source": "Figma Blog",
+      "category": "设计",
+      "publishedAt": "2026-12-17T21:13:00.000Z"
+    },
+    {
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win --  the real-time AI model it said was coming.",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
       "source": "TechCrunch AI",
       "category": "科技媒体",
-      "publishedAt": "2026-12-17T04:53:24.000Z"
+      "publishedAt": "2026-12-18T01:32:25.000Z"
     },
     {
-      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
-      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
       "source": "TechCrunch AI",
       "category": "科技媒体",
-      "publishedAt": "2026-12-17T01:09:22.000Z"
+      "publishedAt": "2026-12-18T01:02:00.000Z"
     },
     {
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability",
-      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
       "source": "TechCrunch AI",
       "category": "科技媒体",
-      "publishedAt": "2026-12-17T00:21:58.000Z"
+      "publishedAt": "2026-12-17T22:16:36.000Z"
     },
     {
-      "title": "Google launches Titanium, its first dedicated frontier cyber model",
-      "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
-      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
       "source": "TechCrunch AI",
       "category": "科技媒体",
-      "publishedAt": "2026-12-16T22:01:11.000Z"
+      "publishedAt": "2026-12-17T20:58:38.000Z"
     },
     {
-      "title": "State AGs say they don’t need new laws to rein in frontier AI",
-      "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new",
-      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
       "source": "TechCrunch AI",
       "category": "科技媒体",
-      "publishedAt": "2026-12-16T20:48:54.000Z"
+      "publishedAt": "2026-12-17T20:52:29.000Z"
     },
     {
-      "title": "李连杰，已经在用Seedance 2.6了！",
-      "summary": "用上了5年前的芯片",
-      "url": "https://www.qbitai.com/2026/12/517567.html",
-      "source": "量子位",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-16T10:43:47.000Z"
-    },
-    {
-      "title": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打",
-      "summary": "早4个月的RabbitVis：能拆122层，还省一半钱",
-      "url": "https://www.qbitai.com/2026/12/517585.html",
-      "source": "量子位",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-16T10:42:32.000Z"
-    },
-    {
-      "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
-      "summary": "AI虚拟细胞有望成为“Bio-EDA”中的核心仿真和预测引擎之一。",
-      "url": "https://www.qbitai.com/2026/12/517538.html",
-      "source": "量子位",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-16T09:43:28.000Z"
-    },
-    {
-      "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
-      "summary": "模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.1",
-      "url": "https://www.qbitai.com/2026/12/517531.html",
-      "source": "量子位",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-16T07:33:27.000Z"
-    },
-    {
-      "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
-      "summary": "多场景交互AI硬件解决方案发布",
-      "url": "https://www.qbitai.com/2026/12/517527.html",
-      "source": "量子位",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-16T07:17:20.000Z"
+      "title": "Figma for Edu: 3D transform and Motion holiday workshop",
+      "summary": "In this Figma for EDU Holiday Workshop, we walk through the new 3D Transform tool and Figma Motion to design and build animated holiday cards and export them as video.\n\nWorkshop file: https://www.figm",
+      "url": "https://www.youtube.com/watch?v=JG8BFq1ERkw",
+      "source": "Figma YouTube",
+      "category": "视频",
+      "publishedAt": "2026-12-17T18:13:45.000Z"
     }
   ],
   "products": [
     {
-      "name": "Kea by Heard Labs",
-      "tagline": "Agents that join your call and do the work while you talk",
-      "url": "https://www.producthunt.com/posts/kea-by-heard-labs"
+      "name": "LayerPx",
+      "tagline": "From messy ideas to a plan tree for solo or team work",
+      "url": "https://www.producthunt.com/posts/layerpx"
     },
     {
-      "name": "G-MOS",
-      "tagline": "Create self-updating ad creatives from your product feed",
-      "url": "https://www.producthunt.com/posts/g-mos-2"
+      "name": "Ateve",
+      "tagline": "Search built for AI Agents for a fraction of the cost of Exa",
+      "url": "https://www.producthunt.com/posts/ateve"
     },
     {
-      "name": "Willow Notetaker",
-      "tagline": "Take meeting notes without inviting a bot",
-      "url": "https://www.producthunt.com/posts/willow-notetaker"
+      "name": "Vocci",
+      "tagline": "Turn conversations into tasks for Claude or Codex",
+      "url": "https://www.producthunt.com/posts/vocci-2"
     }
   ],
   "stats": {
-    "total": 28,
+    "total": 24,
     "byCategory": {
-      "模型厂商官方": 4,
-      "AI 开发工具与变更日志": 6,
-      "B 端协作与效率产品": 5,
+      "模型厂商官方": 8,
+      "AI 开发工具与变更日志": 4,
+      "B 端协作与效率产品": 3,
       "设计": 3,
       "产品与商业策略": 0,
-      "科技媒体": 10,
-      "视频": 0
+      "科技媒体": 5,
+      "视频": 1
     },
     "sourcesTotal": 33,
-    "sourcesFailed": 5,
+    "sourcesFailed": 1,
     "products": 3
   },
   "errors": [
-    "RSS Figma YouTube: HTTP 503",
-    "RSS All About AI: HTTP 503",
-    "RSS Jeff Su: HTTP 503",
-    "RSS Tina Huang: HTTP 503",
-    "RSS AI Jason: HTTP 503"
+    "RSS 量子位: fetch failed"
   ]
 }
