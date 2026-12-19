@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T04:17:50.277Z",
+  "generatedAt": "2026-12-19T04:13:08.896Z",
   "lookbackHours": 24,
   "maxItemsPerSource": 5,
   "categories": [
@@ -13,231 +13,236 @@
   ],
   "news": [
     {
-      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-      "summary": "",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-      "source": "Hugging Face",
+      "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+      "summary": "Machine Intelligence",
+      "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+      "source": "Google Research",
       "category": "模型厂商官方",
-      "publishedAt": "2026-12-17T22:51:03.000Z"
+      "publishedAt": "2026-12-18T22:05:00.000Z"
     },
     {
-      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "summary": "",
-      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "source": "Hugging Face",
+      "title": "Mathematical proof discovery with Gemini",
+      "summary": "Algorithms & Theory",
+      "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+      "source": "Google Research",
       "category": "模型厂商官方",
-      "publishedAt": "2026-12-17T19:24:18.000Z"
+      "publishedAt": "2026-12-18T19:40:00.000Z"
     },
     {
-      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "summary": "",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "source": "Hugging Face",
+      "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+      "summary": "Health & Bioscience",
+      "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+      "source": "Google Research",
       "category": "模型厂商官方",
-      "publishedAt": "2026-12-17T17:52:43.000Z"
+      "publishedAt": "2026-12-18T16:53:57.000Z"
     },
     {
-      "title": "Global post-election report",
-      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-      "url": "https://openai.com/index/global-post-election-report",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "source": "Google AI Blog",
+      "category": "模型厂商官方",
+      "publishedAt": "2026-12-18T16:00:00.000Z"
+    },
+    {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
       "source": "OpenAI News",
       "category": "模型厂商官方",
-      "publishedAt": "2026-12-17T17:00:00.000Z"
+      "publishedAt": "2026-12-18T11:30:00.000Z"
     },
     {
-      "title": "Introducing EmbeddingGemma for Biomedicine",
-      "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
-      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-      "source": "Google AI Blog",
+      "title": "Fireworks AI 上线 Hy4 flash",
+      "summary": "以极致性价比服务全球Agent与生产力场景",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkwODU2OTQyNQ==&amp;mid=2247499336&amp;idx=1&amp;sn=d0442170d194221797e69c4550362bdf",
+      "source": "腾讯混元",
       "category": "模型厂商官方",
-      "publishedAt": "2026-12-17T17:00:00.000Z"
+      "publishedAt": "2026-12-18T11:07:00.000Z"
     },
     {
-      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-      "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
-      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-      "source": "Google AI Blog",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "source": "OpenAI News",
       "category": "模型厂商官方",
-      "publishedAt": "2026-12-17T17:00:00.000Z"
+      "publishedAt": "2026-12-18T08:00:00.000Z"
     },
     {
-      "title": "What artists taught us about creative tools in 2026",
-      "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-      "source": "Google AI Blog",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI News",
       "category": "模型厂商官方",
-      "publishedAt": "2026-12-17T14:00:00.000Z"
+      "publishedAt": "2026-12-18T08:00:00.000Z"
     },
     {
-      "title": "HappyWan 4K、HDR 发布，来千问AI平台体验",
-      "summary": "HappyWan 全新 4K 与 4K HDR 模式现已上线千问AI平台！",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkxMTYyMTAzNA==&amp;mid=2247501844&amp;idx=1&amp;sn=19c8c28fcc427f4e9c7f91886aeebc41",
-      "source": "通义",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "summary": "",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "source": "Hugging Face",
       "category": "模型厂商官方",
-      "publishedAt": "2026-12-17T04:22:00.000Z"
+      "publishedAt": "2026-12-18T05:00:13.000Z"
     },
     {
-      "title": "Workflow SDK now supports unlimited events per run",
-      "summary": "Workflow SDK runs can now opt into the QuickJS runtime, which snapshots and restores run state instead of replaying the full event log. With snapshotting enabled, resumes stay fast as the log grows, a",
-      "url": "https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run",
+      "title": "Holiday bundle: $10 for Pro and Token Pass",
+      "summary": "Eligible teams can get their first month of Vercel Pro and Token Pass for $10.The offer includes: Up to $100 in tokens through Token Pass$20 of monthly infrastructure credit usage on the Pro planOne e",
+      "url": "https://vercel.com/changelog/holiday-bundle-10-for-pro-and-token-pass",
       "source": "Vercel",
       "category": "AI 开发工具与变更日志",
-      "publishedAt": "2026-12-17T20:12:00.000Z"
+      "publishedAt": "2026-12-18T21:35:00.000Z"
     },
     {
-      "title": "Audited ZDR is now live on AI Gateway",
-      "summary": "Audited ZDR is now live on AI Gateway. This new tier adds the option to route and fail over requests only to providers with published, independent zero data retention (ZDR) audits.Enable Audited ZDR f",
-      "url": "https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway",
+      "title": "Token Pass now starts at $5 for up to $100 in tokens",
+      "summary": "Vercel Token Pass is a monthly, per-team subscription for featured open-weight models through AI Gateway. It now comes in two tiers, available on Hobby and Pro:Token Pass ($5/month): Up to $100 in mon",
+      "url": "https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens",
       "source": "Vercel",
       "category": "AI 开发工具与变更日志",
-      "publishedAt": "2026-12-17T17:00:00.000Z"
+      "publishedAt": "2026-12-18T21:30:00.000Z"
     },
     {
-      "title": "Replit Cloud Agents now keep your apps safe with OpenAI Daybreak Trusted Access",
-      "summary": "In October, critical vulnerabilities surfaced across software that much of the internet depends on. AI is making flaws faster to find and faster to exploit, and every company now faces the same two qu",
-      "url": "https://replit.com/blog/openai-daybreak-early-access",
-      "source": "Replit Blog",
-      "category": "AI 开发工具与变更日志",
-      "publishedAt": "2026-12-17T16:00:00.000Z"
-    },
-    {
-      "title": "Create native mobile apps with Lovable",
-      "summary": "Create iOS and Android apps by chatting with Lovable, test them in cloud device previews or on your own phone, and send them to the App Store and Google Play.",
-      "url": "https://lovable.dev/blog/native-mobile-apps-in-lovable",
-      "source": "Lovable Blog",
-      "category": "AI 开发工具与变更日志",
-      "publishedAt": "2026-12-17T14:00:00.000Z"
-    },
-    {
-      "title": "The place where your team builds",
-      "summary": "",
-      "url": "https://linear.app/changelog/2026-12-17-orbit-launches",
-      "source": "Linear Changelog",
-      "category": "B 端协作与效率产品",
-      "publishedAt": "2026-12-17T18:03:58.000Z"
-    },
-    {
-      "title": "monday.com and Claude: new ways to sign in, connect, and work together",
-      "summary": "The post monday.com and Claude: new ways to sign in, connect, and work together appeared first on monday.com Blog.",
-      "url": "https://monday.com/blog/updates/monday-claude-integration/",
+      "title": "Marketing workspace tips: 12 ways to plan, produce, and report faster",
+      "summary": "The post Marketing workspace tips: 12 ways to plan, produce, and report faster appeared first on monday.com Blog.",
+      "url": "https://monday.com/blog/ai-agents/marketing-workspace-tips/",
       "source": "Monday.com Blog",
       "category": "B 端协作与效率产品",
-      "publishedAt": "2026-12-17T12:44:30.000Z"
+      "publishedAt": "2026-12-18T11:36:19.000Z"
     },
     {
-      "title": "9 best intake management software platforms for 2027",
-      "summary": "The post 9 best intake management software platforms for 2027 appeared first on monday.com Blog.",
-      "url": "https://monday.com/blog/project-management/intake-management-software/",
-      "source": "Monday.com Blog",
-      "category": "B 端协作与效率产品",
-      "publishedAt": "2026-12-17T05:55:29.000Z"
-    },
-    {
-      "title": "The “jigglenomics” of GTA VI",
-      "summary": "The unique competencies of Scotland in potted, digital formContinue reading on UX Collective »",
-      "url": "https://uxdesign.cc/the-jigglenomics-of-gta-vi-9a09623f65a4?source=rss----138adf9c44c---4",
+      "title": "DOJ’s ADA Title II web accessibility rule explained",
+      "summary": "Deadlines, exceptions, and… other exceptionsContinue reading on UX Collective »",
+      "url": "https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-rule-explained-deadlines-exceptions-and-other-exceptions-8f628dd6a980?source=rss----138adf9c44c---4",
       "source": "UX Collective",
       "category": "设计",
-      "publishedAt": "2026-12-17T22:06:21.000Z"
+      "publishedAt": "2026-12-18T20:53:06.000Z"
     },
     {
-      "title": "The safe AI choice means paying a premium to fall behind",
-      "summary": "",
-      "url": "https://uxdesign.cc/the-safe-ai-choice-means-paying-a-premium-to-fall-behind-e933231a3cce?source=rss----138adf9c44c---4",
-      "source": "UX Collective",
+      "title": "Top 10 UX Articles of 2026",
+      "summary": "These 10 user-experience articles published in 2026 were the most popular at launch.",
+      "url": "https://www.nngroup.com/articles/top-articles-2026/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication",
+      "source": "NN/g",
       "category": "设计",
-      "publishedAt": "2026-12-17T22:02:57.000Z"
+      "publishedAt": "2026-12-18T18:00:00.000Z"
     },
     {
-      "title": "How we built a data ecosystem for AI agents",
-      "summary": "Here’s how we surround our agents with context and skills for data science, making them more useful and trustworthy for our team.",
-      "url": "https://www.figma.com/blog/how-we-built-a-data-ecosystem-for-ai-agents/",
+      "title": "Jeetu Patel’s 10 rules for building AI products at scale",
+      "summary": "Cisco’s President and Chief Product Officer shares his approach to sweating the details, giving designers a seat at the table, and building products people can’t help talking about.",
+      "url": "https://www.figma.com/blog/jeetu-patels-10-rules/",
       "source": "Figma Blog",
       "category": "设计",
-      "publishedAt": "2026-12-17T21:13:00.000Z"
+      "publishedAt": "2026-12-18T14:00:00.000Z"
     },
     {
-      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win --  the real-time AI model it said was coming.",
-      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
       "source": "TechCrunch AI",
       "category": "科技媒体",
-      "publishedAt": "2026-12-18T01:32:25.000Z"
+      "publishedAt": "2026-12-18T23:43:27.000Z"
     },
     {
-      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
       "source": "TechCrunch AI",
       "category": "科技媒体",
-      "publishedAt": "2026-12-18T01:02:00.000Z"
+      "publishedAt": "2026-12-18T22:19:44.000Z"
     },
     {
-      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI mode",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
       "source": "TechCrunch AI",
       "category": "科技媒体",
-      "publishedAt": "2026-12-17T22:16:36.000Z"
+      "publishedAt": "2026-12-18T20:48:26.000Z"
     },
     {
-      "title": "Mercor acknowledges customers paused projects after security incident",
-      "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
-      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
       "source": "TechCrunch AI",
       "category": "科技媒体",
-      "publishedAt": "2026-12-17T20:58:38.000Z"
+      "publishedAt": "2026-12-18T16:00:00.000Z"
     },
     {
-      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-      "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-      "source": "TechCrunch AI",
+      "title": "创造奇迹！腾势Z量产电车纽北圈速第一",
+      "summary": "腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一",
+      "url": "https://www.qbitai.com/2026/12/517984.html",
+      "source": "量子位",
       "category": "科技媒体",
-      "publishedAt": "2026-12-17T20:52:29.000Z"
+      "publishedAt": "2026-12-18T14:40:25.000Z"
     },
     {
-      "title": "Figma for Edu: 3D transform and Motion holiday workshop",
-      "summary": "In this Figma for EDU Holiday Workshop, we walk through the new 3D Transform tool and Figma Motion to design and build animated holiday cards and export them as video.\n\nWorkshop file: https://www.figm",
-      "url": "https://www.youtube.com/watch?v=JG8BFq1ERkw",
-      "source": "Figma YouTube",
+      "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
+      "summary": "大Bench理论是对的",
+      "url": "https://www.qbitai.com/2026/12/517972.html",
+      "source": "量子位",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-18T13:33:17.000Z"
+    },
+    {
+      "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
+      "summary": "",
+      "url": "https://www.qbitai.com/2026/12/517873.html",
+      "source": "量子位",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-18T09:38:37.000Z"
+    },
+    {
+      "title": "对话陈安妮：搞破产了都要做仿生Agent",
+      "summary": "Livo要做仿生大脑。",
+      "url": "https://www.qbitai.com/2026/12/517876.html",
+      "source": "量子位",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-18T09:38:27.000Z"
+    },
+    {
+      "title": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
+      "summary": "还是算力的问题",
+      "url": "https://www.qbitai.com/2026/12/517864.html",
+      "source": "量子位",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-18T09:32:41.000Z"
+    },
+    {
+      "title": "The Two Things Every AI-Native Startup Will Need in 2027",
+      "summary": "Try Openrouter here:\nhttps://openrouter.plug.dev/z3dwj8\n\nThe Two Things Every AI-Native Startup Will Need in 2027\n\nGet early access:\nhttps://www.siktintelligence.com/\n\n🐦‍⬛ Tomorrow’s headlines, befor",
+      "url": "https://www.youtube.com/watch?v=5bQP44z1Mk0",
+      "source": "All About AI",
       "category": "视频",
-      "publishedAt": "2026-12-17T18:13:45.000Z"
+      "publishedAt": "2026-12-18T20:57:52.000Z"
     }
   ],
   "products": [
     {
-      "name": "LayerPx",
-      "tagline": "From messy ideas to a plan tree for solo or team work",
-      "url": "https://www.producthunt.com/posts/layerpx"
+      "name": "Revolte 2.0",
+      "tagline": "Your always-on software factory. You approve what ships.",
+      "url": "https://www.producthunt.com/posts/revolte-2-0-3"
     },
     {
-      "name": "Ateve",
-      "tagline": "Search built for AI Agents for a fraction of the cost of Exa",
-      "url": "https://www.producthunt.com/posts/ateve"
+      "name": "Inflow AI",
+      "tagline": "Bring AI to every text field for context aware output",
+      "url": "https://www.producthunt.com/posts/inflow-ai-4"
     },
     {
-      "name": "Vocci",
-      "tagline": "Turn conversations into tasks for Claude or Codex",
-      "url": "https://www.producthunt.com/posts/vocci-2"
+      "name": "Agentcall",
+      "tagline": "Your AI agents join meetings and speak 90+ languages",
+      "url": "https://www.producthunt.com/posts/agentcall-7"
     }
   ],
   "stats": {
-    "total": 24,
+    "total": 25,
     "byCategory": {
-      "模型厂商官方": 8,
-      "AI 开发工具与变更日志": 4,
-      "B 端协作与效率产品": 3,
+      "模型厂商官方": 9,
+      "AI 开发工具与变更日志": 2,
+      "B 端协作与效率产品": 1,
       "设计": 3,
       "产品与商业策略": 0,
-      "科技媒体": 5,
+      "科技媒体": 9,
       "视频": 1
     },
     "sourcesTotal": 33,
-    "sourcesFailed": 1,
+    "sourcesFailed": 0,
     "products": 3
-  },
-  "errors": [
-    "RSS 量子位: fetch failed"
-  ]
+  }
 }
