@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T04:13:08.896Z",
+  "generatedAt": "2026-12-20T03:56:40.531Z",
   "lookbackHours": 24,
   "maxItemsPerSource": 5,
   "categories": [
@@ -13,233 +13,81 @@
   ],
   "news": [
     {
-      "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
-      "summary": "Machine Intelligence",
-      "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
-      "source": "Google Research",
-      "category": "模型厂商官方",
-      "publishedAt": "2026-12-18T22:05:00.000Z"
+      "title": "🧠 Community Wisdom: Taming AI-generated sprawl, dealing with AI career anxiety, breaking into PM from a non-PM role, drawing the line on business-built tools, and more",
+      "summary": "Community Wisdom 310",
+      "url": "https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated",
+      "source": "Lenny's Newsletter",
+      "category": "产品与商业策略",
+      "publishedAt": "2026-12-19T16:10:03.000Z"
     },
     {
-      "title": "Mathematical proof discovery with Gemini",
-      "summary": "Algorithms & Theory",
-      "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
-      "source": "Google Research",
-      "category": "模型厂商官方",
-      "publishedAt": "2026-12-18T19:40:00.000Z"
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "source": "TechCrunch AI",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-19T20:43:28.000Z"
     },
     {
-      "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
-      "summary": "Health & Bioscience",
-      "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
-      "source": "Google Research",
-      "category": "模型厂商官方",
-      "publishedAt": "2026-12-18T16:53:57.000Z"
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "source": "TechCrunch AI",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-19T20:05:57.000Z"
     },
     {
-      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-      "source": "Google AI Blog",
-      "category": "模型厂商官方",
-      "publishedAt": "2026-12-18T16:00:00.000Z"
+      "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
+      "summary": "想成为死前发财的游戏界梵高。",
+      "url": "https://www.qbitai.com/2026/12/518011.html",
+      "source": "量子位",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-19T15:59:08.000Z"
     },
     {
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "source": "OpenAI News",
-      "category": "模型厂商官方",
-      "publishedAt": "2026-12-18T11:30:00.000Z"
+      "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
+      "summary": "没拍到的东西，也能被AI猜出来了！",
+      "url": "https://www.qbitai.com/2026/12/518009.html",
+      "source": "量子位",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-19T15:56:44.000Z"
     },
     {
-      "title": "Fireworks AI 上线 Hy4 flash",
-      "summary": "以极致性价比服务全球Agent与生产力场景",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkwODU2OTQyNQ==&amp;mid=2247499336&amp;idx=1&amp;sn=d0442170d194221797e69c4550362bdf",
-      "source": "腾讯混元",
-      "category": "模型厂商官方",
-      "publishedAt": "2026-12-18T11:07:00.000Z"
-    },
-    {
-      "title": "How we built Intelligent UI in ChatGPT",
-      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "source": "OpenAI News",
-      "category": "模型厂商官方",
-      "publishedAt": "2026-12-18T08:00:00.000Z"
-    },
-    {
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "source": "OpenAI News",
-      "category": "模型厂商官方",
-      "publishedAt": "2026-12-18T08:00:00.000Z"
-    },
-    {
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
       "summary": "",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "source": "Hugging Face",
-      "category": "模型厂商官方",
-      "publishedAt": "2026-12-18T05:00:13.000Z"
-    },
-    {
-      "title": "Holiday bundle: $10 for Pro and Token Pass",
-      "summary": "Eligible teams can get their first month of Vercel Pro and Token Pass for $10.The offer includes: Up to $100 in tokens through Token Pass$20 of monthly infrastructure credit usage on the Pro planOne e",
-      "url": "https://vercel.com/changelog/holiday-bundle-10-for-pro-and-token-pass",
-      "source": "Vercel",
-      "category": "AI 开发工具与变更日志",
-      "publishedAt": "2026-12-18T21:35:00.000Z"
-    },
-    {
-      "title": "Token Pass now starts at $5 for up to $100 in tokens",
-      "summary": "Vercel Token Pass is a monthly, per-team subscription for featured open-weight models through AI Gateway. It now comes in two tiers, available on Hobby and Pro:Token Pass ($5/month): Up to $100 in mon",
-      "url": "https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens",
-      "source": "Vercel",
-      "category": "AI 开发工具与变更日志",
-      "publishedAt": "2026-12-18T21:30:00.000Z"
-    },
-    {
-      "title": "Marketing workspace tips: 12 ways to plan, produce, and report faster",
-      "summary": "The post Marketing workspace tips: 12 ways to plan, produce, and report faster appeared first on monday.com Blog.",
-      "url": "https://monday.com/blog/ai-agents/marketing-workspace-tips/",
-      "source": "Monday.com Blog",
-      "category": "B 端协作与效率产品",
-      "publishedAt": "2026-12-18T11:36:19.000Z"
-    },
-    {
-      "title": "DOJ’s ADA Title II web accessibility rule explained",
-      "summary": "Deadlines, exceptions, and… other exceptionsContinue reading on UX Collective »",
-      "url": "https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-rule-explained-deadlines-exceptions-and-other-exceptions-8f628dd6a980?source=rss----138adf9c44c---4",
-      "source": "UX Collective",
-      "category": "设计",
-      "publishedAt": "2026-12-18T20:53:06.000Z"
-    },
-    {
-      "title": "Top 10 UX Articles of 2026",
-      "summary": "These 10 user-experience articles published in 2026 were the most popular at launch.",
-      "url": "https://www.nngroup.com/articles/top-articles-2026/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication",
-      "source": "NN/g",
-      "category": "设计",
-      "publishedAt": "2026-12-18T18:00:00.000Z"
-    },
-    {
-      "title": "Jeetu Patel’s 10 rules for building AI products at scale",
-      "summary": "Cisco’s President and Chief Product Officer shares his approach to sweating the details, giving designers a seat at the table, and building products people can’t help talking about.",
-      "url": "https://www.figma.com/blog/jeetu-patels-10-rules/",
-      "source": "Figma Blog",
-      "category": "设计",
-      "publishedAt": "2026-12-18T14:00:00.000Z"
-    },
-    {
-      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "source": "TechCrunch AI",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-18T23:43:27.000Z"
-    },
-    {
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "source": "TechCrunch AI",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-18T22:19:44.000Z"
-    },
-    {
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI mode",
-      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "source": "TechCrunch AI",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-18T20:48:26.000Z"
-    },
-    {
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "source": "TechCrunch AI",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-18T16:00:00.000Z"
-    },
-    {
-      "title": "创造奇迹！腾势Z量产电车纽北圈速第一",
-      "summary": "腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一",
-      "url": "https://www.qbitai.com/2026/12/517984.html",
+      "url": "https://www.qbitai.com/2026/12/517999.html",
       "source": "量子位",
       "category": "科技媒体",
-      "publishedAt": "2026-12-18T14:40:25.000Z"
-    },
-    {
-      "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
-      "summary": "大Bench理论是对的",
-      "url": "https://www.qbitai.com/2026/12/517972.html",
-      "source": "量子位",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-18T13:33:17.000Z"
-    },
-    {
-      "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
-      "summary": "",
-      "url": "https://www.qbitai.com/2026/12/517873.html",
-      "source": "量子位",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-18T09:38:37.000Z"
-    },
-    {
-      "title": "对话陈安妮：搞破产了都要做仿生Agent",
-      "summary": "Livo要做仿生大脑。",
-      "url": "https://www.qbitai.com/2026/12/517876.html",
-      "source": "量子位",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-18T09:38:27.000Z"
-    },
-    {
-      "title": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
-      "summary": "还是算力的问题",
-      "url": "https://www.qbitai.com/2026/12/517864.html",
-      "source": "量子位",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-18T09:32:41.000Z"
-    },
-    {
-      "title": "The Two Things Every AI-Native Startup Will Need in 2027",
-      "summary": "Try Openrouter here:\nhttps://openrouter.plug.dev/z3dwj8\n\nThe Two Things Every AI-Native Startup Will Need in 2027\n\nGet early access:\nhttps://www.siktintelligence.com/\n\n🐦‍⬛ Tomorrow’s headlines, befor",
-      "url": "https://www.youtube.com/watch?v=5bQP44z1Mk0",
-      "source": "All About AI",
-      "category": "视频",
-      "publishedAt": "2026-12-18T20:57:52.000Z"
+      "publishedAt": "2026-12-19T07:39:59.000Z"
     }
   ],
   "products": [
     {
-      "name": "Revolte 2.0",
-      "tagline": "Your always-on software factory. You approve what ships.",
-      "url": "https://www.producthunt.com/posts/revolte-2-0-3"
+      "name": "polystatus.dev",
+      "tagline": "A free status page for your site in seconds",
+      "url": "https://www.producthunt.com/posts/polystatus-dev"
     },
     {
-      "name": "Inflow AI",
-      "tagline": "Bring AI to every text field for context aware output",
-      "url": "https://www.producthunt.com/posts/inflow-ai-4"
+      "name": "Botato",
+      "tagline": "Bring your AI agent (Instinct, Hermes etc) to the meeting",
+      "url": "https://www.producthunt.com/posts/botato-3"
     },
     {
-      "name": "Agentcall",
-      "tagline": "Your AI agents join meetings and speak 90+ languages",
-      "url": "https://www.producthunt.com/posts/agentcall-7"
+      "name": "Agentrail",
+      "tagline": "Analytics, Evals & Gateway for AI Agent Users",
+      "url": "https://www.producthunt.com/posts/agentrail-2"
     }
   ],
   "stats": {
-    "total": 25,
+    "total": 6,
     "byCategory": {
-      "模型厂商官方": 9,
-      "AI 开发工具与变更日志": 2,
-      "B 端协作与效率产品": 1,
-      "设计": 3,
-      "产品与商业策略": 0,
-      "科技媒体": 9,
-      "视频": 1
+      "模型厂商官方": 0,
+      "AI 开发工具与变更日志": 0,
+      "B 端协作与效率产品": 0,
+      "设计": 0,
+      "产品与商业策略": 1,
+      "科技媒体": 5,
+      "视频": 0
     },
     "sourcesTotal": 33,
     "sourcesFailed": 0,
