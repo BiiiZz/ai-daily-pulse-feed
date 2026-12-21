@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T03:56:40.531Z",
+  "generatedAt": "2026-12-21T04:24:04.743Z",
   "lookbackHours": 24,
   "maxItemsPerSource": 5,
   "categories": [
@@ -13,84 +13,153 @@
   ],
   "news": [
     {
-      "title": "🧠 Community Wisdom: Taming AI-generated sprawl, dealing with AI career anxiety, breaking into PM from a non-PM role, drawing the line on business-built tools, and more",
-      "summary": "Community Wisdom 310",
-      "url": "https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated",
-      "source": "Lenny's Newsletter",
-      "category": "产品与商业策略",
-      "publishedAt": "2026-12-19T16:10:03.000Z"
+      "title": "monday AI Workspace vs. Relevance AI: Which AI agent platform fits your team in 2027?",
+      "summary": "The post monday AI Workspace vs. Relevance AI: Which AI agent platform fits your team in 2027? appeared first on monday.com Blog.",
+      "url": "https://monday.com/blog/ai-agents/monday-vs-relevance-ai/",
+      "source": "Monday.com Blog",
+      "category": "B 端协作与效率产品",
+      "publishedAt": "2026-12-20T06:19:37.000Z"
     },
     {
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "title": "monday.com vs Planview in 2027: an enterprise comparison",
+      "summary": "The post monday.com vs Planview in 2027: an enterprise comparison appeared first on monday.com Blog.",
+      "url": "https://monday.com/blog/project-management/blog-project-management-monday-vs-planview/",
+      "source": "Monday.com Blog",
+      "category": "B 端协作与效率产品",
+      "publishedAt": "2026-12-20T04:59:45.000Z"
+    },
+    {
+      "title": "The rules we cite but never read",
+      "summary": "Seven items, three clicks, and a 1948 fruit fly experiment: what happens when design rules get cited but never checked.Continue reading on UX Collective »",
+      "url": "https://uxdesign.cc/the-rules-we-cite-but-never-read-7e779d9e3801?source=rss----138adf9c44c---4",
+      "source": "UX Collective",
+      "category": "设计",
+      "publishedAt": "2026-12-20T10:44:24.000Z"
+    },
+    {
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
       "source": "TechCrunch AI",
       "category": "科技媒体",
-      "publishedAt": "2026-12-19T20:43:28.000Z"
+      "publishedAt": "2026-12-21T01:00:00.000Z"
     },
     {
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
-      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "summary": "\"If it replaces human creativity, then there's a problem.\"",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
       "source": "TechCrunch AI",
       "category": "科技媒体",
-      "publishedAt": "2026-12-19T20:05:57.000Z"
+      "publishedAt": "2026-12-20T21:48:42.000Z"
     },
     {
-      "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
-      "summary": "想成为死前发财的游戏界梵高。",
-      "url": "https://www.qbitai.com/2026/12/518011.html",
-      "source": "量子位",
+      "title": "US Senate passes new chip export controls",
+      "summary": "The House could take up the bill on Monday.",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "source": "TechCrunch AI",
       "category": "科技媒体",
-      "publishedAt": "2026-12-19T15:59:08.000Z"
+      "publishedAt": "2026-12-20T21:05:06.000Z"
     },
     {
-      "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
-      "summary": "没拍到的东西，也能被AI猜出来了！",
-      "url": "https://www.qbitai.com/2026/12/518009.html",
-      "source": "量子位",
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "source": "TechCrunch AI",
       "category": "科技媒体",
-      "publishedAt": "2026-12-19T15:56:44.000Z"
+      "publishedAt": "2026-12-20T17:26:34.000Z"
     },
     {
-      "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
-      "summary": "",
-      "url": "https://www.qbitai.com/2026/12/517999.html",
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "source": "TechCrunch AI",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-20T16:10:00.000Z"
+    },
+    {
+      "title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
+      "summary": "模型与硬件的协同边界，正在被重新定义",
+      "url": "https://www.qbitai.com/2026/12/518200.html",
       "source": "量子位",
       "category": "科技媒体",
-      "publishedAt": "2026-12-19T07:39:59.000Z"
+      "publishedAt": "2026-12-20T13:21:15.000Z"
+    },
+    {
+      "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
+      "summary": "从算得更少转向硬件代价最小",
+      "url": "https://www.qbitai.com/2026/12/518186.html",
+      "source": "量子位",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-20T13:10:09.000Z"
+    },
+    {
+      "title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
+      "summary": "俄罗斯方块专治顶级AI",
+      "url": "https://www.qbitai.com/2026/12/518072.html",
+      "source": "量子位",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-20T12:53:41.000Z"
+    },
+    {
+      "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
+      "summary": "按AI使用深度，世界分化为99%的普通聊天用户、1%的AI原生加速者与0.0001%的前沿实验室内部人员",
+      "url": "https://www.qbitai.com/2026/12/518024.html",
+      "source": "量子位",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-20T12:47:42.000Z"
+    },
+    {
+      "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
+      "summary": "科学大模型正在突破人类感知极限",
+      "url": "https://www.qbitai.com/2026/12/518027.html",
+      "source": "量子位",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-20T09:23:58.000Z"
+    },
+    {
+      "title": "Future of Jobs 2027",
+      "summary": "Claim your free $5 on Crusoe Intelligence Foundry today 👉https://console.crusoecloud.com/request-foundry?utm_source=tinahuang&utm_medium=influencer&utm_campaign=mi-su-credits\n\nIn this video I go thro",
+      "url": "https://www.youtube.com/watch?v=vcIk4zXtHKg",
+      "source": "Tina Huang",
+      "category": "视频",
+      "publishedAt": "2026-12-20T14:25:18.000Z"
     }
   ],
   "products": [
     {
-      "name": "polystatus.dev",
-      "tagline": "A free status page for your site in seconds",
-      "url": "https://www.producthunt.com/posts/polystatus-dev"
+      "name": "ZizkaDB",
+      "tagline": "Open-source compliance database for AI agents",
+      "url": "https://www.producthunt.com/posts/zizkadb-2"
     },
     {
-      "name": "Botato",
-      "tagline": "Bring your AI agent (Instinct, Hermes etc) to the meeting",
-      "url": "https://www.producthunt.com/posts/botato-3"
+      "name": "Morgen MCP",
+      "tagline": "Plan your day by asking Claude or ChatGPT",
+      "url": "https://www.producthunt.com/posts/morgen-mcp"
     },
     {
-      "name": "Agentrail",
-      "tagline": "Analytics, Evals & Gateway for AI Agent Users",
-      "url": "https://www.producthunt.com/posts/agentrail-2"
+      "name": "Aureum",
+      "tagline": "Talk to satellites. Track what’s really happening on Earth.",
+      "url": "https://www.producthunt.com/posts/aureum-3"
     }
   ],
   "stats": {
-    "total": 6,
+    "total": 14,
     "byCategory": {
       "模型厂商官方": 0,
       "AI 开发工具与变更日志": 0,
-      "B 端协作与效率产品": 0,
-      "设计": 0,
-      "产品与商业策略": 1,
-      "科技媒体": 5,
-      "视频": 0
+      "B 端协作与效率产品": 2,
+      "设计": 1,
+      "产品与商业策略": 0,
+      "科技媒体": 10,
+      "视频": 1
     },
     "sourcesTotal": 33,
-    "sourcesFailed": 0,
+    "sourcesFailed": 3,
     "products": 3
-  }
+  },
+  "errors": [
+    "RSS Jeff Su: HTTP 503",
+    "RSS All About AI: HTTP 503",
+    "RSS Figma YouTube: HTTP 503"
+  ]
 }
