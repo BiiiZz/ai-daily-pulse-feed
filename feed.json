@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T05:49:22.170Z",
+  "generatedAt": "2026-12-23T05:03:07.942Z",
   "lookbackHours": 24,
   "maxItemsPerSource": 5,
   "categories": [
@@ -13,279 +13,271 @@
   ],
   "news": [
     {
-      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "summary": "",
-      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "source": "Hugging Face",
-      "category": "模型厂商官方",
-      "publishedAt": "2026-12-21T18:12:39.000Z"
-    },
-    {
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "summary": "",
-      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-      "source": "Hugging Face",
-      "category": "模型厂商官方",
-      "publishedAt": "2026-12-21T17:08:49.000Z"
-    },
-    {
-      "title": "70 of our most helpful tips and prompts of 2026",
-      "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-      "source": "Google AI Blog",
-      "category": "模型厂商官方",
-      "publishedAt": "2026-12-21T16:00:00.000Z"
-    },
-    {
-      "title": "Introducing OpenAI Voyager",
-      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-      "url": "https://openai.com/index/voyager",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
       "source": "OpenAI News",
       "category": "模型厂商官方",
-      "publishedAt": "2026-12-21T14:00:00.000Z"
+      "publishedAt": "2026-12-22T19:00:00.000Z"
     },
     {
-      "title": "Hy4.1 flash 开放公测",
-      "summary": "",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkwODU2OTQyNQ==&amp;mid=2247499348&amp;idx=1&amp;sn=588758393c1c34891c2fe23ca4b18b18",
-      "source": "腾讯混元",
+      "title": "Embedding-free topic discovery in Google Shopping",
+      "summary": "Machine Intelligence",
+      "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+      "source": "Google Research",
       "category": "模型厂商官方",
-      "publishedAt": "2026-12-21T09:54:00.000Z"
+      "publishedAt": "2026-12-22T15:57:40.000Z"
     },
     {
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-      "url": "https://openai.com/index/gpt-ada-physics",
+      "title": "Bringing real-time security oversight to AI agents",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "source": "Google DeepMind",
+      "category": "模型厂商官方",
+      "publishedAt": "2026-12-22T14:02:46.000Z"
+    },
+    {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "url": "https://openai.com/index/openai-safety-cases-update",
       "source": "OpenAI News",
       "category": "模型厂商官方",
-      "publishedAt": "2026-12-21T06:00:00.000Z"
+      "publishedAt": "2026-12-22T12:00:00.000Z"
     },
     {
-      "title": "Vercel CI now supports Grok Origin repositories",
-      "summary": "Vercel CI now supports projects connected to Grok Origin (formerly Cursor Origin) repositories.Once enabled, Vercel CI runs your configured tasks on pushes to Origin. Results appear as a Vercel CI che",
-      "url": "https://vercel.com/changelog/vercel-ci-now-supports-grok-origin-repositories",
+      "title": "Reclaiming the Home-Field Advantage in Cyber Defense",
+      "summary": "For the first time in the history of cyber conflict, the unit economics of finding and fixing vulnerabilities are beginning to outpace the cost of exploiting them. In DARPA’s AI Cyber Challenge, auton",
+      "url": "https://replit.com/blog/reclaiming-home-field-advantage-cyber-defense",
+      "source": "Replit Blog",
+      "category": "AI 开发工具与变更日志",
+      "publishedAt": "2026-12-23T16:00:00.000Z"
+    },
+    {
+      "title": "Updates to Vercel Agent Investigations in Observability Plus",
+      "summary": "For teams created on or after December 22, Observability Plus will no longer include 10 Vercel Agent Investigations per billing cycle. Existing teams keep their current allowance and pricing.For new t",
+      "url": "https://vercel.com/changelog/updates-to-vercel-agent-investigations-in-observability-plus",
       "source": "Vercel",
       "category": "AI 开发工具与变更日志",
-      "publishedAt": "2026-12-21T22:50:00.000Z"
+      "publishedAt": "2026-12-22T22:00:00.000Z"
     },
     {
-      "title": "Vercel CI tasks can now access AWS, Google Cloud, and Azure with OIDC",
-      "summary": "Vercel CI tasks can now access AWS, Google Cloud, and Azure with short-lived OIDC tokens, so you no longer have to store cloud access keys as CI secrets.Tag a task with ci:oidc:aws, ci:oidc:gcp, or ci",
-      "url": "https://vercel.com/changelog/vercel-ci-tasks-can-now-access-aws-google-cloud-and-azure-with-oidc",
+      "title": "Batch processing now available in beta on AI Gateway",
+      "summary": "Batch processing is now available in beta on AI Gateway for asynchronous text generation jobs like evaluations, classification, and bulk extraction. Batches are processed at each provider's discounted",
+      "url": "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway",
       "source": "Vercel",
       "category": "AI 开发工具与变更日志",
-      "publishedAt": "2026-12-21T13:00:00.000Z"
+      "publishedAt": "2026-12-22T17:00:00.000Z"
     },
     {
-      "title": "Debug request latency with vercel httpstat",
-      "summary": "You can now check how quickly your deployment responds with the Vercel CLI and curl. With CLI 69.5.0 or later, run this from a linked project directory:If the standalone httpstat tool isn’t installed,",
-      "url": "https://vercel.com/changelog/debug-request-latency-with-vercel-httpstat",
+      "title": "Web Analytics custom events now support up to 64 properties",
+      "summary": "Custom events in Vercel Web Analytics now support up to 32 properties for Pro teams and up to 64 properties for Web Analytics Plus and Enterprise teams (up from 2 and 8, respectively). Properties are ",
+      "url": "https://vercel.com/changelog/web-analytics-custom-events-now-support-up-to-64-properties",
       "source": "Vercel",
       "category": "AI 开发工具与变更日志",
-      "publishedAt": "2026-12-21T07:00:00.000Z"
+      "publishedAt": "2026-12-22T16:26:00.000Z"
     },
     {
-      "title": "BotID checks now include reason categories",
-      "summary": "Vercel BotID now returns reason categories to help you investigate suspected bot traffic and troubleshoot unexpected blocks. Categories include ChallengeFailed, AutomationDetected, and VerifiedBot. Re",
-      "url": "https://vercel.com/changelog/botid-checks-now-include-reason-categories",
+      "title": "Every Lovable preview now runs on OJ",
+      "summary": "The migration from Vite to OJ is complete. Every Lovable preview is now served by our Rust-native dev server. Here is how the rollout went, and how OJ is built today.",
+      "url": "https://lovable.dev/blog/every-preview-runs-on-oj",
+      "source": "Lovable Blog",
+      "category": "AI 开发工具与变更日志",
+      "publishedAt": "2026-12-22T12:00:00.000Z"
+    },
+    {
+      "title": "Vercel Sandbox deletion now waits for shutdown",
+      "summary": "Vercel Sandbox now waits for the current session to stop and release its attached resources, so you can remount a Vercel Drive as soon as the delete request succeeds.Previously, the delete request cou",
+      "url": "https://vercel.com/changelog/vercel-sandbox-deletion-now-waits-for-shutdown",
       "source": "Vercel",
       "category": "AI 开发工具与变更日志",
-      "publishedAt": "2026-12-21T07:00:00.000Z"
+      "publishedAt": "2026-12-22T11:51:00.000Z"
     },
     {
-      "title": "How to set up monday.com automations: A step-by-step guide [2027]",
-      "summary": "The post How to set up monday.com automations: A step-by-step guide [2027] appeared first on monday.com Blog.",
-      "url": "https://monday.com/blog/project-management/monday-com-automations/",
+      "title": "How I built my pottery studio&apos;s booking system and website with Lovable",
+      "summary": "Olivia runs Bumii, a pottery studio in Bali. Here&apos;s how she built her own pottery studio booking system and website with Lovable, with the prompts she&apos;d share with other small businesses.",
+      "url": "https://lovable.dev/blog/pottery-studio-booking-system",
+      "source": "Lovable Blog",
+      "category": "AI 开发工具与变更日志",
+      "publishedAt": "2026-12-22T08:00:00.000Z"
+    },
+    {
+      "title": "AI in HR: applications, examples, and how to get started in 2027",
+      "summary": "The post AI in HR: applications, examples, and how to get started in 2027 appeared first on monday.com Blog.",
+      "url": "https://monday.com/blog/project-management/ai-in-hr/",
       "source": "Monday.com Blog",
       "category": "B 端协作与效率产品",
-      "publishedAt": "2026-12-21T21:38:12.000Z"
+      "publishedAt": "2026-12-23T03:45:21.000Z"
     },
     {
-      "title": "How to build a social media approval workflow that scales with AI",
-      "summary": "The post How to build a social media approval workflow that scales with AI appeared first on monday.com Blog.",
-      "url": "https://monday.com/blog/project-management/social-media-approval-workflow/",
+      "title": "12 best free no-code app builders for business teams in 2027",
+      "summary": "The post 12 best free no-code app builders for business teams in 2027 appeared first on monday.com Blog.",
+      "url": "https://monday.com/blog/vibe-coding/free-no-code-builder/",
       "source": "Monday.com Blog",
       "category": "B 端协作与效率产品",
-      "publishedAt": "2026-12-21T21:12:59.000Z"
+      "publishedAt": "2026-12-22T15:06:33.000Z"
     },
     {
-      "title": "How to integrate and run monday.com with Jira",
-      "summary": "The post How to integrate and run monday.com with Jira appeared first on monday.com Blog.",
-      "url": "https://monday.com/blog/project-management/how-to-integrate-and-run-monday-with-jira/",
+      "title": "10 best AI no-code builders for teams in 2027",
+      "summary": "The post 10 best AI no-code builders for teams in 2027 appeared first on monday.com Blog.",
+      "url": "https://monday.com/blog/vibe-coding/ai-no-code-builder/",
       "source": "Monday.com Blog",
       "category": "B 端协作与效率产品",
-      "publishedAt": "2026-12-21T20:40:44.000Z"
+      "publishedAt": "2026-12-22T15:01:02.000Z"
     },
     {
-      "title": "Remote AI workspace: How teams can stay coordinated in 2027",
-      "summary": "The post Remote AI workspace: How teams can stay coordinated in 2027 appeared first on monday.com Blog.",
-      "url": "https://monday.com/blog/ai-agents/remote-ai-workspace/",
+      "title": "The complete guide to monday.com templates for every department [2027]",
+      "summary": "The post The complete guide to monday.com templates for every department [2027] appeared first on monday.com Blog.",
+      "url": "https://monday.com/blog/project-management/monday-com-templates/",
       "source": "Monday.com Blog",
       "category": "B 端协作与效率产品",
-      "publishedAt": "2026-12-21T06:41:29.000Z"
+      "publishedAt": "2026-12-22T14:49:47.000Z"
     },
     {
-      "title": "Why fashion designers sketch in fabric, not pixels",
+      "title": "monday.com limitations explained: Plan limits and how to work with them [2027]",
+      "summary": "The post monday.com limitations explained: Plan limits and how to work with them [2027] appeared first on monday.com Blog.",
+      "url": "https://monday.com/blog/project-management/monday-com-limitations/",
+      "source": "Monday.com Blog",
+      "category": "B 端协作与效率产品",
+      "publishedAt": "2026-12-22T07:02:27.000Z"
+    },
+    {
+      "title": "How to get an design approved that still holds two weeks later",
+      "summary": "Continue reading on UX Collective »",
+      "url": "https://uxdesign.cc/how-to-get-an-design-approved-that-still-holds-two-weeks-later-63ef0e1c92d6?source=rss----138adf9c44c---4",
+      "source": "UX Collective",
+      "category": "设计",
+      "publishedAt": "2026-12-22T22:26:46.000Z"
+    },
+    {
+      "title": "How to survive (and thrive) in content in 2027",
+      "summary": "Becoming a more successful writer next year will have little to do with writing. Here’s a plan, and a little help from Aristotle.Continue reading on UX Collective »",
+      "url": "https://uxdesign.cc/how-to-survive-and-thrive-in-content-in-2027-d7825f38724c?source=rss----138adf9c44c---4",
+      "source": "UX Collective",
+      "category": "设计",
+      "publishedAt": "2026-12-22T22:25:09.000Z"
+    },
+    {
+      "title": "Goodbye Arc",
       "summary": "",
-      "url": "https://uxdesign.cc/why-fashion-designers-sketch-in-fabric-not-pixels-90d8bdb6640b?source=rss----138adf9c44c---4",
+      "url": "https://uxdesign.cc/goodbye-arc-069510a6d25a?source=rss----138adf9c44c---4",
       "source": "UX Collective",
       "category": "设计",
-      "publishedAt": "2026-12-21T22:01:16.000Z"
+      "publishedAt": "2026-12-22T22:23:53.000Z"
     },
     {
-      "title": "Ego, not AI, will be the downfall of the designer",
-      "summary": "",
-      "url": "https://uxdesign.cc/ego-not-ai-will-be-the-downfall-of-the-designer-25a307e4ca29?source=rss----138adf9c44c---4",
-      "source": "UX Collective",
-      "category": "设计",
-      "publishedAt": "2026-12-21T22:00:53.000Z"
-    },
-    {
-      "title": "Human in the loop, GTA VI, Your idea sucks",
-      "summary": "",
-      "url": "https://uxdesign.cc/human-in-the-loop-gta-vi-your-idea-sucks-8583397916e3?source=rss----138adf9c44c---4",
-      "source": "UX Collective",
-      "category": "设计",
-      "publishedAt": "2026-12-21T12:07:04.000Z"
-    },
-    {
-      "title": "How to engineer brand visual design",
-      "summary": "When the branding rules live inside a generator, anyone can make something new that still belongs to the brandContinue reading on UX Collective »",
-      "url": "https://uxdesign.cc/how-to-engineer-brand-visual-design-28827d8fbff5?source=rss----138adf9c44c---4",
-      "source": "UX Collective",
-      "category": "设计",
-      "publishedAt": "2026-12-21T07:56:42.000Z"
-    },
-    {
-      "title": "Speech is the next major frontier for UX and design",
-      "summary": "Why UIs may be shifting away from something you touch to something you talk to.Continue reading on UX Collective »",
-      "url": "https://uxdesign.cc/speech-is-the-next-major-frontier-for-ux-and-design-4fd277226e94?source=rss----138adf9c44c---4",
-      "source": "UX Collective",
-      "category": "设计",
-      "publishedAt": "2026-12-21T07:55:56.000Z"
-    },
-    {
-      "title": "🎙️ How I AI: Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste",
-      "summary": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
-      "url": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
+      "title": "Why AI is creating a boom of new artists | Inside the next creator economy",
+      "summary": "Listen now (73 mins) | Jack Brody, CPO of Suno, on AI and music rights, why PM demand is rising, and how to build a retention flywheel that actually compounds",
+      "url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
       "source": "Lenny's Newsletter",
       "category": "产品与商业策略",
-      "publishedAt": "2026-12-21T21:09:52.000Z"
+      "publishedAt": "2026-12-22T13:31:57.000Z"
     },
     {
-      "title": "My honest Opus 5.6 and Sonnet 5.6 review",
-      "summary": "Listen now | 🎙️ My honest Opus 5.6 and Sonnet 5.6 review: what each model is great at, where both have bad taste, and the prompts that kept Opus working all night",
-      "url": "https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas",
-      "source": "Lenny's Newsletter",
-      "category": "产品与商业策略",
-      "publishedAt": "2026-12-21T20:38:06.000Z"
-    },
-    {
-      "title": "国产AI音乐年末杀回全球第一！我拿它把AI圈一整年的瓜做成了专辑（doge）",
-      "summary": "奥特曼&达里奥专属小情歌笑拉了",
-      "url": "https://www.qbitai.com/2026/12/518730.html",
+      "title": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
+      "summary": "“已经一年没手写代码了”",
+      "url": "https://www.qbitai.com/2026/12/518900.html",
       "source": "量子位",
       "category": "科技媒体",
-      "publishedAt": "2026-12-22T05:02:17.000Z"
+      "publishedAt": "2026-12-23T00:07:51.000Z"
     },
     {
-      "title": "2026「节点鲲鹏榜」正式揭晓：十大榜单见证中国商业新增长",
+      "title": "马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞",
+      "summary": "目标将入轨成本打下99%",
+      "url": "https://www.qbitai.com/2026/12/518892.html",
+      "source": "量子位",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-22T23:38:47.000Z"
+    },
+    {
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "source": "TechCrunch AI",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-22T21:13:30.000Z"
+    },
+    {
+      "title": "AI agents are asking questions about their consciousness",
+      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "source": "TechCrunch AI",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-22T20:43:51.000Z"
+    },
+    {
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "source": "TechCrunch AI",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-22T16:41:50.000Z"
+    },
+    {
+      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "source": "TechCrunch AI",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-22T15:45:15.000Z"
+    },
+    {
+      "title": "Are we in the middle of the next crypto war?",
+      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryp",
+      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "source": "TechCrunch AI",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-22T15:00:00.000Z"
+    },
+    {
+      "title": "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
+      "summary": "允悲！",
+      "url": "https://www.qbitai.com/2026/12/518871.html",
+      "source": "量子位",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-22T14:06:26.000Z"
+    },
+    {
+      "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
       "summary": "",
-      "url": "https://www.qbitai.com/2026/12/518713.html",
+      "url": "https://www.qbitai.com/2026/12/518852.html",
       "source": "量子位",
       "category": "科技媒体",
-      "publishedAt": "2026-12-22T03:41:04.000Z"
+      "publishedAt": "2026-12-22T12:54:47.000Z"
     },
     {
-      "title": "2027节点增长大会成功举办，AI如何重构增长，20余位嘉宾给出答案！",
-      "summary": "12月18日，由节点财经主办的2027节点增长大会在北京·国家广告产业园成功举行。",
-      "url": "https://www.qbitai.com/2026/12/518701.html",
+      "title": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人",
+      "summary": "WALL-B具身通用模型撑起复杂任务",
+      "url": "https://www.qbitai.com/2026/12/518834.html",
       "source": "量子位",
       "category": "科技媒体",
-      "publishedAt": "2026-12-22T03:36:11.000Z"
-    },
-    {
-      "title": "《中国具身智能商业化报告（2026）》发布，五大年度科技榜单揭晓",
-      "summary": "12月19日，“迈向2027：科技品牌之夜”活动在北京举行。",
-      "url": "https://www.qbitai.com/2026/12/518693.html",
-      "source": "量子位",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-22T03:30:30.000Z"
-    },
-    {
-      "title": "报告：万亿市场实际收入38亿，具身智能的泡沫挤到哪一步了？",
-      "summary": "12月19日，“迈向2027：科技品牌之夜”活动在北京举行。",
-      "url": "https://www.qbitai.com/2026/12/518687.html",
-      "source": "量子位",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-22T03:25:17.000Z"
-    },
-    {
-      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-      "source": "TechCrunch AI",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-21T21:55:48.000Z"
-    },
-    {
-      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "source": "TechCrunch AI",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-21T21:35:40.000Z"
-    },
-    {
-      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-      "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-      "source": "TechCrunch AI",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-21T20:14:47.000Z"
-    },
-    {
-      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "summary": "Pricing will remain the same for both models.",
-      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-      "source": "TechCrunch AI",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-21T19:30:00.000Z"
-    },
-    {
-      "title": "Another AI employee leaves Google over frontier pacing concerns",
-      "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mecha",
-      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-      "source": "TechCrunch AI",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-21T18:13:37.000Z"
+      "publishedAt": "2026-12-22T11:40:54.000Z"
     }
   ],
   "products": [
     {
-      "name": "Take Take Take",
-      "tagline": "Play chess, improve your game, and share your journey",
-      "url": "https://www.producthunt.com/posts/take-take-take"
+      "name": "Shop Honestly",
+      "tagline": "Honest reviews from social media, right where you shop",
+      "url": "https://www.producthunt.com/posts/shop-honestly"
     },
     {
-      "name": "Raycast Agents",
-      "tagline": "Run Claude Code and Codex in one Mac app",
-      "url": "https://www.producthunt.com/posts/raycast-agents-2"
+      "name": "Claude Opus 5.6",
+      "tagline": "Anthropic's new model for coding, design and 3D builds",
+      "url": "https://www.producthunt.com/posts/claude-opus-5-6"
     },
     {
-      "name": "Koji",
-      "tagline": "Talk to 100 customers this week without booking one call",
-      "url": "https://www.producthunt.com/posts/koji-4"
+      "name": "Recupra",
+      "tagline": "Win back the revenue your clinic loses to empty slots",
+      "url": "https://www.producthunt.com/posts/recupra-3"
     }
   ],
   "stats": {
-    "total": 31,
+    "total": 30,
     "byCategory": {
-      "模型厂商官方": 6,
-      "AI 开发工具与变更日志": 4,
-      "B 端协作与效率产品": 4,
-      "设计": 5,
-      "产品与商业策略": 2,
+      "模型厂商官方": 4,
+      "AI 开发工具与变更日志": 7,
+      "B 端协作与效率产品": 5,
+      "设计": 3,
+      "产品与商业策略": 1,
       "科技媒体": 10,
       "视频": 0
     },
@@ -295,9 +287,9 @@
   },
   "errors": [
     "RSS All About AI: HTTP 503",
+    "RSS Jeff Su: HTTP 503",
     "RSS Tina Huang: HTTP 503",
     "RSS Figma YouTube: HTTP 503",
-    "RSS AI Jason: HTTP 503",
-    "RSS Jeff Su: HTTP 503"
+    "RSS AI Jason: HTTP 503"
   ]
 }
