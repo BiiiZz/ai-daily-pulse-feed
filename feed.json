@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T05:03:07.942Z",
+  "generatedAt": "2026-12-24T05:11:00.420Z",
   "lookbackHours": 24,
   "maxItemsPerSource": 5,
   "categories": [
@@ -13,36 +13,20 @@
   ],
   "news": [
     {
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "source": "OpenAI News",
-      "category": "模型厂商官方",
-      "publishedAt": "2026-12-22T19:00:00.000Z"
-    },
-    {
-      "title": "Embedding-free topic discovery in Google Shopping",
-      "summary": "Machine Intelligence",
-      "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+      "title": "Transforming raw NMR spectra into precise molecular structures",
+      "summary": "General Science",
+      "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
       "source": "Google Research",
       "category": "模型厂商官方",
-      "publishedAt": "2026-12-22T15:57:40.000Z"
+      "publishedAt": "2026-12-23T15:21:10.000Z"
     },
     {
-      "title": "Bringing real-time security oversight to AI agents",
-      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "source": "Google DeepMind",
-      "category": "模型厂商官方",
-      "publishedAt": "2026-12-22T14:02:46.000Z"
-    },
-    {
-      "title": "An update on OpenAI’s approach to safety cases",
-      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-      "url": "https://openai.com/index/openai-safety-cases-update",
-      "source": "OpenAI News",
-      "category": "模型厂商官方",
-      "publishedAt": "2026-12-22T12:00:00.000Z"
+      "title": "Vercel Drives are now accessible without a Sandbox",
+      "summary": "You can now read and write files in Vercel Drives without starting a sandbox.Access Files with the SDKUse the REST API, JavaScript and Python SDKs, or Vercel CLI to upload files before an agent runs, ",
+      "url": "https://vercel.com/changelog/vercel-drives-are-now-accessible-without-a-sandbox",
+      "source": "Vercel",
+      "category": "AI 开发工具与变更日志",
+      "publishedAt": "2026-12-23T20:52:00.000Z"
     },
     {
       "title": "Reclaiming the Home-Field Advantage in Cyber Defense",
@@ -53,243 +37,178 @@
       "publishedAt": "2026-12-23T16:00:00.000Z"
     },
     {
-      "title": "Updates to Vercel Agent Investigations in Observability Plus",
-      "summary": "For teams created on or after December 22, Observability Plus will no longer include 10 Vercel Agent Investigations per billing cycle. Existing teams keep their current allowance and pricing.For new t",
-      "url": "https://vercel.com/changelog/updates-to-vercel-agent-investigations-in-observability-plus",
+      "title": "MCP Observability now shows response sizes",
+      "summary": "You can now see how much data your Model Context Protocol (MCP) server returns to clients in MCP Observability.An agent reads every response your MCP server returns, so large responses use up its cont",
+      "url": "https://vercel.com/changelog/mcp-observability-now-shows-response-sizes",
       "source": "Vercel",
       "category": "AI 开发工具与变更日志",
-      "publishedAt": "2026-12-22T22:00:00.000Z"
+      "publishedAt": "2026-12-23T15:39:00.000Z"
     },
     {
-      "title": "Batch processing now available in beta on AI Gateway",
-      "summary": "Batch processing is now available in beta on AI Gateway for asynchronous text generation jobs like evaluations, classification, and bulk extraction. Batches are processed at each provider's discounted",
-      "url": "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway",
+      "title": "How we built Vercel Racing Club",
+      "summary": "Vercel Racing Club (VRC) is a racing game you play in your browser. Pick a circuit, pick a rival, and race.The drivers you compete against are the unusual part. Instead of racing other human players, ",
+      "url": "https://vercel.com/blog/how-we-built-vercel-racing-club",
       "source": "Vercel",
       "category": "AI 开发工具与变更日志",
-      "publishedAt": "2026-12-22T17:00:00.000Z"
+      "publishedAt": "2026-12-23T14:47:31.424Z"
     },
     {
-      "title": "Web Analytics custom events now support up to 64 properties",
-      "summary": "Custom events in Vercel Web Analytics now support up to 32 properties for Pro teams and up to 64 properties for Web Analytics Plus and Enterprise teams (up from 2 and 8, respectively). Properties are ",
-      "url": "https://vercel.com/changelog/web-analytics-custom-events-now-support-up-to-64-properties",
-      "source": "Vercel",
-      "category": "AI 开发工具与变更日志",
-      "publishedAt": "2026-12-22T16:26:00.000Z"
-    },
-    {
-      "title": "Every Lovable preview now runs on OJ",
-      "summary": "The migration from Vite to OJ is complete. Every Lovable preview is now served by our Rust-native dev server. Here is how the rollout went, and how OJ is built today.",
-      "url": "https://lovable.dev/blog/every-preview-runs-on-oj",
-      "source": "Lovable Blog",
-      "category": "AI 开发工具与变更日志",
-      "publishedAt": "2026-12-22T12:00:00.000Z"
-    },
-    {
-      "title": "Vercel Sandbox deletion now waits for shutdown",
-      "summary": "Vercel Sandbox now waits for the current session to stop and release its attached resources, so you can remount a Vercel Drive as soon as the delete request succeeds.Previously, the delete request cou",
-      "url": "https://vercel.com/changelog/vercel-sandbox-deletion-now-waits-for-shutdown",
-      "source": "Vercel",
-      "category": "AI 开发工具与变更日志",
-      "publishedAt": "2026-12-22T11:51:00.000Z"
-    },
-    {
-      "title": "How I built my pottery studio&apos;s booking system and website with Lovable",
-      "summary": "Olivia runs Bumii, a pottery studio in Bali. Here&apos;s how she built her own pottery studio booking system and website with Lovable, with the prompts she&apos;d share with other small businesses.",
-      "url": "https://lovable.dev/blog/pottery-studio-booking-system",
-      "source": "Lovable Blog",
-      "category": "AI 开发工具与变更日志",
-      "publishedAt": "2026-12-22T08:00:00.000Z"
-    },
-    {
-      "title": "AI in HR: applications, examples, and how to get started in 2027",
-      "summary": "The post AI in HR: applications, examples, and how to get started in 2027 appeared first on monday.com Blog.",
-      "url": "https://monday.com/blog/project-management/ai-in-hr/",
+      "title": "What is an automation Center of Excellence (CoE)? A practical guide [2027]",
+      "summary": "The post What is an automation Center of Excellence (CoE)? A practical guide [2027] appeared first on monday.com Blog.",
+      "url": "https://monday.com/blog/project-management/blog-automation-center-of-excellence/",
       "source": "Monday.com Blog",
       "category": "B 端协作与效率产品",
-      "publishedAt": "2026-12-23T03:45:21.000Z"
+      "publishedAt": "2026-12-23T14:40:17.000Z"
     },
     {
-      "title": "12 best free no-code app builders for business teams in 2027",
-      "summary": "The post 12 best free no-code app builders for business teams in 2027 appeared first on monday.com Blog.",
-      "url": "https://monday.com/blog/vibe-coding/free-no-code-builder/",
+      "title": "9 inspection management software platforms that close the loop in 2027",
+      "summary": "The post 9 inspection management software platforms that close the loop in 2027 appeared first on monday.com Blog.",
+      "url": "https://monday.com/blog/project-management/inspection-management-software-2/",
       "source": "Monday.com Blog",
       "category": "B 端协作与效率产品",
-      "publishedAt": "2026-12-22T15:06:33.000Z"
+      "publishedAt": "2026-12-23T08:01:10.000Z"
     },
     {
-      "title": "10 best AI no-code builders for teams in 2027",
-      "summary": "The post 10 best AI no-code builders for teams in 2027 appeared first on monday.com Blog.",
-      "url": "https://monday.com/blog/vibe-coding/ai-no-code-builder/",
+      "title": "HR AI selection: where AI belongs in hiring and how to choose a platform in 2027",
+      "summary": "The post HR AI selection: where AI belongs in hiring and how to choose a platform in 2027 appeared first on monday.com Blog.",
+      "url": "https://monday.com/blog/project-management/hr-ai-selection/",
       "source": "Monday.com Blog",
       "category": "B 端协作与效率产品",
-      "publishedAt": "2026-12-22T15:01:02.000Z"
+      "publishedAt": "2026-12-23T05:19:11.000Z"
     },
     {
-      "title": "The complete guide to monday.com templates for every department [2027]",
-      "summary": "The post The complete guide to monday.com templates for every department [2027] appeared first on monday.com Blog.",
-      "url": "https://monday.com/blog/project-management/monday-com-templates/",
+      "title": "11 best subcontractor management software platforms for 2027",
+      "summary": "The post 11 best subcontractor management software platforms for 2027 appeared first on monday.com Blog.",
+      "url": "https://monday.com/blog/project-management/subcontractor-management-software-2/",
       "source": "Monday.com Blog",
       "category": "B 端协作与效率产品",
-      "publishedAt": "2026-12-22T14:49:47.000Z"
+      "publishedAt": "2026-12-23T05:12:35.000Z"
     },
     {
-      "title": "monday.com limitations explained: Plan limits and how to work with them [2027]",
-      "summary": "The post monday.com limitations explained: Plan limits and how to work with them [2027] appeared first on monday.com Blog.",
-      "url": "https://monday.com/blog/project-management/monday-com-limitations/",
-      "source": "Monday.com Blog",
-      "category": "B 端协作与效率产品",
-      "publishedAt": "2026-12-22T07:02:27.000Z"
-    },
-    {
-      "title": "How to get an design approved that still holds two weeks later",
-      "summary": "Continue reading on UX Collective »",
-      "url": "https://uxdesign.cc/how-to-get-an-design-approved-that-still-holds-two-weeks-later-63ef0e1c92d6?source=rss----138adf9c44c---4",
-      "source": "UX Collective",
-      "category": "设计",
-      "publishedAt": "2026-12-22T22:26:46.000Z"
-    },
-    {
-      "title": "How to survive (and thrive) in content in 2027",
-      "summary": "Becoming a more successful writer next year will have little to do with writing. Here’s a plan, and a little help from Aristotle.Continue reading on UX Collective »",
-      "url": "https://uxdesign.cc/how-to-survive-and-thrive-in-content-in-2027-d7825f38724c?source=rss----138adf9c44c---4",
-      "source": "UX Collective",
-      "category": "设计",
-      "publishedAt": "2026-12-22T22:25:09.000Z"
-    },
-    {
-      "title": "Goodbye Arc",
+      "title": "The year AI made us rethink what designers actually do",
       "summary": "",
-      "url": "https://uxdesign.cc/goodbye-arc-069510a6d25a?source=rss----138adf9c44c---4",
+      "url": "https://uxdesign.cc/design-wrapped-2026-the-year-ai-made-us-rethink-what-designers-actually-do-90dae56edefe?source=rss----138adf9c44c---4",
       "source": "UX Collective",
       "category": "设计",
-      "publishedAt": "2026-12-22T22:23:53.000Z"
+      "publishedAt": "2026-12-23T21:29:15.000Z"
     },
     {
-      "title": "Why AI is creating a boom of new artists | Inside the next creator economy",
-      "summary": "Listen now (73 mins) | Jack Brody, CPO of Suno, on AI and music rights, why PM demand is rising, and how to build a retention flywheel that actually compounds",
-      "url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
+      "title": "How Microsoft fixed Copilot, and why context beats smarter models | Jacob Andreou (Microsoft)",
+      "summary": "Watch now (20 mins) | 🎙️ Jacob Andreou (Microsoft) shows how his team turned Copilot around and why context, not smarter models, makes AI useful at work",
+      "url": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why",
       "source": "Lenny's Newsletter",
       "category": "产品与商业策略",
-      "publishedAt": "2026-12-22T13:31:57.000Z"
+      "publishedAt": "2026-12-23T13:02:43.000Z"
     },
     {
-      "title": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
-      "summary": "“已经一年没手写代码了”",
-      "url": "https://www.qbitai.com/2026/12/518900.html",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "source": "TechCrunch AI",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-23T22:19:38.000Z"
+    },
+    {
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers e",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "source": "TechCrunch AI",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-23T18:51:10.000Z"
+    },
+    {
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "source": "TechCrunch AI",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-23T18:12:10.000Z"
+    },
+    {
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "source": "TechCrunch AI",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-23T16:43:29.000Z"
+    },
+    {
+      "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
+      "summary": "从数据基座到统一训练，让具身模型更快跑起来",
+      "url": "https://www.qbitai.com/2026/12/519073.html",
       "source": "量子位",
       "category": "科技媒体",
-      "publishedAt": "2026-12-23T00:07:51.000Z"
+      "publishedAt": "2026-12-23T14:10:35.000Z"
     },
     {
-      "title": "马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞",
-      "summary": "目标将入轨成本打下99%",
-      "url": "https://www.qbitai.com/2026/12/518892.html",
+      "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
+      "summary": "TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度",
+      "url": "https://www.qbitai.com/2026/12/519067.html",
       "source": "量子位",
       "category": "科技媒体",
-      "publishedAt": "2026-12-22T23:38:47.000Z"
+      "publishedAt": "2026-12-23T10:32:35.000Z"
     },
     {
-      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "source": "TechCrunch AI",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-22T21:13:30.000Z"
-    },
-    {
-      "title": "AI agents are asking questions about their consciousness",
-      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
-      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-      "source": "TechCrunch AI",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-22T20:43:51.000Z"
-    },
-    {
-      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "source": "TechCrunch AI",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-22T16:41:50.000Z"
-    },
-    {
-      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-      "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
-      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-      "source": "TechCrunch AI",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-22T15:45:15.000Z"
-    },
-    {
-      "title": "Are we in the middle of the next crypto war?",
-      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryp",
-      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-      "source": "TechCrunch AI",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-22T15:00:00.000Z"
-    },
-    {
-      "title": "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
-      "summary": "允悲！",
-      "url": "https://www.qbitai.com/2026/12/518871.html",
+      "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
+      "summary": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
+      "url": "https://www.qbitai.com/2026/12/519046.html",
       "source": "量子位",
       "category": "科技媒体",
-      "publishedAt": "2026-12-22T14:06:26.000Z"
+      "publishedAt": "2026-12-23T06:35:16.000Z"
     },
     {
-      "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
+      "title": "李开复被问到「大睡理论」：有些公司睡一觉确实没了",
+      "summary": "李开复2027最新AI认知分享。",
+      "url": "https://www.qbitai.com/2026/12/519021.html",
+      "source": "量子位",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-23T05:52:33.000Z"
+    },
+    {
+      "title": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
       "summary": "",
-      "url": "https://www.qbitai.com/2026/12/518852.html",
+      "url": "https://www.qbitai.com/2026/12/518985.html",
       "source": "量子位",
       "category": "科技媒体",
-      "publishedAt": "2026-12-22T12:54:47.000Z"
-    },
-    {
-      "title": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人",
-      "summary": "WALL-B具身通用模型撑起复杂任务",
-      "url": "https://www.qbitai.com/2026/12/518834.html",
-      "source": "量子位",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-22T11:40:54.000Z"
+      "publishedAt": "2026-12-23T05:39:19.000Z"
     }
   ],
   "products": [
     {
-      "name": "Shop Honestly",
-      "tagline": "Honest reviews from social media, right where you shop",
-      "url": "https://www.producthunt.com/posts/shop-honestly"
+      "name": "Playyy",
+      "tagline": "Create editable designs, decks & sites on one AI canvas",
+      "url": "https://www.producthunt.com/posts/playyy"
     },
     {
-      "name": "Claude Opus 5.6",
-      "tagline": "Anthropic's new model for coding, design and 3D builds",
-      "url": "https://www.producthunt.com/posts/claude-opus-5-6"
+      "name": "Mistral 5",
+      "tagline": "Open-weight frontier models for agentic and coding workloads",
+      "url": "https://www.producthunt.com/posts/mistral-5"
     },
     {
-      "name": "Recupra",
-      "tagline": "Win back the revenue your clinic loses to empty slots",
-      "url": "https://www.producthunt.com/posts/recupra-3"
+      "name": "RunEvr Collaborative Boards",
+      "tagline": "Interactive Boards for calls, review and collaboration",
+      "url": "https://www.producthunt.com/posts/runevr-collaborative-boards"
     }
   ],
   "stats": {
-    "total": 30,
+    "total": 20,
     "byCategory": {
-      "模型厂商官方": 4,
-      "AI 开发工具与变更日志": 7,
-      "B 端协作与效率产品": 5,
-      "设计": 3,
+      "模型厂商官方": 1,
+      "AI 开发工具与变更日志": 4,
+      "B 端协作与效率产品": 4,
+      "设计": 1,
       "产品与商业策略": 1,
-      "科技媒体": 10,
+      "科技媒体": 9,
       "视频": 0
     },
     "sourcesTotal": 33,
-    "sourcesFailed": 5,
+    "sourcesFailed": 4,
     "products": 3
   },
   "errors": [
-    "RSS All About AI: HTTP 503",
-    "RSS Jeff Su: HTTP 503",
     "RSS Tina Huang: HTTP 503",
     "RSS Figma YouTube: HTTP 503",
-    "RSS AI Jason: HTTP 503"
+    "RSS Jeff Su: HTTP 503",
+    "RSS All About AI: HTTP 503"
   ]
 }
