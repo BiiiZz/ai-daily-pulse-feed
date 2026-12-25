@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T05:11:00.420Z",
+  "generatedAt": "2026-12-25T04:56:02.959Z",
   "lookbackHours": 24,
   "maxItemsPerSource": 5,
   "categories": [
@@ -13,202 +13,171 @@
   ],
   "news": [
     {
-      "title": "Transforming raw NMR spectra into precise molecular structures",
-      "summary": "General Science",
-      "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
-      "source": "Google Research",
-      "category": "模型厂商官方",
-      "publishedAt": "2026-12-23T15:21:10.000Z"
-    },
-    {
-      "title": "Vercel Drives are now accessible without a Sandbox",
-      "summary": "You can now read and write files in Vercel Drives without starting a sandbox.Access Files with the SDKUse the REST API, JavaScript and Python SDKs, or Vercel CLI to upload files before an agent runs, ",
-      "url": "https://vercel.com/changelog/vercel-drives-are-now-accessible-without-a-sandbox",
+      "title": "GLM 5.4 from Z.ai is now available on Vercel Token Pass",
+      "summary": "GLM 5.4 from Z.ai is now available on Vercel Token Pass. It runs as zai/glm-5.4, Z.ai's flagship coding and agentic model built on its Loop Transformer architecture.GLM 5.4 takes text and image input ",
+      "url": "https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass",
       "source": "Vercel",
       "category": "AI 开发工具与变更日志",
-      "publishedAt": "2026-12-23T20:52:00.000Z"
+      "publishedAt": "2026-12-24T19:00:00.000Z"
     },
     {
-      "title": "Reclaiming the Home-Field Advantage in Cyber Defense",
-      "summary": "For the first time in the history of cyber conflict, the unit economics of finding and fixing vulnerabilities are beginning to outpace the cost of exploiting them. In DARPA’s AI Cyber Challenge, auton",
-      "url": "https://replit.com/blog/reclaiming-home-field-advantage-cyber-defense",
-      "source": "Replit Blog",
-      "category": "AI 开发工具与变更日志",
-      "publishedAt": "2026-12-23T16:00:00.000Z"
-    },
-    {
-      "title": "MCP Observability now shows response sizes",
-      "summary": "You can now see how much data your Model Context Protocol (MCP) server returns to clients in MCP Observability.An agent reads every response your MCP server returns, so large responses use up its cont",
-      "url": "https://vercel.com/changelog/mcp-observability-now-shows-response-sizes",
+      "title": "Nitro v3 on Vercel",
+      "summary": "Nitro v3 is stable, and already in production at Vercel. Nitro is an open source server framework for APIs, web apps, and agents. v3 is a full rewrite built on standard Web APIs, with a smaller core a",
+      "url": "https://vercel.com/blog/nitro-v3-on-vercel",
       "source": "Vercel",
       "category": "AI 开发工具与变更日志",
-      "publishedAt": "2026-12-23T15:39:00.000Z"
+      "publishedAt": "2026-12-24T07:00:00.000Z"
     },
     {
-      "title": "How we built Vercel Racing Club",
-      "summary": "Vercel Racing Club (VRC) is a racing game you play in your browser. Pick a circuit, pick a rival, and race.The drivers you compete against are the unusual part. Instead of racing other human players, ",
-      "url": "https://vercel.com/blog/how-we-built-vercel-racing-club",
+      "title": "Building vgpu, a WebGPU library designed by and for agents",
+      "summary": "A shader can compile and run successfully while producing the wrong image. It might draw a gradient backwards or place a reflection a few degrees off, with no error message to help a coding agent find",
+      "url": "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents",
       "source": "Vercel",
       "category": "AI 开发工具与变更日志",
-      "publishedAt": "2026-12-23T14:47:31.424Z"
+      "publishedAt": "2026-12-24T07:00:00.000Z"
     },
     {
-      "title": "What is an automation Center of Excellence (CoE)? A practical guide [2027]",
-      "summary": "The post What is an automation Center of Excellence (CoE)? A practical guide [2027] appeared first on monday.com Blog.",
-      "url": "https://monday.com/blog/project-management/blog-automation-center-of-excellence/",
+      "title": "Monitor delivery health for Vercel Drains",
+      "summary": "Drains settings now show a live status for each drain based on its deliveries in the last 24 hours.In the dashboard, each drain now has its own details page, with the drain’s configuration, its recent",
+      "url": "https://vercel.com/changelog/monitor-delivery-health-for-vercel-drains",
+      "source": "Vercel",
+      "category": "AI 开发工具与变更日志",
+      "publishedAt": "2026-12-24T05:00:00.000Z"
+    },
+    {
+      "title": "How to get started with AI in HR: a practical 90-day plan for 2027",
+      "summary": "The post How to get started with AI in HR: a practical 90-day plan for 2027 appeared first on monday.com Blog.",
+      "url": "https://monday.com/blog/project-management/how-to-get-started-with-ai-in-hr/",
       "source": "Monday.com Blog",
       "category": "B 端协作与效率产品",
-      "publishedAt": "2026-12-23T14:40:17.000Z"
+      "publishedAt": "2026-12-24T07:35:56.000Z"
     },
     {
-      "title": "9 inspection management software platforms that close the loop in 2027",
-      "summary": "The post 9 inspection management software platforms that close the loop in 2027 appeared first on monday.com Blog.",
-      "url": "https://monday.com/blog/project-management/inspection-management-software-2/",
-      "source": "Monday.com Blog",
-      "category": "B 端协作与效率产品",
-      "publishedAt": "2026-12-23T08:01:10.000Z"
-    },
-    {
-      "title": "HR AI selection: where AI belongs in hiring and how to choose a platform in 2027",
-      "summary": "The post HR AI selection: where AI belongs in hiring and how to choose a platform in 2027 appeared first on monday.com Blog.",
-      "url": "https://monday.com/blog/project-management/hr-ai-selection/",
-      "source": "Monday.com Blog",
-      "category": "B 端协作与效率产品",
-      "publishedAt": "2026-12-23T05:19:11.000Z"
-    },
-    {
-      "title": "11 best subcontractor management software platforms for 2027",
-      "summary": "The post 11 best subcontractor management software platforms for 2027 appeared first on monday.com Blog.",
-      "url": "https://monday.com/blog/project-management/subcontractor-management-software-2/",
-      "source": "Monday.com Blog",
-      "category": "B 端协作与效率产品",
-      "publishedAt": "2026-12-23T05:12:35.000Z"
-    },
-    {
-      "title": "The year AI made us rethink what designers actually do",
+      "title": "From glossy buttons to Liquid Glass",
       "summary": "",
-      "url": "https://uxdesign.cc/design-wrapped-2026-the-year-ai-made-us-rethink-what-designers-actually-do-90dae56edefe?source=rss----138adf9c44c---4",
+      "url": "https://uxdesign.cc/from-glossy-buttons-to-liquid-glass-2ea4569e587d?source=rss----138adf9c44c---4",
       "source": "UX Collective",
       "category": "设计",
-      "publishedAt": "2026-12-23T21:29:15.000Z"
+      "publishedAt": "2026-12-25T00:34:56.000Z"
     },
     {
-      "title": "How Microsoft fixed Copilot, and why context beats smarter models | Jacob Andreou (Microsoft)",
-      "summary": "Watch now (20 mins) | 🎙️ Jacob Andreou (Microsoft) shows how his team turned Copilot around and why context, not smarter models, makes AI useful at work",
-      "url": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why",
-      "source": "Lenny's Newsletter",
-      "category": "产品与商业策略",
-      "publishedAt": "2026-12-23T13:02:43.000Z"
+      "title": "What happens when our tools start thinking with us?",
+      "summary": "On the things we think with, the conditions in which ideas emerge, and the kinds of creators we might become.Continue reading on UX Collective »",
+      "url": "https://uxdesign.cc/what-happens-when-our-tools-start-thinking-with-us-f18eefa17e6c?source=rss----138adf9c44c---4",
+      "source": "UX Collective",
+      "category": "设计",
+      "publishedAt": "2026-12-24T16:51:28.000Z"
     },
     {
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "source": "TechCrunch AI",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-23T22:19:38.000Z"
-    },
-    {
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers e",
-      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "source": "TechCrunch AI",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-23T18:51:10.000Z"
-    },
-    {
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "source": "TechCrunch AI",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-23T18:12:10.000Z"
-    },
-    {
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "source": "TechCrunch AI",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-23T16:43:29.000Z"
-    },
-    {
-      "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
-      "summary": "从数据基座到统一训练，让具身模型更快跑起来",
-      "url": "https://www.qbitai.com/2026/12/519073.html",
-      "source": "量子位",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-23T14:10:35.000Z"
-    },
-    {
-      "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
-      "summary": "TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度",
-      "url": "https://www.qbitai.com/2026/12/519067.html",
-      "source": "量子位",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-23T10:32:35.000Z"
-    },
-    {
-      "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
-      "summary": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
-      "url": "https://www.qbitai.com/2026/12/519046.html",
-      "source": "量子位",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-23T06:35:16.000Z"
-    },
-    {
-      "title": "李开复被问到「大睡理论」：有些公司睡一觉确实没了",
-      "summary": "李开复2027最新AI认知分享。",
-      "url": "https://www.qbitai.com/2026/12/519021.html",
-      "source": "量子位",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-23T05:52:33.000Z"
-    },
-    {
-      "title": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
+      "title": "Good enough for whom?",
       "summary": "",
-      "url": "https://www.qbitai.com/2026/12/518985.html",
+      "url": "https://uxdesign.cc/good-enough-for-whom-bdfeab70dd3a?source=rss----138adf9c44c---4",
+      "source": "UX Collective",
+      "category": "设计",
+      "publishedAt": "2026-12-24T10:01:50.000Z"
+    },
+    {
+      "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
+      "summary": "范式智能团队发布并开源端侧机器人规划模型 Phai-E1",
+      "url": "https://www.qbitai.com/2026/12/519396.html",
       "source": "量子位",
       "category": "科技媒体",
-      "publishedAt": "2026-12-23T05:39:19.000Z"
+      "publishedAt": "2026-12-25T03:44:33.000Z"
+    },
+    {
+      "title": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
+      "summary": "方言也没问题",
+      "url": "https://www.qbitai.com/2026/12/519374.html",
+      "source": "量子位",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-25T03:37:53.000Z"
+    },
+    {
+      "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
+      "summary": "17个Agent，自己把婚结了、娃养了",
+      "url": "https://www.qbitai.com/2026/12/519354.html",
+      "source": "量子位",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-25T01:13:15.000Z"
+    },
+    {
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "source": "TechCrunch AI",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-24T22:32:42.000Z"
+    },
+    {
+      "title": "Why tech made us feel insane this year",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "source": "TechCrunch AI",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-24T16:01:28.000Z"
+    },
+    {
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "source": "TechCrunch AI",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-24T15:00:00.000Z"
+    },
+    {
+      "title": "芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场",
+      "summary": "12月23日，海信举办以“致敬电影&游戏发烧友”为主题的2027年度新品发布会",
+      "url": "https://www.qbitai.com/2026/12/519330.html",
+      "source": "量子位",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-24T10:35:52.000Z"
+    },
+    {
+      "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
+      "summary": "亮出中国版“AI联合科学家”",
+      "url": "https://www.qbitai.com/2026/12/519324.html",
+      "source": "量子位",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-24T09:46:28.000Z"
     }
   ],
   "products": [
     {
-      "name": "Playyy",
-      "tagline": "Create editable designs, decks & sites on one AI canvas",
-      "url": "https://www.producthunt.com/posts/playyy"
+      "name": "21st",
+      "tagline": "Teach your coding agent your design taste",
+      "url": "https://www.producthunt.com/posts/21st"
     },
     {
-      "name": "Mistral 5",
-      "tagline": "Open-weight frontier models for agentic and coding workloads",
-      "url": "https://www.producthunt.com/posts/mistral-5"
+      "name": "git.gp",
+      "tagline": "Turn your GitHub commits into a racing game",
+      "url": "https://www.producthunt.com/posts/git-gp"
     },
     {
-      "name": "RunEvr Collaborative Boards",
-      "tagline": "Interactive Boards for calls, review and collaboration",
-      "url": "https://www.producthunt.com/posts/runevr-collaborative-boards"
+      "name": "Skylight",
+      "tagline": "The best open source dynamic island for Windows, Mac & Linux",
+      "url": "https://www.producthunt.com/posts/skylight-5"
     }
   ],
   "stats": {
-    "total": 20,
+    "total": 16,
     "byCategory": {
-      "模型厂商官方": 1,
+      "模型厂商官方": 0,
       "AI 开发工具与变更日志": 4,
-      "B 端协作与效率产品": 4,
-      "设计": 1,
-      "产品与商业策略": 1,
-      "科技媒体": 9,
+      "B 端协作与效率产品": 1,
+      "设计": 3,
+      "产品与商业策略": 0,
+      "科技媒体": 8,
       "视频": 0
     },
     "sourcesTotal": 33,
-    "sourcesFailed": 4,
+    "sourcesFailed": 5,
     "products": 3
   },
   "errors": [
     "RSS Tina Huang: HTTP 503",
+    "RSS AI Jason: HTTP 503",
     "RSS Figma YouTube: HTTP 503",
-    "RSS Jeff Su: HTTP 503",
-    "RSS All About AI: HTTP 503"
+    "RSS All About AI: HTTP 503",
+    "RSS Jeff Su: HTTP 503"
   ]
 }
