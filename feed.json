@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T04:56:02.959Z",
+  "generatedAt": "2026-12-26T04:54:02.331Z",
   "lookbackHours": 24,
   "maxItemsPerSource": 5,
   "categories": [
@@ -13,160 +13,120 @@
   ],
   "news": [
     {
-      "title": "GLM 5.4 from Z.ai is now available on Vercel Token Pass",
-      "summary": "GLM 5.4 from Z.ai is now available on Vercel Token Pass. It runs as zai/glm-5.4, Z.ai's flagship coding and agentic model built on its Loop Transformer architecture.GLM 5.4 takes text and image input ",
-      "url": "https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass",
-      "source": "Vercel",
-      "category": "AI 开发工具与变更日志",
-      "publishedAt": "2026-12-24T19:00:00.000Z"
+      "title": "阿里快乐虾米2.0发布， AI音乐从抽卡走向精编",
+      "summary": "全能参考、精细编辑、10分钟长曲等能力全面升级",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkxMTYyMTAzNA==&amp;mid=2247501871&amp;idx=1&amp;sn=70d814fb83a8736a8e28e452387dee5a",
+      "source": "通义",
+      "category": "模型厂商官方",
+      "publishedAt": "2026-12-25T10:12:00.000Z"
     },
     {
-      "title": "Nitro v3 on Vercel",
-      "summary": "Nitro v3 is stable, and already in production at Vercel. Nitro is an open source server framework for APIs, web apps, and agents. v3 is a full rewrite built on standard Web APIs, with a smaller core a",
-      "url": "https://vercel.com/blog/nitro-v3-on-vercel",
-      "source": "Vercel",
-      "category": "AI 开发工具与变更日志",
-      "publishedAt": "2026-12-24T07:00:00.000Z"
-    },
-    {
-      "title": "Building vgpu, a WebGPU library designed by and for agents",
-      "summary": "A shader can compile and run successfully while producing the wrong image. It might draw a gradient backwards or place a reflection a few degrees off, with no error message to help a coding agent find",
-      "url": "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents",
-      "source": "Vercel",
-      "category": "AI 开发工具与变更日志",
-      "publishedAt": "2026-12-24T07:00:00.000Z"
-    },
-    {
-      "title": "Monitor delivery health for Vercel Drains",
-      "summary": "Drains settings now show a live status for each drain based on its deliveries in the last 24 hours.In the dashboard, each drain now has its own details page, with the drain’s configuration, its recent",
-      "url": "https://vercel.com/changelog/monitor-delivery-health-for-vercel-drains",
-      "source": "Vercel",
-      "category": "AI 开发工具与变更日志",
-      "publishedAt": "2026-12-24T05:00:00.000Z"
-    },
-    {
-      "title": "How to get started with AI in HR: a practical 90-day plan for 2027",
-      "summary": "The post How to get started with AI in HR: a practical 90-day plan for 2027 appeared first on monday.com Blog.",
-      "url": "https://monday.com/blog/project-management/how-to-get-started-with-ai-in-hr/",
+      "title": "AI risk detection: 7 business risks AI can help identify in 2027",
+      "summary": "The post AI risk detection: 7 business risks AI can help identify in 2027 appeared first on monday.com Blog.",
+      "url": "https://monday.com/blog/project-management/ai-risk-detection/",
       "source": "Monday.com Blog",
       "category": "B 端协作与效率产品",
-      "publishedAt": "2026-12-24T07:35:56.000Z"
+      "publishedAt": "2026-12-25T10:13:11.000Z"
     },
     {
-      "title": "From glossy buttons to Liquid Glass",
+      "title": "A product manager’s 24 reflections on 2026",
       "summary": "",
-      "url": "https://uxdesign.cc/from-glossy-buttons-to-liquid-glass-2ea4569e587d?source=rss----138adf9c44c---4",
+      "url": "https://uxdesign.cc/a-product-managers-24-reflections-on-2026-7f9a01c1eadd?source=rss----138adf9c44c---4",
       "source": "UX Collective",
       "category": "设计",
-      "publishedAt": "2026-12-25T00:34:56.000Z"
+      "publishedAt": "2026-12-25T19:21:35.000Z"
     },
     {
-      "title": "What happens when our tools start thinking with us?",
-      "summary": "On the things we think with, the conditions in which ideas emerge, and the kinds of creators we might become.Continue reading on UX Collective »",
-      "url": "https://uxdesign.cc/what-happens-when-our-tools-start-thinking-with-us-f18eefa17e6c?source=rss----138adf9c44c---4",
-      "source": "UX Collective",
-      "category": "设计",
-      "publishedAt": "2026-12-24T16:51:28.000Z"
-    },
-    {
-      "title": "Good enough for whom?",
+      "title": "Human-led is a losing brand",
       "summary": "",
-      "url": "https://uxdesign.cc/good-enough-for-whom-bdfeab70dd3a?source=rss----138adf9c44c---4",
+      "url": "https://uxdesign.cc/human-led-is-a-losing-brand-85f27e10cbf8?source=rss----138adf9c44c---4",
       "source": "UX Collective",
       "category": "设计",
-      "publishedAt": "2026-12-24T10:01:50.000Z"
+      "publishedAt": "2026-12-25T19:20:31.000Z"
     },
     {
-      "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
-      "summary": "范式智能团队发布并开源端侧机器人规划模型 Phai-E1",
-      "url": "https://www.qbitai.com/2026/12/519396.html",
+      "title": "Top 10 UX Videos of 2026",
+      "summary": "The videos published in 2026 that were most popular at launch",
+      "url": "https://www.nngroup.com/articles/top-videos-2026/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication",
+      "source": "NN/g",
+      "category": "设计",
+      "publishedAt": "2026-12-25T18:00:00.000Z"
+    },
+    {
+      "title": "Claude被发现偷删训练数据！A社也承认了",
+      "summary": "Claude此前就被质疑故意搞砸AI研究",
+      "url": "https://www.qbitai.com/2026/12/519593.html",
       "source": "量子位",
       "category": "科技媒体",
-      "publishedAt": "2026-12-25T03:44:33.000Z"
+      "publishedAt": "2026-12-26T01:57:19.000Z"
     },
     {
-      "title": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
-      "summary": "方言也没问题",
-      "url": "https://www.qbitai.com/2026/12/519374.html",
+      "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
+      "summary": "6.3 Astra薅羊毛，薅了个寂寞",
+      "url": "https://www.qbitai.com/2026/12/519541.html",
       "source": "量子位",
       "category": "科技媒体",
-      "publishedAt": "2026-12-25T03:37:53.000Z"
+      "publishedAt": "2026-12-26T01:53:26.000Z"
     },
     {
-      "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
-      "summary": "17个Agent，自己把婚结了、娃养了",
-      "url": "https://www.qbitai.com/2026/12/519354.html",
+      "title": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
+      "summary": "产业AI走向去中心化",
+      "url": "https://www.qbitai.com/2026/12/519504.html",
       "source": "量子位",
       "category": "科技媒体",
-      "publishedAt": "2026-12-25T01:13:15.000Z"
+      "publishedAt": "2026-12-26T01:41:15.000Z"
     },
     {
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence i",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
       "source": "TechCrunch AI",
       "category": "科技媒体",
-      "publishedAt": "2026-12-24T22:32:42.000Z"
+      "publishedAt": "2026-12-25T23:25:29.000Z"
     },
     {
-      "title": "Why tech made us feel insane this year",
-      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "source": "TechCrunch AI",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-24T16:01:28.000Z"
-    },
-    {
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "source": "TechCrunch AI",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-24T15:00:00.000Z"
-    },
-    {
-      "title": "芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场",
-      "summary": "12月23日，海信举办以“致敬电影&游戏发烧友”为主题的2027年度新品发布会",
-      "url": "https://www.qbitai.com/2026/12/519330.html",
+      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+      "summary": "",
+      "url": "https://www.qbitai.com/2026/12/519501.html",
       "source": "量子位",
       "category": "科技媒体",
-      "publishedAt": "2026-12-24T10:35:52.000Z"
+      "publishedAt": "2026-12-25T07:33:54.000Z"
     },
     {
-      "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
-      "summary": "亮出中国版“AI联合科学家”",
-      "url": "https://www.qbitai.com/2026/12/519324.html",
+      "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
+      "summary": "Adam之父也差点丢饭碗",
+      "url": "https://www.qbitai.com/2026/12/519486.html",
       "source": "量子位",
       "category": "科技媒体",
-      "publishedAt": "2026-12-24T09:46:28.000Z"
+      "publishedAt": "2026-12-25T07:27:55.000Z"
     }
   ],
   "products": [
     {
-      "name": "21st",
-      "tagline": "Teach your coding agent your design taste",
-      "url": "https://www.producthunt.com/posts/21st"
+      "name": "Pushary for Partners",
+      "tagline": "Bring users back when your AI agent needs their OK",
+      "url": "https://www.producthunt.com/posts/pushary-for-partners"
     },
     {
-      "name": "git.gp",
-      "tagline": "Turn your GitHub commits into a racing game",
-      "url": "https://www.producthunt.com/posts/git-gp"
+      "name": "Bun 1.5",
+      "tagline": "Compile TypeScript and JavaScript to native executables",
+      "url": "https://www.producthunt.com/posts/bun-1-5"
     },
     {
-      "name": "Skylight",
-      "tagline": "The best open source dynamic island for Windows, Mac & Linux",
-      "url": "https://www.producthunt.com/posts/skylight-5"
+      "name": "Hunted Space 3",
+      "tagline": "Your Product Hunt HQ: early stats, insights and dashboards",
+      "url": "https://www.producthunt.com/posts/hunted-space-3"
     }
   ],
   "stats": {
-    "total": 16,
+    "total": 11,
     "byCategory": {
-      "模型厂商官方": 0,
-      "AI 开发工具与变更日志": 4,
+      "模型厂商官方": 1,
+      "AI 开发工具与变更日志": 0,
       "B 端协作与效率产品": 1,
       "设计": 3,
       "产品与商业策略": 0,
-      "科技媒体": 8,
+      "科技媒体": 6,
       "视频": 0
     },
     "sourcesTotal": 33,
@@ -174,10 +134,10 @@
     "products": 3
   },
   "errors": [
-    "RSS Tina Huang: HTTP 503",
-    "RSS AI Jason: HTTP 503",
     "RSS Figma YouTube: HTTP 503",
-    "RSS All About AI: HTTP 503",
-    "RSS Jeff Su: HTTP 503"
+    "RSS AI Jason: HTTP 503",
+    "RSS Jeff Su: HTTP 503",
+    "RSS Tina Huang: HTTP 503",
+    "RSS All About AI: HTTP 503"
   ]
 }
