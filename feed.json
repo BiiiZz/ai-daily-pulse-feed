@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T04:54:02.331Z",
+  "generatedAt": "2026-12-27T04:41:56.906Z",
   "lookbackHours": 24,
   "maxItemsPerSource": 5,
   "categories": [
@@ -13,120 +13,96 @@
   ],
   "news": [
     {
-      "title": "阿里快乐虾米2.0发布， AI音乐从抽卡走向精编",
-      "summary": "全能参考、精细编辑、10分钟长曲等能力全面升级",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkxMTYyMTAzNA==&amp;mid=2247501871&amp;idx=1&amp;sn=70d814fb83a8736a8e28e452387dee5a",
-      "source": "通义",
-      "category": "模型厂商官方",
-      "publishedAt": "2026-12-25T10:12:00.000Z"
+      "title": "Auto Routing is now available on AI Gateway",
+      "summary": "Auto Routing is now available in public beta on AI Gateway. Auto Routing routes across a curated, benchmark-scored model lineup that updates as labs ship, preserves warm prompt caches to avoid cache-m",
+      "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+      "source": "Vercel",
+      "category": "AI 开发工具与变更日志",
+      "publishedAt": "2026-12-26T23:44:00.000Z"
     },
     {
-      "title": "AI risk detection: 7 business risks AI can help identify in 2027",
-      "summary": "The post AI risk detection: 7 business risks AI can help identify in 2027 appeared first on monday.com Blog.",
-      "url": "https://monday.com/blog/project-management/ai-risk-detection/",
+      "title": "9 best contractor software platforms for small businesses [2027]",
+      "summary": "The post 9 best contractor software platforms for small businesses [2027] appeared first on monday.com Blog.",
+      "url": "https://monday.com/blog/project-management/contractor-software-for-small-business/",
       "source": "Monday.com Blog",
       "category": "B 端协作与效率产品",
-      "publishedAt": "2026-12-25T10:13:11.000Z"
+      "publishedAt": "2026-12-26T06:29:48.000Z"
     },
     {
-      "title": "A product manager’s 24 reflections on 2026",
-      "summary": "",
-      "url": "https://uxdesign.cc/a-product-managers-24-reflections-on-2026-7f9a01c1eadd?source=rss----138adf9c44c---4",
-      "source": "UX Collective",
-      "category": "设计",
-      "publishedAt": "2026-12-25T19:21:35.000Z"
+      "title": "Enterprise workflow automation: How people and AI agents work together in 2027",
+      "summary": "The post Enterprise workflow automation: How people and AI agents work together in 2027 appeared first on monday.com Blog.",
+      "url": "https://monday.com/blog/project-management/enterprise-workflow-automation/",
+      "source": "Monday.com Blog",
+      "category": "B 端协作与效率产品",
+      "publishedAt": "2026-12-26T05:48:36.000Z"
     },
     {
-      "title": "Human-led is a losing brand",
-      "summary": "",
-      "url": "https://uxdesign.cc/human-led-is-a-losing-brand-85f27e10cbf8?source=rss----138adf9c44c---4",
-      "source": "UX Collective",
-      "category": "设计",
-      "publishedAt": "2026-12-25T19:20:31.000Z"
-    },
-    {
-      "title": "Top 10 UX Videos of 2026",
-      "summary": "The videos published in 2026 that were most popular at launch",
-      "url": "https://www.nngroup.com/articles/top-videos-2026/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication",
-      "source": "NN/g",
-      "category": "设计",
-      "publishedAt": "2026-12-25T18:00:00.000Z"
-    },
-    {
-      "title": "Claude被发现偷删训练数据！A社也承认了",
-      "summary": "Claude此前就被质疑故意搞砸AI研究",
-      "url": "https://www.qbitai.com/2026/12/519593.html",
-      "source": "量子位",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-26T01:57:19.000Z"
-    },
-    {
-      "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
-      "summary": "6.3 Astra薅羊毛，薅了个寂寞",
-      "url": "https://www.qbitai.com/2026/12/519541.html",
-      "source": "量子位",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-26T01:53:26.000Z"
-    },
-    {
-      "title": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
-      "summary": "产业AI走向去中心化",
-      "url": "https://www.qbitai.com/2026/12/519504.html",
-      "source": "量子位",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-26T01:41:15.000Z"
-    },
-    {
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence i",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto e",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
       "source": "TechCrunch AI",
       "category": "科技媒体",
-      "publishedAt": "2026-12-25T23:25:29.000Z"
+      "publishedAt": "2026-12-26T21:30:32.000Z"
     },
     {
-      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
-      "summary": "",
-      "url": "https://www.qbitai.com/2026/12/519501.html",
-      "source": "量子位",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "source": "TechCrunch AI",
       "category": "科技媒体",
-      "publishedAt": "2026-12-25T07:33:54.000Z"
+      "publishedAt": "2026-12-26T18:25:12.000Z"
     },
     {
-      "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
-      "summary": "Adam之父也差点丢饭碗",
-      "url": "https://www.qbitai.com/2026/12/519486.html",
+      "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
+      "summary": "从精准归因到能力演进",
+      "url": "https://www.qbitai.com/2026/12/519664.html",
       "source": "量子位",
       "category": "科技媒体",
-      "publishedAt": "2026-12-25T07:27:55.000Z"
+      "publishedAt": "2026-12-26T06:31:51.000Z"
+    },
+    {
+      "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
+      "summary": "探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。",
+      "url": "https://www.qbitai.com/2026/12/519644.html",
+      "source": "量子位",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-26T06:25:13.000Z"
+    },
+    {
+      "title": "千次才5元！DeepSeek开放图片搜索API",
+      "summary": "支持以文搜图、以图搜图及局部区域搜索。",
+      "url": "https://www.qbitai.com/2026/12/519626.html",
+      "source": "量子位",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-26T06:14:29.000Z"
     }
   ],
   "products": [
     {
-      "name": "Pushary for Partners",
-      "tagline": "Bring users back when your AI agent needs their OK",
-      "url": "https://www.producthunt.com/posts/pushary-for-partners"
+      "name": "Google Flow Agent",
+      "tagline": "Make a 60-second video with voice and music in one chat",
+      "url": "https://www.producthunt.com/posts/google-flow-agent"
     },
     {
-      "name": "Bun 1.5",
-      "tagline": "Compile TypeScript and JavaScript to native executables",
-      "url": "https://www.producthunt.com/posts/bun-1-5"
+      "name": "Second Brain for AI 4.2",
+      "tagline": "One open-source memory for Claude, ChatGPT and Cursor",
+      "url": "https://www.producthunt.com/posts/second-brain-for-ai-4-2"
     },
     {
-      "name": "Hunted Space 3",
-      "tagline": "Your Product Hunt HQ: early stats, insights and dashboards",
-      "url": "https://www.producthunt.com/posts/hunted-space-3"
+      "name": "GPT-6.2 Cyber",
+      "tagline": "OpenAI's security model for exploits, patches and binaries",
+      "url": "https://www.producthunt.com/posts/gpt-6-2-cyber"
     }
   ],
   "stats": {
-    "total": 11,
+    "total": 8,
     "byCategory": {
-      "模型厂商官方": 1,
-      "AI 开发工具与变更日志": 0,
-      "B 端协作与效率产品": 1,
-      "设计": 3,
+      "模型厂商官方": 0,
+      "AI 开发工具与变更日志": 1,
+      "B 端协作与效率产品": 2,
+      "设计": 0,
       "产品与商业策略": 0,
-      "科技媒体": 6,
+      "科技媒体": 5,
       "视频": 0
     },
     "sourcesTotal": 33,
@@ -135,9 +111,9 @@
   },
   "errors": [
     "RSS Figma YouTube: HTTP 503",
-    "RSS AI Jason: HTTP 503",
     "RSS Jeff Su: HTTP 503",
-    "RSS Tina Huang: HTTP 503",
-    "RSS All About AI: HTTP 503"
+    "RSS AI Jason: HTTP 503",
+    "RSS All About AI: HTTP 503",
+    "RSS Tina Huang: HTTP 503"
   ]
 }
