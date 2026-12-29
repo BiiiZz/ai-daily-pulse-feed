@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T05:06:02.092Z",
+  "generatedAt": "2026-12-29T06:12:58.385Z",
   "lookbackHours": 24,
   "maxItemsPerSource": 5,
   "categories": [
@@ -13,98 +13,155 @@
   ],
   "news": [
     {
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "summary": "",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "source": "Google DeepMind",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "source": "Google AI Blog",
       "category": "模型厂商官方",
-      "publishedAt": "2026-12-27T14:50:31.000Z"
+      "publishedAt": "2026-12-28T16:00:00.000Z"
     },
     {
-      "title": "AI in construction: Use cases, benefits, and how to get started in 2027",
-      "summary": "The post AI in construction: Use cases, benefits, and how to get started in 2027 appeared first on monday.com Blog.",
-      "url": "https://monday.com/blog/project-management/ai-in-construction/",
-      "source": "Monday.com Blog",
-      "category": "B 端协作与效率产品",
-      "publishedAt": "2026-12-27T10:30:53.000Z"
-    },
-    {
-      "title": "Teams notetaker setup: How to connect Microsoft Teams with monday AI Notetaker",
-      "summary": "The post Teams notetaker setup: How to connect Microsoft Teams with monday AI Notetaker appeared first on monday.com Blog.",
-      "url": "https://monday.com/blog/ai-agents/teams-notetaker-setup/",
-      "source": "Monday.com Blog",
-      "category": "B 端协作与效率产品",
-      "publishedAt": "2026-12-27T05:07:07.000Z"
-    },
-    {
-      "title": "The danger of delegating UX research synthesis to AI",
+      "title": "Hypa 发布： 拓展物理世界智能体",
       "summary": "",
-      "url": "https://uxdesign.cc/the-danger-of-delegating-ux-research-synthesis-to-ai-d743f4f0b51e?source=rss----138adf9c44c---4",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkwODU2OTQyNQ==&amp;mid=2247499502&amp;idx=1&amp;sn=5dfa8307511b786ef8de93a3451bacbe",
+      "source": "腾讯混元",
+      "category": "模型厂商官方",
+      "publishedAt": "2026-12-28T14:19:00.000Z"
+    },
+    {
+      "title": "monday Zoom notetaker: an AI Notetaker built for Zoom in 2027",
+      "summary": "The post monday Zoom notetaker: an AI Notetaker built for Zoom in 2027 appeared first on monday.com Blog.",
+      "url": "https://monday.com/blog/ai-agents/monday-zoom-notetaker/",
+      "source": "Monday.com Blog",
+      "category": "B 端协作与效率产品",
+      "publishedAt": "2026-12-28T14:36:34.000Z"
+    },
+    {
+      "title": "My favorite design in the Japanese New Year",
+      "summary": "On not asking “Why?” five timesContinue reading on UX Collective »",
+      "url": "https://uxdesign.cc/my-favorite-design-in-the-japanese-new-year-07920fe20150?source=rss----138adf9c44c---4",
       "source": "UX Collective",
       "category": "设计",
-      "publishedAt": "2026-12-27T14:03:39.000Z"
+      "publishedAt": "2026-12-28T10:23:59.000Z"
     },
     {
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-      "source": "TechCrunch AI",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-27T22:15:00.000Z"
+      "title": "🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook",
+      "summary": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
+      "url": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on",
+      "source": "Lenny's Newsletter",
+      "category": "产品与商业策略",
+      "publishedAt": "2026-12-28T16:01:03.000Z"
     },
     {
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "source": "TechCrunch AI",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-27T19:32:22.000Z"
+      "title": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams",
+      "summary": "Watch now (27 mins) | 🎙️ Loom’s Zach Waugh and Rick Messer show how they rebuilt the Loom Mac app from scratch with AI in six weeks",
+      "url": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
+      "source": "Lenny's Newsletter",
+      "category": "产品与商业策略",
+      "publishedAt": "2026-12-28T13:02:52.000Z"
     },
     {
-      "title": "Asia-Pacific ends 2026 on high cyber alert",
-      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
-      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "title": "用iPhone直接开发App，OpenAI新功能把Mac省了",
+      "summary": "OpenAI又把编程门槛打下来了！",
+      "url": "https://www.qbitai.com/2026/12/520014.html",
+      "source": "量子位",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-29T04:56:02.000Z"
+    },
+    {
+      "title": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！",
+      "summary": "教机器人新本领，只需三步",
+      "url": "https://www.qbitai.com/2026/12/519999.html",
+      "source": "量子位",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-29T03:17:30.000Z"
+    },
+    {
+      "title": "DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代",
+      "summary": "“Agent一天，地上一年”",
+      "url": "https://www.qbitai.com/2026/12/519988.html",
+      "source": "量子位",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-29T02:51:21.000Z"
+    },
+    {
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
       "source": "TechCrunch AI",
       "category": "科技媒体",
-      "publishedAt": "2026-12-27T17:00:00.000Z"
+      "publishedAt": "2026-12-28T22:30:28.000Z"
+    },
+    {
+      "title": "Can a word-guessing game keep AI under control?",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "source": "TechCrunch AI",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-28T21:27:00.000Z"
+    },
+    {
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "source": "TechCrunch AI",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-28T20:33:01.000Z"
+    },
+    {
+      "title": "刚刚，中国第一家年销百万的新势力诞生了",
+      "summary": "在慢行业里做确定的事",
+      "url": "https://www.qbitai.com/2026/12/519965.html",
+      "source": "量子位",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-28T11:49:55.000Z"
+    },
+    {
+      "title": "国产算力筑基低空经济：太初元碁助力三大低空技术成果在深发布",
+      "summary": "",
+      "url": "https://www.qbitai.com/2026/12/519961.html",
+      "source": "量子位",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-28T09:56:53.000Z"
     }
   ],
   "products": [
     {
-      "name": "Product Hunt Wrapped 2026",
-      "tagline": "Your year as a maker on Product Hunt, as a story",
-      "url": "https://www.producthunt.com/posts/product-hunt-wrapped-2026"
+      "name": "AI Engineering from Scratch",
+      "tagline": "From neural nets to production AI in 542 free lessons",
+      "url": "https://www.producthunt.com/posts/ai-engineering-from-scratch"
     },
     {
-      "name": "T3 Code v0.1.18",
-      "tagline": "Run all your coding agents from one open source app",
-      "url": "https://www.producthunt.com/posts/t3-code-v0-1-18"
+      "name": "Conjuro",
+      "tagline": "Client calls to tasks to invoices, nothing goes unbilled",
+      "url": "https://www.producthunt.com/posts/conjuro-3"
     },
     {
-      "name": "Blood Browser",
-      "tagline": "A 26 MB headless browser written from scratch in Blood",
-      "url": "https://www.producthunt.com/posts/blood-browser"
+      "name": "AIWriteBook",
+      "tagline": "Write, edit, format and distribute books in your voice",
+      "url": "https://www.producthunt.com/posts/aiwritebook"
     }
   ],
   "stats": {
-    "total": 7,
+    "total": 14,
     "byCategory": {
-      "模型厂商官方": 1,
+      "模型厂商官方": 2,
       "AI 开发工具与变更日志": 0,
-      "B 端协作与效率产品": 2,
+      "B 端协作与效率产品": 1,
       "设计": 1,
-      "产品与商业策略": 0,
-      "科技媒体": 3,
+      "产品与商业策略": 2,
+      "科技媒体": 8,
       "视频": 0
     },
     "sourcesTotal": 33,
-    "sourcesFailed": 4,
+    "sourcesFailed": 5,
     "products": 3
   },
   "errors": [
-    "RSS Tina Huang: HTTP 503",
     "RSS Figma YouTube: HTTP 503",
-    "RSS AI Jason: HTTP 503",
-    "RSS Jeff Su: HTTP 503"
+    "RSS All About AI: HTTP 503",
+    "RSS Jeff Su: HTTP 503",
+    "RSS Tina Huang: HTTP 503",
+    "RSS AI Jason: HTTP 503"
   ]
 }
