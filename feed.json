@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T05:19:01.531Z",
+  "generatedAt": "2026-12-31T05:21:22.915Z",
   "lookbackHours": 24,
   "maxItemsPerSource": 5,
   "categories": [
@@ -13,139 +13,114 @@
   ],
   "news": [
     {
-      "title": "60 of our biggest announcements in 2026",
-      "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
-      "source": "Google AI Blog",
+      "title": "API 上新！Qwen-Image-3.5：生图编辑一体化，百轮操作稳如初",
+      "summary": "欢迎来千问AI平台调用Qwen-Image-3.5",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkxMTYyMTAzNA==&amp;mid=2247501936&amp;idx=1&amp;sn=d1d12bd72fdeb3431ae9cc6ed54c6180",
+      "source": "通义",
       "category": "模型厂商官方",
-      "publishedAt": "2026-12-29T15:00:00.000Z"
+      "publishedAt": "2026-12-30T08:46:00.000Z"
     },
     {
-      "title": "The latest AI news we announced in December 2026",
-      "summary": "Here are Google’s latest AI updates from December 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
-      "source": "Google AI Blog",
-      "category": "模型厂商官方",
-      "publishedAt": "2026-12-29T15:00:00.000Z"
+      "title": "Kimi K3.2 Flash now available on Audited ZDR in AI Gateway",
+      "summary": "Kimi K3.2 Flash from Moonshot AI is now available on AI Gateway's Audited ZDR tier.Teams with Audited ZDR enabled can call moonshotai/kimi-k3.2-flash in both Standard and Strict modes, and requests wi",
+      "url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway",
+      "source": "Vercel",
+      "category": "AI 开发工具与变更日志",
+      "publishedAt": "2026-12-30T23:23:00.000Z"
     },
     {
-      "title": "AI construction scheduling explained for operations leaders [2027 guide]",
-      "summary": "The post AI construction scheduling explained for operations leaders [2027 guide] appeared first on monday.com Blog.",
-      "url": "https://monday.com/blog/project-management/ai-construction-scheduling/",
+      "title": "Subcontractor management: 6 stages, KPIs, and software [2027]",
+      "summary": "The post Subcontractor management: 6 stages, KPIs, and software [2027] appeared first on monday.com Blog.",
+      "url": "https://monday.com/blog/project-management/subcontractor-management/",
       "source": "Monday.com Blog",
       "category": "B 端协作与效率产品",
-      "publishedAt": "2026-12-29T14:16:15.000Z"
+      "publishedAt": "2026-12-31T03:43:41.000Z"
     },
     {
-      "title": "One of your most valuable design skills is explaining what you rejected",
-      "summary": "What feels like second nature to you is what your team needs to hearContinue reading on UX Collective »",
-      "url": "https://uxdesign.cc/one-of-your-most-valuable-design-skills-is-explaining-what-you-rejected-40fc0798c884?source=rss----138adf9c44c---4",
-      "source": "UX Collective",
-      "category": "设计",
-      "publishedAt": "2026-12-29T20:13:54.000Z"
-    },
-    {
-      "title": "Decoding the future: The evolution of human experience",
+      "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
       "summary": "",
-      "url": "https://uxdesign.cc/decoding-the-future-the-evolution-of-human-experience-8f37310356b5?source=rss----138adf9c44c---4",
-      "source": "UX Collective",
-      "category": "设计",
-      "publishedAt": "2026-12-29T10:29:05.000Z"
-    },
-    {
-      "title": "I wrote my own AI syllabus. Here’s what the second half taught me.",
-      "summary": "",
-      "url": "https://uxdesign.cc/i-wrote-my-own-ai-syllabus-heres-what-the-second-half-taught-me-a07173be3b2d?source=rss----138adf9c44c---4",
-      "source": "UX Collective",
-      "category": "设计",
-      "publishedAt": "2026-12-29T10:28:35.000Z"
-    },
-    {
-      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
-      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-      "source": "TechCrunch AI",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-30T00:02:26.000Z"
-    },
-    {
-      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-      "source": "TechCrunch AI",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-29T23:23:56.000Z"
-    },
-    {
-      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
-      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-      "source": "TechCrunch AI",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-29T20:15:00.000Z"
-    },
-    {
-      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
-      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-      "source": "TechCrunch AI",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-29T16:05:00.000Z"
-    },
-    {
-      "title": "AI will get cheaper to use, and pricier to build, in 2027",
-      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place",
-      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-      "source": "TechCrunch AI",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-29T15:45:00.000Z"
-    },
-    {
-      "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
-      "summary": "国产算力快速适配",
-      "url": "https://www.qbitai.com/2026/12/520025.html",
+      "url": "https://www.qbitai.com/2026/12/520277.html",
       "source": "量子位",
       "category": "科技媒体",
-      "publishedAt": "2026-12-29T06:47:36.000Z"
+      "publishedAt": "2026-12-31T03:41:23.000Z"
+    },
+    {
+      "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
+      "summary": "让前沿模型真正服务于生产",
+      "url": "https://www.qbitai.com/2026/12/520260.html",
+      "source": "量子位",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-31T03:16:53.000Z"
+    },
+    {
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "source": "TechCrunch AI",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-30T15:27:00.000Z"
+    },
+    {
+      "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
+      "summary": "鸡蛋大小，5毫米精度，30米测距不衰减",
+      "url": "https://www.qbitai.com/2026/12/520243.html",
+      "source": "量子位",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-30T13:32:06.000Z"
+    },
+    {
+      "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
+      "summary": "10余款新品齐发，开发者突破100万",
+      "url": "https://www.qbitai.com/2026/12/520127.html",
+      "source": "量子位",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-30T11:51:56.000Z"
+    },
+    {
+      "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
+      "summary": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式",
+      "url": "https://www.qbitai.com/2026/12/520116.html",
+      "source": "量子位",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-30T10:13:28.000Z"
     }
   ],
   "products": [
     {
-      "name": "Claude Saved Logins",
-      "tagline": "Let Claude sign in to websites and keep working for you",
-      "url": "https://www.producthunt.com/posts/claude-saved-logins-2"
+      "name": "Dingbat",
+      "tagline": "A free Mac widget that tells you which app just dinged",
+      "url": "https://www.producthunt.com/posts/dingbat"
     },
     {
-      "name": "Mito Upload Your Existing Labs",
-      "tagline": "Upload your last labs, get a cheaper retest plan",
-      "url": "https://www.producthunt.com/posts/mito-upload-your-existing-labs"
+      "name": "Wislet",
+      "tagline": "Your weather as a small living 3D island",
+      "url": "https://www.producthunt.com/posts/wislet"
     },
     {
-      "name": "Cloudy",
-      "tagline": "Only 567 KB – Cloudflare Workers in your Mac menu bar",
-      "url": "https://www.producthunt.com/posts/cloudy-2dc2679c-e3e2-4ddc-bb5e-7de8b4f253cb"
+      "name": "Bloodmotion",
+      "tagline": "Open-source software to turn HTML to video without a browser",
+      "url": "https://www.producthunt.com/posts/bloodmotion"
     }
   ],
   "stats": {
-    "total": 12,
+    "total": 9,
     "byCategory": {
-      "模型厂商官方": 2,
-      "AI 开发工具与变更日志": 0,
+      "模型厂商官方": 1,
+      "AI 开发工具与变更日志": 1,
       "B 端协作与效率产品": 1,
-      "设计": 3,
+      "设计": 0,
       "产品与商业策略": 0,
       "科技媒体": 6,
       "视频": 0
     },
     "sourcesTotal": 33,
-    "sourcesFailed": 5,
+    "sourcesFailed": 4,
     "products": 3
   },
   "errors": [
-    "RSS Jeff Su: HTTP 503",
-    "RSS All About AI: HTTP 503",
     "RSS Figma YouTube: HTTP 503",
-    "RSS AI Jason: HTTP 503",
-    "RSS Tina Huang: HTTP 503"
+    "RSS All About AI: HTTP 503",
+    "RSS Jeff Su: HTTP 503",
+    "RSS AI Jason: HTTP 503"
   ]
 }
