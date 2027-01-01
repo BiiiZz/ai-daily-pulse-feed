@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T05:21:22.915Z",
+  "generatedAt": "2027-01-01T05:43:23.286Z",
   "lookbackHours": 24,
   "maxItemsPerSource": 5,
   "categories": [
@@ -13,114 +13,147 @@
   ],
   "news": [
     {
-      "title": "API 上新！Qwen-Image-3.5：生图编辑一体化，百轮操作稳如初",
-      "summary": "欢迎来千问AI平台调用Qwen-Image-3.5",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkxMTYyMTAzNA==&amp;mid=2247501936&amp;idx=1&amp;sn=d1d12bd72fdeb3431ae9cc6ed54c6180",
-      "source": "通义",
-      "category": "模型厂商官方",
-      "publishedAt": "2026-12-30T08:46:00.000Z"
-    },
-    {
-      "title": "Kimi K3.2 Flash now available on Audited ZDR in AI Gateway",
-      "summary": "Kimi K3.2 Flash from Moonshot AI is now available on AI Gateway's Audited ZDR tier.Teams with Audited ZDR enabled can call moonshotai/kimi-k3.2-flash in both Standard and Strict modes, and requests wi",
-      "url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway",
-      "source": "Vercel",
-      "category": "AI 开发工具与变更日志",
-      "publishedAt": "2026-12-30T23:23:00.000Z"
-    },
-    {
-      "title": "Subcontractor management: 6 stages, KPIs, and software [2027]",
-      "summary": "The post Subcontractor management: 6 stages, KPIs, and software [2027] appeared first on monday.com Blog.",
-      "url": "https://monday.com/blog/project-management/subcontractor-management/",
+      "title": "Construction budget tracking: 7 steps to control costs in 2027",
+      "summary": "The post Construction budget tracking: 7 steps to control costs in 2027 appeared first on monday.com Blog.",
+      "url": "https://monday.com/blog/project-management/construction-budget-tracking/",
       "source": "Monday.com Blog",
       "category": "B 端协作与效率产品",
-      "publishedAt": "2026-12-31T03:43:41.000Z"
+      "publishedAt": "2026-12-31T08:16:06.000Z"
     },
     {
-      "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+      "title": "Gems, games and guilt: my year of Duolingo",
       "summary": "",
-      "url": "https://www.qbitai.com/2026/12/520277.html",
-      "source": "量子位",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-31T03:41:23.000Z"
+      "url": "https://uxdesign.cc/gems-games-and-guilt-my-year-of-duolingo-dbb677a000bb?source=rss----138adf9c44c---4",
+      "source": "UX Collective",
+      "category": "设计",
+      "publishedAt": "2026-12-31T22:56:45.000Z"
     },
     {
-      "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
-      "summary": "让前沿模型真正服务于生产",
-      "url": "https://www.qbitai.com/2026/12/520260.html",
-      "source": "量子位",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-31T03:16:53.000Z"
+      "title": "Five delusional but intoxicatingly liberating goals to set in 2027",
+      "summary": "New Year’s goals for writers (UX or otherwise) who’d like to keep their jobs, brains, souls.Continue reading on UX Collective »",
+      "url": "https://uxdesign.cc/five-delusional-but-intoxicatingly-liberating-goals-to-set-in-2027-8404ca3e338e?source=rss----138adf9c44c---4",
+      "source": "UX Collective",
+      "category": "设计",
+      "publishedAt": "2026-12-31T10:24:27.000Z"
     },
     {
-      "title": "How to get the AI pop-ups in your Google Docs to go away",
-      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
-      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "title": "Designing for intentionality in the post-interface era",
+      "summary": "When software stops waiting for us to interact, what should designers design?Continue reading on UX Collective »",
+      "url": "https://uxdesign.cc/designing-for-intentionality-in-the-post-interface-era-3d69110eed15?source=rss----138adf9c44c---4",
+      "source": "UX Collective",
+      "category": "设计",
+      "publishedAt": "2026-12-31T10:22:47.000Z"
+    },
+    {
+      "title": "Beyond the interface: how AI is rewriting UX",
+      "summary": "",
+      "url": "https://uxdesign.cc/beyond-the-interface-how-ai-is-rewriting-ux-df8110a2cfc0?source=rss----138adf9c44c---4",
+      "source": "UX Collective",
+      "category": "设计",
+      "publishedAt": "2026-12-31T10:22:13.000Z"
+    },
+    {
+      "title": "Nobody knows anything",
+      "summary": "",
+      "url": "https://uxdesign.cc/nobody-knows-anything-8e92c9f86b5d?source=rss----138adf9c44c---4",
+      "source": "UX Collective",
+      "category": "设计",
+      "publishedAt": "2026-12-31T10:21:23.000Z"
+    },
+    {
+      "title": "AI is coming up with math that even experts find strange",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
       "source": "TechCrunch AI",
       "category": "科技媒体",
-      "publishedAt": "2026-12-30T15:27:00.000Z"
+      "publishedAt": "2026-12-31T19:27:58.000Z"
     },
     {
-      "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
-      "summary": "鸡蛋大小，5毫米精度，30米测距不衰减",
-      "url": "https://www.qbitai.com/2026/12/520243.html",
-      "source": "量子位",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "source": "TechCrunch AI",
       "category": "科技媒体",
-      "publishedAt": "2026-12-30T13:32:06.000Z"
+      "publishedAt": "2026-12-31T18:30:00.000Z"
     },
     {
-      "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
-      "summary": "10余款新品齐发，开发者突破100万",
-      "url": "https://www.qbitai.com/2026/12/520127.html",
+      "title": "这年头具身大模型的就业面，属实有点广了啊…",
+      "summary": "模型能力用于新的行业作业任务",
+      "url": "https://www.qbitai.com/2026/12/520408.html",
       "source": "量子位",
       "category": "科技媒体",
-      "publishedAt": "2026-12-30T11:51:56.000Z"
+      "publishedAt": "2026-12-31T08:16:03.000Z"
     },
     {
-      "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
-      "summary": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式",
-      "url": "https://www.qbitai.com/2026/12/520116.html",
+      "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
+      "summary": "「我们真是一群弱智。」",
+      "url": "https://www.qbitai.com/2026/12/520409.html",
       "source": "量子位",
       "category": "科技媒体",
-      "publishedAt": "2026-12-30T10:13:28.000Z"
+      "publishedAt": "2026-12-31T08:08:17.000Z"
+    },
+    {
+      "title": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗",
+      "summary": "唐诗、宋词、元曲、明清小说、AI短剧。",
+      "url": "https://www.qbitai.com/2026/12/520392.html",
+      "source": "量子位",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-31T07:51:19.000Z"
+    },
+    {
+      "title": "清华三兄弟：Skydive还需要更本质的创新",
+      "summary": "时空稀疏视觉大模型XeeAGI，面世了",
+      "url": "https://www.qbitai.com/2026/12/520348.html",
+      "source": "量子位",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-31T07:40:32.000Z"
+    },
+    {
+      "title": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！",
+      "summary": "连10后都进命题组了",
+      "url": "https://www.qbitai.com/2026/12/520322.html",
+      "source": "量子位",
+      "category": "科技媒体",
+      "publishedAt": "2026-12-31T06:30:02.000Z"
     }
   ],
   "products": [
     {
-      "name": "Dingbat",
-      "tagline": "A free Mac widget that tells you which app just dinged",
-      "url": "https://www.producthunt.com/posts/dingbat"
+      "name": "Firecrawl People Search",
+      "tagline": "Search 250M+ people directly in ChatGPT and Claude",
+      "url": "https://www.producthunt.com/posts/firecrawl-people-search"
     },
     {
-      "name": "Wislet",
-      "tagline": "Your weather as a small living 3D island",
-      "url": "https://www.producthunt.com/posts/wislet"
+      "name": "0security",
+      "tagline": "Open source AI agents that find and fix security holes",
+      "url": "https://www.producthunt.com/posts/0security"
     },
     {
-      "name": "Bloodmotion",
-      "tagline": "Open-source software to turn HTML to video without a browser",
-      "url": "https://www.producthunt.com/posts/bloodmotion"
+      "name": "blood-dav",
+      "tagline": "WebDAV in one binary. Written in Blood.",
+      "url": "https://www.producthunt.com/posts/blood-dav"
     }
   ],
   "stats": {
-    "total": 9,
+    "total": 13,
     "byCategory": {
-      "模型厂商官方": 1,
-      "AI 开发工具与变更日志": 1,
+      "模型厂商官方": 0,
+      "AI 开发工具与变更日志": 0,
       "B 端协作与效率产品": 1,
-      "设计": 0,
+      "设计": 5,
       "产品与商业策略": 0,
-      "科技媒体": 6,
+      "科技媒体": 7,
       "视频": 0
     },
     "sourcesTotal": 33,
-    "sourcesFailed": 4,
+    "sourcesFailed": 5,
     "products": 3
   },
   "errors": [
+    "RSS AI Jason: HTTP 503",
     "RSS Figma YouTube: HTTP 503",
     "RSS All About AI: HTTP 503",
     "RSS Jeff Su: HTTP 503",
-    "RSS AI Jason: HTTP 503"
+    "RSS Tina Huang: HTTP 503"
   ]
 }
