@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T05:43:23.286Z",
+  "generatedAt": "2027-01-02T05:08:46.413Z",
   "lookbackHours": 24,
   "maxItemsPerSource": 5,
   "categories": [
@@ -13,136 +13,96 @@
   ],
   "news": [
     {
-      "title": "Construction budget tracking: 7 steps to control costs in 2027",
-      "summary": "The post Construction budget tracking: 7 steps to control costs in 2027 appeared first on monday.com Blog.",
-      "url": "https://monday.com/blog/project-management/construction-budget-tracking/",
-      "source": "Monday.com Blog",
-      "category": "B 端协作与效率产品",
-      "publishedAt": "2026-12-31T08:16:06.000Z"
-    },
-    {
-      "title": "Gems, games and guilt: my year of Duolingo",
+      "title": "Authenticity is nice until it becomes inconvenient",
       "summary": "",
-      "url": "https://uxdesign.cc/gems-games-and-guilt-my-year-of-duolingo-dbb677a000bb?source=rss----138adf9c44c---4",
+      "url": "https://uxdesign.cc/authenticity-is-nice-until-it-becomes-inconvenient-e970b829b8d3?source=rss----138adf9c44c---4",
       "source": "UX Collective",
       "category": "设计",
-      "publishedAt": "2026-12-31T22:56:45.000Z"
+      "publishedAt": "2027-01-01T23:27:59.000Z"
     },
     {
-      "title": "Five delusional but intoxicatingly liberating goals to set in 2027",
-      "summary": "New Year’s goals for writers (UX or otherwise) who’d like to keep their jobs, brains, souls.Continue reading on UX Collective »",
-      "url": "https://uxdesign.cc/five-delusional-but-intoxicatingly-liberating-goals-to-set-in-2027-8404ca3e338e?source=rss----138adf9c44c---4",
-      "source": "UX Collective",
+      "title": "UX Quiz: 2026 Year in Review",
+      "summary": "Test your usability knowledge by taking our quiz. All questions and answers are based on articles that we published last year.",
+      "url": "https://www.nngroup.com/articles/ux-quiz/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication",
+      "source": "NN/g",
       "category": "设计",
-      "publishedAt": "2026-12-31T10:24:27.000Z"
+      "publishedAt": "2027-01-01T18:00:00.000Z"
     },
     {
-      "title": "Designing for intentionality in the post-interface era",
-      "summary": "When software stops waiting for us to interact, what should designers design?Continue reading on UX Collective »",
-      "url": "https://uxdesign.cc/designing-for-intentionality-in-the-post-interface-era-3d69110eed15?source=rss----138adf9c44c---4",
-      "source": "UX Collective",
-      "category": "设计",
-      "publishedAt": "2026-12-31T10:22:47.000Z"
-    },
-    {
-      "title": "Beyond the interface: how AI is rewriting UX",
-      "summary": "",
-      "url": "https://uxdesign.cc/beyond-the-interface-how-ai-is-rewriting-ux-df8110a2cfc0?source=rss----138adf9c44c---4",
-      "source": "UX Collective",
-      "category": "设计",
-      "publishedAt": "2026-12-31T10:22:13.000Z"
-    },
-    {
-      "title": "Nobody knows anything",
-      "summary": "",
-      "url": "https://uxdesign.cc/nobody-knows-anything-8e92c9f86b5d?source=rss----138adf9c44c---4",
-      "source": "UX Collective",
-      "category": "设计",
-      "publishedAt": "2026-12-31T10:21:23.000Z"
-    },
-    {
-      "title": "AI is coming up with math that even experts find strange",
-      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
-      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
       "source": "TechCrunch AI",
       "category": "科技媒体",
-      "publishedAt": "2026-12-31T19:27:58.000Z"
+      "publishedAt": "2027-01-01T18:00:00.000Z"
     },
     {
-      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
-      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-      "source": "TechCrunch AI",
-      "category": "科技媒体",
-      "publishedAt": "2026-12-31T18:30:00.000Z"
-    },
-    {
-      "title": "这年头具身大模型的就业面，属实有点广了啊…",
-      "summary": "模型能力用于新的行业作业任务",
-      "url": "https://www.qbitai.com/2026/12/520408.html",
+      "title": "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力",
+      "summary": "全模态大模型企业爱思科技（Agnes AI）正式发布 Agnes 3.1 系列大模型",
+      "url": "https://www.qbitai.com/2027/01/520632.html",
       "source": "量子位",
       "category": "科技媒体",
-      "publishedAt": "2026-12-31T08:16:03.000Z"
+      "publishedAt": "2027-01-01T14:33:22.000Z"
     },
     {
-      "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
-      "summary": "「我们真是一群弱智。」",
-      "url": "https://www.qbitai.com/2026/12/520409.html",
+      "title": "把AI训疯的研究，顶会ICLR给全满分",
+      "summary": "岁月静好的数据也能训出“降临派”AI。",
+      "url": "https://www.qbitai.com/2027/01/520618.html",
       "source": "量子位",
       "category": "科技媒体",
-      "publishedAt": "2026-12-31T08:08:17.000Z"
+      "publishedAt": "2027-01-01T08:24:00.000Z"
     },
     {
-      "title": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗",
-      "summary": "唐诗、宋词、元曲、明清小说、AI短剧。",
-      "url": "https://www.qbitai.com/2026/12/520392.html",
+      "title": "一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了",
+      "summary": "16张卡单月抠出10万利润",
+      "url": "https://www.qbitai.com/2027/01/520603.html",
       "source": "量子位",
       "category": "科技媒体",
-      "publishedAt": "2026-12-31T07:51:19.000Z"
+      "publishedAt": "2027-01-01T08:22:55.000Z"
     },
     {
-      "title": "清华三兄弟：Skydive还需要更本质的创新",
-      "summary": "时空稀疏视觉大模型XeeAGI，面世了",
-      "url": "https://www.qbitai.com/2026/12/520348.html",
+      "title": "越扒越有！停用Claude后隐私聊天外泄，哈佛教授揪出隐藏追踪器",
+      "summary": "刚道歉又翻车了……",
+      "url": "https://www.qbitai.com/2027/01/520542.html",
       "source": "量子位",
       "category": "科技媒体",
-      "publishedAt": "2026-12-31T07:40:32.000Z"
+      "publishedAt": "2027-01-01T07:36:24.000Z"
     },
     {
-      "title": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！",
-      "summary": "连10后都进命题组了",
-      "url": "https://www.qbitai.com/2026/12/520322.html",
+      "title": "OpenAI也在偷偷回传用户隐私数据……",
+      "summary": "敲句hi就偷传代码密码？ChatGPT桌面端隐私翻车。",
+      "url": "https://www.qbitai.com/2027/01/520518.html",
       "source": "量子位",
       "category": "科技媒体",
-      "publishedAt": "2026-12-31T06:30:02.000Z"
+      "publishedAt": "2027-01-01T07:35:00.000Z"
     }
   ],
   "products": [
     {
-      "name": "Firecrawl People Search",
-      "tagline": "Search 250M+ people directly in ChatGPT and Claude",
-      "url": "https://www.producthunt.com/posts/firecrawl-people-search"
+      "name": "Skope",
+      "tagline": "Give your AI agent taste in design",
+      "url": "https://www.producthunt.com/posts/skope-4"
     },
     {
-      "name": "0security",
-      "tagline": "Open source AI agents that find and fix security holes",
-      "url": "https://www.producthunt.com/posts/0security"
+      "name": "Claude Live Translation",
+      "tagline": "Turn one phone into a two-way voice translator",
+      "url": "https://www.producthunt.com/posts/claude-live-translation"
     },
     {
-      "name": "blood-dav",
-      "tagline": "WebDAV in one binary. Written in Blood.",
-      "url": "https://www.producthunt.com/posts/blood-dav"
+      "name": "Metal",
+      "tagline": "Run coding agents in parallel on your Mac",
+      "url": "https://www.producthunt.com/posts/metal-4"
     }
   ],
   "stats": {
-    "total": 13,
+    "total": 8,
     "byCategory": {
       "模型厂商官方": 0,
       "AI 开发工具与变更日志": 0,
-      "B 端协作与效率产品": 1,
-      "设计": 5,
+      "B 端协作与效率产品": 0,
+      "设计": 2,
       "产品与商业策略": 0,
-      "科技媒体": 7,
+      "科技媒体": 6,
       "视频": 0
     },
     "sourcesTotal": 33,
@@ -150,10 +110,10 @@
     "products": 3
   },
   "errors": [
-    "RSS AI Jason: HTTP 503",
-    "RSS Figma YouTube: HTTP 503",
     "RSS All About AI: HTTP 503",
     "RSS Jeff Su: HTTP 503",
-    "RSS Tina Huang: HTTP 503"
+    "RSS Tina Huang: HTTP 503",
+    "RSS Figma YouTube: HTTP 503",
+    "RSS AI Jason: HTTP 503"
   ]
 }
